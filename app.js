@@ -45,6 +45,7 @@ const deadlineDisplay = event => dateOnly(event) ? event.deadlineLabel || `${sho
 const indiaUnconfirmed = event => event.listingStatus === 'eligibility-unconfirmed' && event.eligibility?.indiaEligible == null;
 const meetsCashMinimum = event => event.category === 'game-development' ? event.cashPrize?.usdAmount >= 1000 : event.cashPrize?.usdAmount > 200;
 const canPublish = event => {
+  if (event.excludedByPreference) return false;
   const verified = Date.parse(event.verifiedAt), close = Date.parse(deadline(event));
   const countryOK = event.eligibility?.indiaEligible === true || indiaUnconfirmed(event);
   const reviewed = event.verificationStatus === 'verified' || (event.verificationStatus === 'pending' && indiaUnconfirmed(event));
