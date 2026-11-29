@@ -32,7 +32,7 @@ let dataset = {events:[], sources:[]};
 let research = null;
 let usable = [];
 let shownReviewIds = '';
-let state = {query:'', mode:'all', deadline:'all', sort:'deadline', saved:false};
+let state = {query:'', mode:'all', deadline:'all', sort:'prize', saved:false};
 let saved;
 try { const stored = JSON.parse(localStorage.getItem('openfield-saved') || '[]'); saved = new Set(Array.isArray(stored) ? stored.filter(x => typeof x === 'string') : []); } catch { saved = new Set(); }
 const now = () => Date.now();
@@ -78,7 +78,7 @@ document.getElementById('app').innerHTML = `
       <div class="toolbar"><label class="search-field">${icon('search')}<input id="search" type="search" placeholder="Search events, skills, organisers…" aria-label="Search events, skills, organisers" autocomplete="off"><kbd>/</kbd></label>
         <label class="select-field"><span>Location</span><select id="mode" aria-label="Filter by event location"><option value="all">Any location</option><option value="online">Online</option><option value="hybrid">Hybrid</option><option value="in-person">In person</option></select></label>
         <label class="select-field"><span>Deadline</span><select id="deadline" aria-label="Filter by deadline"><option value="all">Any time</option><option value="7">Next 7 days</option><option value="30">Next 30 days</option></select></label>
-        <label class="select-field sort-field"><span>Sort by</span><select id="sort" aria-label="Sort events"><option value="deadline">Closing soon</option><option value="prize">Highest verified USD pool</option><option value="recent">Recently verified</option></select></label>
+        <label class="select-field sort-field"><span>Sort by</span><select id="sort" aria-label="Sort events"><option value="prize">Highest prize pool</option><option value="deadline">Closing soon</option><option value="recent">Recently verified</option></select></label>
       </div>
       <div class="results-meta"><span id="result-summary" role="status" aria-live="polite">Finding reviewed opportunities…</span><button id="clear-filters" hidden>Clear filters ${icon('close')}</button></div>
       <div id="event-grid" class="event-grid" aria-busy="true">${[1,2,3].map(()=>'<div class="skeleton-card"><div></div><div></div><div></div></div>').join('')}</div>
@@ -150,7 +150,7 @@ function eventDialog(event) {
     ${proof('AI permission',detail(event.aiPolicy),event.aiPolicy.evidence,'spark')}
     ${proof('Cash prize evidence',event.cashPrize.note||`The cash pool ${event.category==='game-development'?'is at least US$1,000':'exceeds US$200'}. Merchandise, subscriptions, and credits are excluded.`,event.prizeEvidence,'shield')}
     ${event.cashPrize.conversionSource?`<p class="conversion-note">USD equivalent uses a rate dated ${shortDate(event.cashPrize.conversionDate)}. <a class="text-link" href="${safeURL(event.cashPrize.conversionSource)}" target="_blank" rel="noopener noreferrer">View conversion source ${icon('arrow')}</a></p>`:''}
-    <section class="proof-section"><h3>${icon('calendar')}${dateOnly(event)?'Published closing date':'Your dates, in IST'}</h3>${event.registrationDeadline&&!dateOnly(event)?`<p><strong>Registration:</strong> ${dateTime(event.registrationDeadline)}</p>`:''}<p><strong>Submission:</strong> ${escapeHTML(deadlineDisplay(event))}</p>${dateOnly(event)?'<p class="muted">The organiser has not published an exact closing time or timezone. Submit early and confirm the deadline on the official page.</p>':''}${event.startsAt?`<p><strong>Starts:</strong> ${dateTime(event.startsAt)}</p>`:''}<p class="muted">Checked ${dateTime(event.verifiedAt)}. ${indiaUnconfirmed(event)?'Indian participation and payout eligibility are unconfirmed.':'Indian geographic eligibility is confirmed.'} The organiser’s age, team, tool, and payment conditions still apply.</p></section>
+    <section class="proof-section"><h3>${icon('calendar')}${dateOnly(event)?'Published closing date':'Your dates, in IST'}</h3>${event.registrationDeadline&&!dateOnly(event)?`<p><strong>Registration:</strong> ${dateTime(event.registrationDeadline)}</p>`:''}<p><strong>${event.registrationDeadline&&dateOnly(event)?'Entry dates':'Submission'}:</strong> ${escapeHTML(deadlineDisplay(event))}</p>${dateOnly(event)?`<p class="muted">${event.registrationDeadline?'The registration or access-request deadline has no confirmed closing time.':'The organiser has not published an exact closing time or timezone.'} Submit early and confirm the deadline on the official page.</p>`:''}${event.startsAt?`<p><strong>Starts:</strong> ${dateTime(event.startsAt)}</p>`:''}<p class="muted">Checked ${dateTime(event.verifiedAt)}. ${indiaUnconfirmed(event)?'Indian participation and payout eligibility are unconfirmed.':'Indian geographic eligibility is confirmed.'} The organiser’s age, team, tool, and payment conditions still apply.</p></section>
     ${event.entryFee||event.teamSize?`<section class="proof-section"><h3>${icon('info')}Entry details</h3>${event.entryFee?`<p><strong>Entry fee:</strong> ${escapeHTML(event.entryFee)}</p>`:''}${event.teamSize?`<p><strong>Team size:</strong> ${escapeHTML(event.teamSize)}</p>`:''}</section>`:''}
     ${(event.conditions||[]).length?`<section class="proof-section"><h3>${icon('info')}Before you enter</h3><ul class="conditions-list">${event.conditions.map(condition=>`<li>${escapeHTML(condition)}</li>`).join('')}</ul></section>`:''}
     ${(event.extraSources||[]).length?`<section class="proof-section"><h3>${icon('globe')}More official sources</h3><div class="extra-source-links">${event.extraSources.map(source=>`<a class="text-link" href="${safeURL(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.label||'Official page')} ${icon('arrow')}</a>`).join('')}</div></section>`:''}
@@ -243,7 +243,7 @@ dialog.addEventListener('close',()=>{document.body.classList.remove('dialog-open
 dialog.addEventListener('click',event=>{if(event.target===dialog)closeDialog();});
 let toastTimer;
 function toast(message) {const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2500);}
-function reset() {state={query:'',mode:'all',deadline:'all',sort:'deadline',saved:false};['search','mode','deadline','sort'].forEach(id=>document.getElementById(id).value=id==='search'?'':state[id]);render();}
+function reset() {state={query:'',mode:'all',deadline:'all',sort:'prize',saved:false};['search','mode','deadline','sort'].forEach(id=>document.getElementById(id).value=id==='search'?'':state[id]);render();}
 document.getElementById('search').addEventListener('input',event=>{state.query=event.target.value;render();});
 ['mode','deadline','sort'].forEach(id=>document.getElementById(id).addEventListener('change',event=>{state[id]=event.target.value;render();}));
 document.getElementById('saved-toggle').addEventListener('click',()=>{state.saved=!state.saved;render();document.getElementById('opportunities').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
