@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:33:23.553190+00:00",
+  "updatedAt": "2026-11-29T20:53:33.319283+00:00",
   "events": [
     {
       "id": "vast-fall-showcase-2026",
@@ -484,6 +484,90 @@
         }
       ],
       "listingStatus": "eligibility-unconfirmed"
+    },
+    {
+      "id": "picsart-wan-game-worlds-2026",
+      "title": "Picsart × WAN 3.0: Game Worlds Challenge",
+      "organizer": "Picsart, Inc.",
+      "category": "other",
+      "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+      "rulesUrl": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+      "summary": "Create a game-world video, trailer or cutscene; this is a video competition.",
+      "startsAt": "2026-11-19T09:00:00Z",
+      "deadline": "2026-12-02T09:00:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "2 December 2026, 2:30 PM IST",
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligible",
+      "teamSize": "Individual",
+      "entryFee": "Free",
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-11-29T20:48:29Z",
+      "researchLead": false,
+      "reviewReason": "Official contest rules and linked organizer material checked for this spreadsheet review.",
+      "aiPolicy": {
+        "status": "allowed",
+        "label": "WAN AI video required",
+        "detail": "Use WAN 3.0 as the primary generation tool through Picsart.",
+        "evidence": {
+          "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+          "kind": "summary",
+          "quote": "WAN-generated video is the required entry format."
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "Adults 18+; India is outside the named country exclusions.",
+        "evidence": {
+          "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+          "kind": "summary",
+          "quote": "Worldwide eligibility is subject to enumerated exclusions and applicable law."
+        }
+      },
+      "cashPrize": {
+        "amount": 25000,
+        "currency": "USD",
+        "usdAmount": 25000,
+        "display": "US$25,000",
+        "confirmedFiat": true,
+        "note": "Five winners receive USD 5,000 each, electronically."
+      },
+      "prizeEvidence": {
+        "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+        "kind": "summary",
+        "quote": "Five cash awards total USD 25,000."
+      },
+      "conditions": [
+        "Submit up to three original videos, at least ten seconds each, through Picsart mobile Challenges.",
+        "Keep the Picsart badge visible throughout; own or license all content.",
+        "Winners must verify within seven days. Entry grants a broad perpetual promotional/commercial licence."
+      ],
+      "extraSources": [],
+      "research": {
+        "snapshotAt": "2026-11-29T20:48:29Z",
+        "status": "qualified",
+        "origin": "30 November 2026 supplied spreadsheet review",
+        "sourceNotes": [
+          {
+            "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+            "summary": "US-based Picsart is sole sponsor; Alibaba Cloud is expressly not a sponsor."
+          }
+        ],
+        "deadlineText": "2 December 2026, 2:30 PM IST",
+        "cashText": "USD 25,000"
+      },
+      "tags": [
+        "AI video",
+        "Game worlds",
+        "WAN",
+        "Picsart"
+      ],
+      "deadlineEvidence": {
+        "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+        "kind": "summary",
+        "quote": "Entries close 2 December 2026 at 09:00 UTC."
+      }
     },
     {
       "id": "playground-game-makers-challenge-2026",
@@ -974,6 +1058,93 @@
           },
           {
             "url": "https://launchpad-hacks.devpost.com/rules"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hack-club-harvest-2026",
+      "title": "Harvest — Hack Club × AMD",
+      "organizer": "Hack Club × AMD",
+      "category": "game-development",
+      "url": "https://itch.io/jam/harvest",
+      "rulesUrl": "https://itch.io/jam/harvest",
+      "summary": "Entrants aged 13–18 create a browser game. Limited AI coding assistance is permitted; art, audio and descriptions must not be AI-generated.",
+      "startsAt": "2026-11-13T04:00:00Z",
+      "deadline": "2026-12-05T04:59:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "5 December 2026, 10:29 AM IST",
+      "deadlineEvidence": {
+        "url": "https://itch.io/jam/harvest",
+        "kind": "summary",
+        "quote": "The submission portal closes 5 December at 04:59 UTC."
+      },
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligibility unconfirmed",
+      "teamSize": "Solo or 2–3",
+      "entryFee": "Free",
+      "verificationStatus": "pending",
+      "listingStatus": "eligibility-unconfirmed",
+      "verifiedAt": "2026-11-29T20:50:51Z",
+      "researchLead": false,
+      "reviewReason": "Cash and scoped AI verified; India prize-payment eligibility is unpublished.",
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "AI code limited to one third",
+        "detail": "AI-assisted code may constitute at most one third of the project. No AI-generated art, music or game descriptions.",
+        "evidence": {
+          "url": "https://itch.io/jam/harvest",
+          "kind": "summary",
+          "quote": "The FAQ expressly permits limited development assistance and prohibits generated creative assets/descriptions."
+        }
+      },
+      "eligibility": {
+        "indiaEligible": null,
+        "detail": "Teenagers 13–18; age verification for winners. India participation and payout are not expressly confirmed.",
+        "evidence": {
+          "url": "https://itch.io/jam/harvest",
+          "kind": "summary",
+          "quote": "Remote entry is offered; no country-specific payout terms are stated."
+        }
+      },
+      "cashPrize": {
+        "amount": 1900,
+        "currency": "USD",
+        "usdAmount": 1900,
+        "display": "US$1,900 cash / cash option",
+        "confirmedFiat": true,
+        "note": "Includes second place's $1,000 cash alternative, third's $500 and four $100 categories. Excludes hardware, travel stipend and separate scholarships."
+      },
+      "prizeEvidence": {
+        "url": "https://itch.io/jam/harvest",
+        "kind": "summary",
+        "quote": "The cash alternative and monetary awards total $1,900 if second place chooses cash."
+      },
+      "conditions": [
+        "Submit a playable itch.io browser build and public open-source repository.",
+        "Make a new game, or substantially improve an eligible Haven game, around Bounce Back.",
+        "The second-place cash option is shared by the winning team; the alternative travel stipend is not additional cash.",
+        "Cash country/payment rules require organizer confirmation."
+      ],
+      "extraSources": [],
+      "tags": [
+        "Teenagers 13–18",
+        "Game jam",
+        "Limited AI coding",
+        "Open source",
+        "Cash option"
+      ],
+      "research": {
+        "snapshotAt": "2026-11-29T20:50:51Z",
+        "status": "eligibility-unconfirmed",
+        "origin": "30 November supplied spreadsheet, row 10",
+        "deadlineText": "Portal 5 December 2026 04:59 UTC; body date agrees despite incorrect weekday.",
+        "cashText": "USD 1,900 including $1,000 optional cash instead of travel.",
+        "sourceNotes": [
+          {
+            "url": "https://itch.io/jam/harvest",
+            "summary": "Primary eligibility, prize choices, scoped AI policy and submission window."
           }
         ]
       }
@@ -1618,6 +1789,100 @@
       "deadlinePrecision": "exact"
     },
     {
+      "id": "inzoi-script-mod-starter-sprint-2026",
+      "title": "inZOI Script Mod Starter Sprint",
+      "organizer": "KRAFTON, Inc.",
+      "category": "game-development",
+      "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
+      "rulesUrl": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/",
+      "summary": "Create a Lua mod for inZOI. Deadline extended; uploads are temporarily paused through 2 December.",
+      "startsAt": "2026-11-16T00:00:00Z",
+      "deadline": "2026-12-13T23:59:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "14 December 2026, 5:29 AM IST — extended",
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligible",
+      "teamSize": "Solo or team; no published cap",
+      "entryFee": "Free",
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-11-29T20:48:29Z",
+      "researchLead": false,
+      "reviewReason": "Official contest rules and linked organizer material checked for this spreadsheet review.",
+      "aiPolicy": {
+        "status": "allowed",
+        "label": "AI coding allowed",
+        "detail": "Official workflow supports Claude Code or ChatGPT Codex connected to ModKit; manual Lua development is also accepted.",
+        "evidence": {
+          "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
+          "kind": "summary",
+          "quote": "The organizer describes using coding assistants to implement mod ideas."
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "Age 18+/local majority; CurseForge author account. India is outside the rules' five excluded territories.",
+        "evidence": {
+          "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/",
+          "kind": "summary",
+          "quote": "Eligible residents include India; every team member must qualify."
+        }
+      },
+      "cashPrize": {
+        "amount": 8000,
+        "currency": "USD",
+        "usdAmount": 8000,
+        "display": "US$8,000",
+        "confirmedFiat": true,
+        "note": "Top three: $2,500/$1,500/$1,000; four $500 creative awards; ten $100 mentions. Pre-tax."
+      },
+      "prizeEvidence": {
+        "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/",
+        "kind": "summary",
+        "quote": "The award schedule totals USD 8,000."
+      },
+      "conditions": [
+        "Build in inZOI ModKit and first publish the Lua mod on CurseForge during the contest; submit the contest form too.",
+        "Uploads pause 29 November–2 December for Mac support; building can continue. Recheck upload reopening.",
+        "Mods awaiting moderation qualify if submitted before the deadline and approved within the following 48 hours.",
+        "One prize per entrant/team; winners supply identity, residence, payment and tax documents within seven days. Winning work may be incorporated into inZOI."
+      ],
+      "extraSources": [
+        {
+          "label": "Full eligibility, cash and deadline rules",
+          "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/"
+        }
+      ],
+      "research": {
+        "snapshotAt": "2026-11-29T20:48:29Z",
+        "status": "qualified",
+        "origin": "30 November 2026 supplied spreadsheet review",
+        "sourceNotes": [
+          {
+            "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
+            "summary": "AI workflow and temporary upload interruption."
+          },
+          {
+            "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/",
+            "summary": "Eligibility, revised deadline and cash schedule."
+          }
+        ],
+        "deadlineText": "14 December 2026, 5:29 AM IST — extended",
+        "cashText": "USD 8,000 total cash"
+      },
+      "tags": [
+        "Modding",
+        "Lua",
+        "AI coding",
+        "Deadline extended"
+      ],
+      "deadlineEvidence": {
+        "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/",
+        "kind": "summary",
+        "quote": "The revised end date is 13 December 2026 at 23:59 UTC."
+      }
+    },
+    {
       "id": "cascade-greenlight-2026",
       "title": "Cascade Studio × BytePlus Greenlight 2026",
       "organizer": "Cascade Holdings Ltd",
@@ -1719,6 +1984,105 @@
       ]
     },
     {
+      "id": "ship-or-die-hackathon-2026",
+      "title": "Ship or Die — Build a Business Hackathon",
+      "organizer": "JustShipIt Pte. Ltd. / Ship or Die, with Higgsfield",
+      "category": "coding",
+      "url": "https://www.ship-or-die.com/100k-hackathon",
+      "rulesUrl": "https://www.ship-or-die.com/100k-hackathon/rules",
+      "summary": "Build a new digital-product business; winners are ranked by independently verified profit. Updated rules increase the cash pool to US$150,000.",
+      "startsAt": null,
+      "deadline": "2026-12-16T13:00:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "16 December 2026, 6:30 PM IST",
+      "deadlineEvidence": {
+        "url": "https://www.ship-or-die.com/100k-hackathon/rules",
+        "kind": "summary",
+        "quote": "The rules close the contest on 16 December at 13:00 UTC."
+      },
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligible",
+      "teamSize": "Solo",
+      "entryFee": "Free hackathon; paid community membership not required",
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-11-29T20:42:00Z",
+      "researchLead": false,
+      "reviewReason": "Root researcher verified the revised official rules; follow-up fetch was unavailable.",
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "AI-assisted creation allowed",
+        "detail": "Rules permit AI-assisted recreation of a new landing page from scratch and account for AI/API product costs; original-business requirements still apply.",
+        "evidence": {
+          "url": "https://www.ship-or-die.com/100k-hackathon/rules",
+          "kind": "summary",
+          "quote": "The permitted-starting-materials clause expressly allows AI-assisted recreation from scratch."
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "Age 18+/local majority; India is outside the rules' country exclusions. Identity, sanctions and payment verification apply.",
+        "evidence": {
+          "url": "https://www.ship-or-die.com/100k-hackathon/rules",
+          "kind": "summary",
+          "quote": "Country exclusions do not include India; individual adult entry is allowed."
+        }
+      },
+      "cashPrize": {
+        "amount": 150000,
+        "currency": "USD",
+        "usdAmount": 150000,
+        "display": "US$150,000",
+        "confirmedFiat": true,
+        "note": "28 November revision: $45,000, $30,000, $15,000, $12,000, $10,500 and five $7,500 awards. Hardware excluded."
+      },
+      "prizeEvidence": {
+        "url": "https://www.ship-or-die.com/100k-hackathon/rules",
+        "kind": "summary",
+        "quote": "Revised rules specify ten cash prizes totaling USD 150,000."
+      },
+      "conditions": [
+        "Accept the contest rules before beginning; the business must start from zero during the event, launched 16 November or later.",
+        "New software and digital products qualify; agencies, consulting, courses, client services and physical goods do not.",
+        "Install the required traffic tracker and verify revenue using a supported provider through TrustMRR. Profit, not gross revenue, determines ranking.",
+        "Public landing/cache may still say $100,000; the later 28 November rules provide the $150,000 award schedule."
+      ],
+      "extraSources": [
+        {
+          "label": "Singapore operator terms",
+          "url": "https://www.ship-or-die.com/terms"
+        }
+      ],
+      "tags": [
+        "Digital products",
+        "AI assistance",
+        "Business competition",
+        "Verified profit",
+        "Solo"
+      ],
+      "research": {
+        "snapshotAt": "2026-11-29T20:42:00Z",
+        "status": "qualified",
+        "origin": "30 November supplied spreadsheet, row 65; root primary-rule review",
+        "deadlineText": "16 December 2026 13:00 UTC.",
+        "cashText": "USD 150,000 after 28 November increase.",
+        "sourceNotes": [
+          {
+            "url": "https://www.ship-or-die.com/100k-hackathon/rules",
+            "summary": "Root directly reviewed revised cash, AI scope, eligibility and cutoff; follow-up fetch unavailable."
+          },
+          {
+            "url": "https://www.ship-or-die.com/100k-hackathon",
+            "summary": "Indexed landing can retain older $100,000 pool; rules take precedence."
+          },
+          {
+            "url": "https://www.ship-or-die.com/terms",
+            "summary": "Operator is JustShipIt Pte. Ltd., Singapore."
+          }
+        ]
+      }
+    },
+    {
       "id": "hetic-ai-agents-founders-2026",
       "title": "AI Agents for Founders Challenge — HETIC 2026",
       "organizer": "HETIC",
@@ -1805,6 +2169,112 @@
             "url": "https://ai-agents-founders-hetic-26.devpost.com/rules"
           }
         ]
+      }
+    },
+    {
+      "id": "meta-horizon-game-build-2026",
+      "title": "Meta Horizon Creator Competition: Game Build",
+      "organizer": "Meta Platforms, Inc.",
+      "category": "game-development",
+      "url": "https://mhcp-game-build.devpost.com/",
+      "rulesUrl": "https://mhcp-game-build.devpost.com/rules",
+      "summary": "Publish a mobile game using Horizon Create or Horizon Studio. Active creator-program membership and tool access are required.",
+      "startsAt": "2026-11-23T18:00:00Z",
+      "deadline": "2026-12-18T21:00:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "19 December 2026, 2:30 AM IST",
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligible",
+      "teamSize": "Solo or 2–10",
+      "entryFee": "Free",
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-11-29T20:48:29Z",
+      "researchLead": false,
+      "reviewReason": "Official contest rules and linked organizer material checked for this spreadsheet review.",
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "Built-in AI creation allowed",
+        "detail": "The competition requires Horizon Create/Studio; Meta documents their prompt-driven game, asset and script generation. This verifies built-in AI, not blanket permission for every external tool.",
+        "evidence": {
+          "url": "https://developers.meta.com/blog/meta-connect-recap/",
+          "kind": "summary",
+          "quote": "Meta describes Horizon Create and Studio as AI-assisted game-generation tools."
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "India explicitly listed; 18+/local majority. Every team member needs an active Meta account and MHCP membership in good standing at entry and payout.",
+        "evidence": {
+          "url": "https://mhcp-game-build.devpost.com/rules",
+          "kind": "summary",
+          "quote": "India is an eligible jurisdiction; membership requirements apply."
+        }
+      },
+      "cashPrize": {
+        "amount": 1000000,
+        "currency": "USD",
+        "usdAmount": 1000000,
+        "display": "US$1,000,000",
+        "confirmedFiat": true,
+        "note": "Five genre podiums total $725,000; twenty $10,000 awards and three $25,000 awards complete the pool."
+      },
+      "prizeEvidence": {
+        "url": "https://mhcp-game-build.devpost.com/rules",
+        "kind": "summary",
+        "quote": "The competition awards cash across genre and additional categories."
+      },
+      "conditions": [
+        "Horizon Create/Studio access is mandatory; joining Devpost alone does not grant access. Existing MHCP members can request priority access.",
+        "Build an English-language mobile game in one of the five specified genres; publish publicly for the first time during the contest.",
+        "Prior Game Prototype winners and expanded versions are excluded. Keep the submitted game unchanged after the deadline until results.",
+        "One submitted entry per individual or team representative and one award per entry. Winners need a bank account and verification/tax documents."
+      ],
+      "extraSources": [
+        {
+          "label": "Access and entry FAQ",
+          "url": "https://mhcp-game-build.devpost.com/details/faq"
+        },
+        {
+          "label": "Mandatory platform and genre requirements",
+          "url": "https://mhcp-game-build.devpost.com/details/design-guidance"
+        },
+        {
+          "label": "Meta's AI game creation description",
+          "url": "https://developers.meta.com/blog/meta-connect-recap/"
+        }
+      ],
+      "research": {
+        "snapshotAt": "2026-11-29T20:48:29Z",
+        "status": "qualified",
+        "origin": "30 November 2026 supplied spreadsheet review",
+        "sourceNotes": [
+          {
+            "url": "https://mhcp-game-build.devpost.com/rules",
+            "summary": "US sponsor, India eligibility, cash and entry dates."
+          },
+          {
+            "url": "https://mhcp-game-build.devpost.com/details/faq",
+            "summary": "Platform-access and membership gate."
+          },
+          {
+            "url": "https://developers.meta.com/blog/meta-connect-recap/",
+            "summary": "Explicit platform AI-generation capabilities; permission scoped to the mandated tools."
+          }
+        ],
+        "deadlineText": "19 December 2026, 2:30 AM IST",
+        "cashText": "USD 1,000,000 cash total"
+      },
+      "tags": [
+        "Meta Horizon",
+        "Mobile games",
+        "AI game builder",
+        "Membership required"
+      ],
+      "deadlineEvidence": {
+        "url": "https://mhcp-game-build.devpost.com/rules",
+        "kind": "summary",
+        "quote": "Entry closes 18 December 2026 at 1 PM Pacific."
       }
     },
     {
@@ -5945,23 +6415,212 @@
       "url": "https://www.taleworlds.com/en/News/615",
       "access": "Direct official event/rule review",
       "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.reddit.com",
+      "name": "www.reddit.com",
+      "url": "https://www.reddit.com/r/hackathon/comments/1y4ef0l/were_calling_creators_worldwide_to_imagine_build/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "mindblown.ai",
+      "name": "mindblown.ai",
+      "url": "https://mindblown.ai/cup",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "picsart.com",
+      "name": "picsart.com",
+      "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "mhcp-game-build.devpost.com",
+      "name": "mhcp-game-build.devpost.com",
+      "url": "https://mhcp-game-build.devpost.com/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "pico-space-program.devpost.com",
+      "name": "pico-space-program.devpost.com",
+      "url": "https://pico-space-program.devpost.com/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.ship-or-die.com",
+      "name": "www.ship-or-die.com",
+      "url": "https://www.ship-or-die.com/100k-hackathon/rules",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "imaginecup.microsoft.com",
+      "name": "imaginecup.microsoft.com",
+      "url": "https://imaginecup.microsoft.com/en-us",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "battlecode.org",
+      "name": "battlecode.org",
+      "url": "https://battlecode.org/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "pokerbots.org",
+      "name": "pokerbots.org",
+      "url": "https://pokerbots.org/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "mod-docs.playinzoi.com",
+      "name": "mod-docs.playinzoi.com",
+      "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.newimages.art",
+      "name": "www.newimages.art",
+      "url": "https://www.newimages.art/calls-for-projects",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "unity.com",
+      "name": "unity.com",
+      "url": "https://unity.com/unity-fellowship",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "ec.europa.eu",
+      "name": "ec.europa.eu",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVVGIM",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "griffingp.com",
+      "name": "griffingp.com",
+      "url": "https://griffingp.com/special-opportunities-fund/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "learn.microsoft.com",
+      "name": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/gaming/game-publishing/onboarding/onboarding-pitch-your-game",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "indie-fund.com",
+      "name": "indie-fund.com",
+      "url": "https://indie-fund.com/apply",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "kepler-interactive.com",
+      "name": "kepler-interactive.com",
+      "url": "https://kepler-interactive.com/form",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "krafton.in",
+      "name": "krafton.in",
+      "url": "https://krafton.in/kigi/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.innersloth.com",
+      "name": "www.innersloth.com",
+      "url": "https://www.innersloth.com/outersloth/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.playstation.com",
+      "name": "www.playstation.com",
+      "url": "https://www.playstation.com/en-in/india-hero-project/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "contentfund.ukgamesfund.com",
+      "name": "contentfund.ukgamesfund.com",
+      "url": "https://contentfund.ukgamesfund.com/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.wingsfund.me",
+      "name": "www.wingsfund.me",
+      "url": "https://www.wingsfund.me/pitch/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.unrealengine.com",
+      "name": "www.unrealengine.com",
+      "url": "https://www.unrealengine.com/megagrants",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "elevate.startupkarnataka.in",
+      "name": "elevate.startupkarnataka.in",
+      "url": "https://elevate.startupkarnataka.in/public/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "startuptn.in",
+      "name": "startuptn.in",
+      "url": "https://startuptn.in",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "blog.google",
+      "name": "blog.google",
+      "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-play-accelerator-india/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "buenosaires.gob.ar",
+      "name": "buenosaires.gob.ar",
+      "url": "https://buenosaires.gob.ar/desarrolloeconomico/industrias-creativas/ba-desarrolla-videojuegos",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
     }
   ],
   "refresh": {
     "mode": "manual",
-    "lastAttemptAt": "2026-11-29T19:33:23.553190+00:00",
-    "lastCompletedAt": "2026-11-29T19:33:23.553190+00:00",
-    "eventsChecked": 77,
+    "lastAttemptAt": "2026-11-29T20:53:33.319283+00:00",
+    "lastCompletedAt": "2026-11-29T20:53:33.319283+00:00",
+    "eventsChecked": 36,
     "sourceStatuses": [],
     "policy": "Targeted searches and direct official-source review. Automatic source rescanning is not enabled; individual evidence dates are preserved.",
     "discovery": {
       "status": "manual",
-      "lastAttemptAt": "2026-11-29T19:33:23.553190+00:00",
+      "lastAttemptAt": "2026-11-29T20:53:33.319283+00:00",
       "message": "Individual organizer sites and event directories are considered. Search leads require official-rule verification."
     },
     "publication": {
-      "builtAt": "2026-11-29T19:34:47Z",
-      "published": 44,
+      "builtAt": "2026-11-29T21:09:21Z",
+      "published": 49,
       "excluded": 72,
       "exclusionReasons": {
         "ai_not_confirmed": 17,
@@ -5980,11 +6639,11 @@
       "maxVerificationAgeDays": 7
     }
   },
-  "researchUpdatedAt": "2026-11-29T19:33:23.553190+00:00",
+  "researchUpdatedAt": "2026-11-29T20:53:33.319283+00:00",
   "researchSnapshot": "research-coverage.json",
   "publicationPolicy": {
     "allowUnconfirmedIndianEligibility": true,
-    "policyUpdatedAt": "2026-11-29T19:33:23.553190+00:00",
+    "policyUpdatedAt": "2026-11-29T20:53:33.319283+00:00",
     "note": "User requested inclusion of AI-and-cash-reviewed events even when Indian eligibility is uncertain. Such listings carry an explicit eligibility-unconfirmed marker; known India exclusions still fail.",
     "excludedOrganizerCountries": [
       "CN"
@@ -6854,27 +7513,27 @@
   "coverage": {
     "categories": {
       "coding": {
-        "eligible": 9,
+        "eligible": 10,
         "eligibilityUnconfirmed": 4,
-        "listed": 13,
+        "listed": 14,
         "underReview": 4
       },
       "game-development": {
-        "eligible": 9,
-        "eligibilityUnconfirmed": 4,
-        "listed": 13,
+        "eligible": 11,
+        "eligibilityUnconfirmed": 5,
+        "listed": 16,
         "underReview": 3
       },
       "other": {
-        "eligible": 14,
+        "eligible": 15,
         "eligibilityUnconfirmed": 4,
-        "listed": 18,
+        "listed": 19,
         "underReview": 1
       }
     },
-    "eligible": 32,
-    "eligibilityUnconfirmed": 12,
-    "listed": 44,
+    "eligible": 36,
+    "eligibilityUnconfirmed": 13,
+    "listed": 49,
     "underReview": 8
   }
 }
