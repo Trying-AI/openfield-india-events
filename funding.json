@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T21:38:22.718980+00:00",
+  "checkedAt": "2026-12-06T01:11:53.502620+00:00",
   "policy": "Funding is separate from cash-prize competitions. Unknown AI policy and India eligibility are labelled. Known geographic or AI exclusions are shown only in restricted research. No China-based tournaments are recommended. Funding amounts are not cash prize pools.",
   "opportunities": [
     {
@@ -15,7 +15,7 @@
         "Enter a qualifying monthly EdenSpark jam with a new themed game, published on EdenSpark and itch.io. Annual grant selection is separate; finalists are primarily monthly winners, with discretionary additions.",
         "Organizer retains discretion to withhold awards; verification and payment-provider conditions apply. Promotional licence is perpetual. Grant-specific recoup/equity agreement is not published."
       ],
-      "notes": "General programme rechecked: annual grants remain distinct from $5,000 monthly cash jams. New Game Jam #5 launched December 1; its separate cash listing is verified independently.",
+      "notes": "Annual grants and legal rules rechecked; game-jam cash pools remain separate. AI disclosure and lawful prize delivery conditions remain.",
       "sources": [
         {
           "url": "https://edenspark.io/en/gamejam",
@@ -32,14 +32,15 @@
       ],
       "id": "funding-sheet-228",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Selected annual grants: $15k–$50k",
       "windowLabel": "Series ongoing; Game Jam #5 launched 1 December",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "General programme rechecked: annual grants remain distinct from $5,000 monthly cash jams. New Game Jam #5 launched December 1; its separate cash listing is verified independently.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Annual grants and legal rules rechecked; game-jam cash pools remain separate. AI disclosure and lawful prize delivery conditions remain.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 229,
@@ -55,7 +56,7 @@
         "Published RUN game needs an in-app purchase or rewarded ad and standard analytics. Selection is discretionary.",
         "Bonuses depend on retention, revenue and advertising-return milestones; up to US$5,000 revenue match. Paid through the usual revenue-share payout account. No exclusivity or recoup from revenue share."
       ],
-      "notes": "Current page reconfirms December 18 application cutoff, January 4 earning end, up to $10,000 conditional cash bonuses and $5,000 ads. Payment depends on measured milestones; ads are not cash.",
+      "notes": "Programme still accepts published RUN games through 18 December. Up to $10,000 is conditional cash; $5,000 is advertising spend. AI-specific permission and Indian payout support remain unconfirmed.",
       "sources": [
         {
           "url": "https://events.run.world/events/keep-going/",
@@ -64,15 +65,16 @@
       ],
       "id": "funding-sheet-229",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Up to $10,000 cash + $5,000 advertising",
       "windowLabel": "Apply by 18 Dec 2026; exact time unpublished",
       "closesAt": null,
       "excludedByPreference": false,
       "closeDate": "2026-12-18",
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current page reconfirms December 18 application cutoff, January 4 earning end, up to $10,000 conditional cash bonuses and $5,000 ads. Payment depends on measured milestones; ads are not cash.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Programme still accepts published RUN games through 18 December. Up to $10,000 is conditional cash; $5,000 is advertising spend. AI-specific permission and Indian payout support remain unconfirmed.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 230,
@@ -82,13 +84,13 @@
       "fundingType": "Nonrecoupable development grant; no equity, revenue share or exclusivity",
       "amountText": "US$50,000 gross per selected project; ten recipients.",
       "indiaStatus": "Eligible by published rules: India is not excluded. Independent 18+/majority individual or valid entity, lawful own-name bank account and verification required.",
-      "aiStatus": "Unconfirmed: no explicit AI-use rule found in Fellowship page or governing terms.",
+      "aiStatus": "Allowed with rights clearance: the current FAQ accepts AI-generated content if you own or hold the necessary rights. Tool-use disclosure is not required.",
       "terms": [
         "Applications close 18 December 2026 at 17:00 Eastern (19 December 03:30 IST).",
         "Unity commercial game expected about a year from launch at March 2027 kickoff, with intended commercial release before 1 March 2028. Playable demo, video and roadmap requested.",
         "Signed grant agreement, bank and tax forms required. Grant is a one-time development payment; misuse, ineligibility or abandonment can trigger repayment."
       ],
-      "notes": "Current FAQ reconfirms 10 selected teams, $50,000 nonrecoupable cash each and December 18 at 17:00 ET. Playable Unity game roughly one year from release required.",
+      "notes": "Current FAQ now explicitly accepts AI-generated content when the applicant owns or holds all necessary rights. The $50,000 grant and December 18 Eastern deadline remain.",
       "sources": [
         {
           "url": "https://unity.com/unity-fellowship",
@@ -101,14 +103,15 @@
       ],
       "id": "funding-sheet-230",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "$50,000 grant per selected project",
       "windowLabel": "19 Dec 2026, 3:30 AM IST",
       "closesAt": "2026-12-18T22:00:00Z",
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current FAQ reconfirms 10 selected teams, $50,000 nonrecoupable cash each and December 18 at 17:00 ET. Playable Unity game roughly one year from release required.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Current FAQ now explicitly accepts AI-generated content when the applicant owns or holds all necessary rights. The $50,000 grant and December 18 Eastern deadline remain.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 231,
@@ -124,7 +127,7 @@
         "European game/XR/audiovisual producer with qualifying recent commercial track record; funds preproduction through first prototype.",
         "Associated partners generally bear their own costs. Eligible beneficiaries must satisfy MEDIA-country and European ownership requirements."
       ],
-      "notes": "EU portal did not expose text; official national desk reconfirms February 2 deadline, European entity/ownership rules, €200,000 maximum and 60% funding rate. Retain restricted status.",
+      "notes": "Official EU portal exposes no readable call details in this check; prior country-restricted review retained.",
       "sources": [
         {
           "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVVGIM",
@@ -147,8 +150,9 @@
       "closesAt": null,
       "excludedByPreference": false,
       "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "EU portal did not expose text; official national desk reconfirms February 2 deadline, European entity/ownership rules, €200,000 maximum and 60% funding rate. Retain restricted status.",
-      "verificationLevel": "primary-page"
+      "refreshNote": "Official EU portal exposes no readable call details in this check; prior country-restricted review retained.",
+      "verificationLevel": "partial-refresh",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 232,
@@ -163,7 +167,7 @@
         "Official site invites submissions to indie@griffingp.com with pitch deck, budget, playable build and 10–15 minute gameplay video. No cutoff published.",
         "Revenue-share percentage, recoup order and individual deal size require agreement; do not assume the spreadsheet’s reported few-hundred-thousand-to-US$5m range."
       ],
-      "notes": "Official page still invites pitches with deck, budget, build and 10–15 minute gameplay video. $100 million is the whole fund, not a per project grant.",
+      "notes": "Official page still invites game pitches with budget, playable build and 10–15 minute gameplay video. The $100 million figure is the fund size, not a per-game award; commercial terms remain project-specific.",
       "sources": [
         {
           "url": "https://griffingp.com/special-opportunities-fund/",
@@ -176,14 +180,15 @@
       ],
       "id": "funding-sheet-232",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Project amount unpublished",
       "windowLabel": "Rolling pitch; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Official page still invites pitches with deck, budget, build and 10–15 minute gameplay video. $100 million is the whole fund, not a per project grant.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Official page still invites game pitches with budget, playable build and 10–15 minute gameplay video. The $100 million figure is the fund size, not a per-game award; commercial terms remain project-specific.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 233,
@@ -198,7 +203,7 @@
         "Submit through Xbox Partner Dashboard and select the relevant program. Funding review is separate from publishing approval.",
         "Port support requires neither exclusivity nor company equity. Prototype funding is also offered, with project-specific terms."
       ],
-      "notes": "Current Microsoft guidance reconfirms dashboard pitches and discretionary programme-specific funding review. Earlier official support terms remain linked; no public amount or AI rule added.",
+      "notes": "Microsoft’s pitch guide is now marked archived and points to docs.xbox.com. The published dashboard route and earlier official nonrecoupable porting/prototype support remain linked; current detailed documentation was not fully accessible.",
       "sources": [
         {
           "url": "https://learn.microsoft.com/en-us/gaming/game-publishing/onboarding/onboarding-pitch-your-game",
@@ -221,8 +226,9 @@
       "closesAt": null,
       "excludedByPreference": false,
       "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current Microsoft guidance reconfirms dashboard pitches and discretionary programme-specific funding review. Earlier official support terms remain linked; no public amount or AI rule added.",
-      "verificationLevel": "primary-page"
+      "refreshNote": "Microsoft’s pitch guide is now marked archived and points to docs.xbox.com. The published dashboard route and earlier official nonrecoupable porting/prototype support remain linked; current detailed documentation was not fully accessible.",
+      "verificationLevel": "partial-refresh",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 234,
@@ -238,7 +244,7 @@
         "Official summary: repay initial investment first, then 25% revenue share until total return reaches twice the investment or two years after launch, whichever comes first. Remaining obligations expire after two years.",
         "Budget generally paid in two portions; current contract controls."
       ],
-      "notes": "Application and About pages rechecked: playable prototype, usual $10,000–50,000 range and recoupment followed by 25% revenue share until 2x return or two years.",
+      "notes": "Live application and About pages reconfirm a playable prototype, usual $10,000–50,000 funding and investment repayment followed by limited revenue sharing.",
       "sources": [
         {
           "url": "https://indie-fund.com/apply",
@@ -255,14 +261,15 @@
       ],
       "id": "funding-sheet-234",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Usually $10,000–$50,000",
       "windowLabel": "Rolling pitch; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Application and About pages rechecked: playable prototype, usual $10,000–50,000 range and recoupment followed by 25% revenue share until 2x return or two years.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Live application and About pages reconfirm a playable prototype, usual $10,000–50,000 funding and investment repayment followed by limited revenue sharing.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 235,
@@ -278,7 +285,7 @@
         "Premium PC/console focus; AR/VR and mobile-first pitches accepted. Blockchain, NFT and advergaming content excluded.",
         "Playable build or proof of concept strongly expected; concise pitch and a credible development/release plan."
       ],
-      "notes": "Current Kepler/Kowloon inbound page still accepts playable premium PC/console pitches; no fixed amount/deadline. Blockchain, NFT and advergaming unsupported.",
+      "notes": "Current intake page still accepts premium PC/console project pitches; it excludes blockchain, NFT and advergaming projects. India, AI and financial deal terms are unpublished.",
       "sources": [
         {
           "url": "https://www.kowloonnights.com/contact-us",
@@ -299,14 +306,15 @@
       ],
       "id": "funding-sheet-235",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Project amount unpublished",
       "windowLabel": "Rolling pitch; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current Kepler/Kowloon inbound page still accepts playable premium PC/console pitches; no fixed amount/deadline. Blockchain, NFT and advergaming unsupported.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Current intake page still accepts premium PC/console project pitches; it excludes blockchain, NFT and advergaming projects. India, AI and financial deal terms are unpublished.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 236,
@@ -322,7 +330,7 @@
         "Six months to one year typical; funds paid against agreed milestones; creators retain IP. Funding does not include publishing.",
         "Current page requires company registration, but older FAQ permits unregistered student teams; students should obtain clarification before relying on that exception."
       ],
-      "notes": "Landing and FAQ rechecked: India entity/18+, $50,000–150,000 milestone finance, recoupable, IP retained. Older student exception conflicts with current company-registration requirement.",
+      "notes": "Current landing and FAQ reconfirm $50,000–150,000 recoupable milestone funding. Later-stage mobile/PC projects are also considered. Company-registration requirement still conflicts with the older student-team FAQ exception.",
       "sources": [
         {
           "url": "https://krafton.in/kigi/",
@@ -339,14 +347,15 @@
       ],
       "id": "funding-sheet-236",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Typically $50,000–$150,000",
       "windowLabel": "Application link available; cutoff unpublished",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Landing and FAQ rechecked: India entity/18+, $50,000–150,000 milestone finance, recoupable, IP retained. Older student exception conflicts with current company-registration requirement.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Current landing and FAQ reconfirm $50,000–150,000 recoupable milestone funding. Later-stage mobile/PC projects are also considered. Company-registration requirement still conflicts with the older student-team FAQ exception.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 237,
@@ -362,7 +371,7 @@
         "Pitch deck requires budget and production schedule; playable build/demo is optional. Form submission only, not unsolicited email.",
         "Developer keeps game/IP/company rights; contract governs recoupment and revenue sharing."
       ],
-      "notes": "Current page explicitly rejects AI-generated games. Keep restricted; $50,000–2 million is a typical request range, not a grant promise.",
+      "notes": "Pitch criteria still exclude AI-generated games; kept in restricted research.",
       "sources": [
         {
           "url": "https://www.innersloth.com/outersloth/",
@@ -375,14 +384,15 @@
       ],
       "id": "funding-sheet-237",
       "bucket": "restricted",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Typical project funding US$50,000–2 million; not a prize pool or guaranteed grant.",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current page explicitly rejects AI-generated games. Keep restricted; $50,000–2 million is a typical request range, not a grant promise.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Pitch criteria still exclude AI-generated games; kept in restricted research.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 238,
@@ -399,7 +409,7 @@
         "Funding is recoupable and released against approved milestones. Publishing, if offered, is separately negotiated.",
         "Prepare a game/studio pitch, budget and playable build for review. No application fee."
       ],
-      "notes": "Current page reconfirms open applications, India entity, at least 50% India development and minimum$100,000 request; financing is recoupable.",
+      "notes": "Open applications and FAQ rechecked: Indian entity, at least 50% India development for international teams and minimum $100,000 request; funding remains recoupable.",
       "sources": [
         {
           "url": "https://www.playstation.com/en-in/india-hero-project/",
@@ -408,14 +418,15 @@
       ],
       "id": "funding-sheet-238",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Minimum request $100,000; recoupable",
       "windowLabel": "Rolling applications; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current page reconfirms open applications, India entity, at least 50% India development and minimum$100,000 request; financing is recoupable.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Open applications and FAQ rechecked: Indian entity, at least 50% India development for international teams and minimum $100,000 request; funding remains recoupable.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 239,
@@ -431,7 +442,7 @@
         "Eligible countries: Saudi Arabia, UAE, Egypt, Morocco, Algeria, Jordan, Oman, Bahrain, Kuwait, Qatar, Tunisia and Iraq.",
         "Funding is recoupable and milestone-based; publishing is separate. No application fee."
       ],
-      "notes": "Second-cohort call is open but requires eligible MENA legal entity and at least 50% local development. An India-only studio does not qualify.",
+      "notes": "Second-cohort applications remain open but require a listed MENA country entity and regional development. Kept restricted for India-only applicants.",
       "sources": [
         {
           "url": "https://www.playstation.com/en-au/mena-hero-project/",
@@ -440,14 +451,15 @@
       ],
       "id": "funding-sheet-239",
       "bucket": "restricted",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Minimum funding request: US$100,000; award is not guaranteed.",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Second-cohort call is open but requires eligible MENA legal entity and at least 50% local development. An India-only studio does not qualify.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Second-cohort applications remain open but require a listed MENA country entity and regional development. Kept restricted for India-only applicants.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 240,
@@ -465,7 +477,7 @@
         "Grant intervention is normally below half the total project budget.",
         "70% is paid in advance; the remaining 30% requires the financing leverage claimed in the application to be secured."
       ],
-      "notes": "Current Content Fund still takes expressions of interest for £100,000–250,000 grants; UK entity / PAYE / UK development conditions remain. Keep restricted.",
+      "notes": "Expressions of interest remain open for £100,000–250,000 grants, but UK company, founder and employment requirements remain. Kept restricted.",
       "sources": [
         {
           "url": "https://contentfund.ukgamesfund.com/",
@@ -474,14 +486,15 @@
       ],
       "id": "funding-sheet-240",
       "bucket": "restricted",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "£100,000–£250,000 per grant; associated third-party financing is required.",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current Content Fund still takes expressions of interest for £100,000–250,000 grants; UK entity / PAYE / UK development conditions remain. Keep restricted.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Expressions of interest remain open for £100,000–250,000 grants, but UK company, founder and employment requirements remain. Kept restricted.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 241,
@@ -499,7 +512,7 @@
         "Homepage advertises retention of IP/publishing rights and a 50/50 revenue share until recoupment; final contract determines the deal.",
         "VR/mobile-only, free-to-play and already-in-Early-Access games are among the exclusions."
       ],
-      "notes": "Current pitch/FAQ retains women/gender-diverse leadership and playable premium PC requirements. Entirely AI-generated games banned; limited AI permission unstated. Commercial revshare, not grant.",
+      "notes": "Current FAQ explicitly excludes entirely AI-generated games. Limited AI-assistance permission remains unstated; leadership and premium-PC criteria still apply.",
       "sources": [
         {
           "url": "https://www.wingsfund.me/pitch/",
@@ -516,14 +529,15 @@
       ],
       "id": "funding-sheet-241",
       "bucket": "restricted",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "Up to $500,000 project budget",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current pitch/FAQ retains women/gender-diverse leadership and playable premium PC requirements. Entirely AI-generated games banned; limited AI permission unstated. Commercial revshare, not grant.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Current FAQ explicitly excludes entirely AI-generated games. Limited AI-assistance permission remains unstated; leadership and premium-PC criteria still apply.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 242,
@@ -540,7 +554,7 @@
         "No 2027 Cycle 1 dates were published on the reviewed page.",
         "Program supports Unreal Engine indie games, UEFN experiences, engine migration and relevant real-time 3D/open-source projects."
       ],
-      "notes": "Current calendar still shows 2026 cycle 2 submissions ended September 4; December 7–11 are notices, not application dates. No 2027 submission window confirmed.",
+      "notes": "Submission window still ended 4 September 2026. December 7–11 is notification time, not an application window. No next-cycle dates verified.",
       "sources": [
         {
           "url": "https://www.unrealengine.com/megagrants",
@@ -549,14 +563,15 @@
       ],
       "id": "funding-sheet-242",
       "bucket": "watch",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "2027 award amounts are not announced on the retrieved current program page. The sheet’s US$5,000–250,000 / exceptional US$500,000 range was not confirmed for 2027.",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current calendar still shows 2026 cycle 2 submissions ended September 4; December 7–11 are notices, not application dates. No 2027 submission window confirmed.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Submission window still ended 4 September 2026. December 7–11 is notification time, not an application window. No next-cycle dates verified.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 243,
@@ -573,7 +588,7 @@
         "Minorities requires at least 51% qualifying minority ownership, a valid Karnataka minority certificate, incorporation within 10 years and turnover below ₹200 crore.",
         "Funding follows evaluation, agreement and milestones; ordinary game development does not automatically qualify as deep tech."
       ],
-      "notes": "Official portal reconfirms both calls through December 14 at 17:00 IST. NxT up to ₹1crore requires deeptech and relocation to Karnataka for outside-state winners; Minority call up to ₹50lakh has separate ownership/certificate rules.",
+      "notes": "NxT and Minorities remain open through 14 December at 17:00 IST. The newly listed Unnati call has a different January deadline and is recorded separately.",
       "sources": [
         {
           "url": "https://elevate.startupkarnataka.in/public/",
@@ -582,14 +597,15 @@
       ],
       "id": "funding-sheet-243",
       "bucket": "active",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "NxT up to ₹1 crore; Minorities up to ₹50 lakh",
       "windowLabel": "14 Dec 2026, 5:00 PM IST",
       "closesAt": "2026-12-14T11:30:00Z",
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Official portal reconfirms both calls through December 14 at 17:00 IST. NxT up to ₹1crore requires deeptech and relocation to Karnataka for outside-state winners; Minority call up to ₹50lakh has separate ownership/certificate rules.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "NxT and Minorities remain open through 14 December at 17:00 IST. The newly listed Unnati call has a different January deadline and is recorded separately.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 244,
@@ -605,7 +621,7 @@
         "No current primary announcement establishing an open TANSEED 9.0 call was found.",
         "The main portal was not text-readable. Older guidelines and annual recurrence do not establish a current deadline."
       ],
-      "notes": "Official portal remains a JavaScript shell. Targeted official-domain search recovered historical policy but no verified current TANSEED call. Keep next-call watch; no fresh open claim.",
+      "notes": "StartupTN remains JavaScript-only in the text reader. No current TANSEED round or deadline verified.",
       "sources": [
         {
           "url": "https://startuptn.in",
@@ -624,8 +640,9 @@
       "closesAt": null,
       "excludedByPreference": false,
       "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Official portal remains a JavaScript shell. Targeted official-domain search recovered historical policy but no verified current TANSEED call. Keep next-call watch; no fresh open claim.",
-      "verificationLevel": "partial-primary-no-open-call-confirmed"
+      "refreshNote": "StartupTN remains JavaScript-only in the text reader. No current TANSEED round or deadline verified.",
+      "verificationLevel": "partial-refresh",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 245,
@@ -642,7 +659,7 @@
         "Projects must serve charitable purposes and support UN Sustainable Development Goals.",
         "Recipients report how funding was used; nonprofit fiscal sponsorship may be needed."
       ],
-      "notes": "Current FAQ still says applications reopen 2027; dates/amount not announced. Current Unity/prototype/legal-entity requirements retained.",
+      "notes": "Official FAQ still says applications reopen in 2027, without dates. Keep on the watch list.",
       "sources": [
         {
           "url": "https://unity.com/humanity",
@@ -655,14 +672,15 @@
       ],
       "id": "funding-sheet-245",
       "bucket": "watch",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "2027 funding amount is not announced. The 2026 total pool was US$600,000 across multiple projects, not a per project award.",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Current FAQ still says applications reopen 2027; dates/amount not announced. Current Unity/prototype/legal-entity requirements retained.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Official FAQ still says applications reopen in 2027, without dates. Keep on the watch list.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 246,
@@ -678,7 +696,7 @@
         "Support covers AI integration, app quality, security, growth and monetization.",
         "No current primary next-cohort application dates were found."
       ],
-      "notes": "Official August 2026 article is a selected-cohort announcement, not a new call. Support-only accelerator stays in watch; no cash invented.",
+      "notes": "Official announcement describes the selected 2026 cohort; no new intake or direct cash award confirmed.",
       "sources": [
         {
           "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-play-accelerator-india/",
@@ -687,14 +705,15 @@
       ],
       "id": "funding-sheet-246",
       "bucket": "watch",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "amountSummary": "No cash funding or prize is stated. The announced 2026 program provides three months of support.",
       "windowLabel": "See current status and terms",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Official August 2026 article is a selected-cohort announcement, not a new call. Support-only accelerator stays in watch; no cash invented.",
-      "verificationLevel": "primary-page"
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "refreshNote": "Official announcement describes the selected 2026 cohort; no new intake or direct cash award confirmed.",
+      "verificationLevel": "primary-page",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "sheetRow": 247,
@@ -711,7 +730,7 @@
         "Company tracks require at least one year of economic activity; advanced and high-impact tracks also require prior published games.",
         "Grants do not need to be repaid, but spending must be documented."
       ],
-      "notes": "Primary page/FAQ timed out; indexed government page and November 2026 order reconfirm cutoff 25 November 16:00 BuenosAires and city-based applicants. Closed/restricted retained.",
+      "notes": "Official Buenos Aires page could not be retrieved. Prior closed/restricted review retained.",
       "sources": [
         {
           "url": "https://buenosaires.gob.ar/desarrolloeconomico/industrias-creativas/ba-desarrolla-videojuegos",
@@ -730,8 +749,9 @@
       "closesAt": null,
       "excludedByPreference": false,
       "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
-      "refreshNote": "Primary page/FAQ timed out; indexed government page and November 2026 order reconfirm cutoff 25 November 16:00 BuenosAires and city-based applicants. Closed/restricted retained.",
-      "verificationLevel": "indexed-primary-rules"
+      "refreshNote": "Official Buenos Aires page could not be retrieved. Prior closed/restricted review retained.",
+      "verificationLevel": "partial-refresh",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
     },
     {
       "id": "funding-anifilm-game-pitch-arena-2027",
@@ -747,14 +767,14 @@
       "aiStatus": "Unknown: no AI creation-tool policy in the checked pitching rules. Festival film AI rules do not establish permission here.",
       "windowLabel": "Apply by 31 January 2027; cutoff time unstated",
       "closeDate": "2027-01-31",
-      "reviewedAt": "2026-12-01T21:35:04.103063+00:00",
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
       "terms": [
         "Selected teams must attend in person in Liberec, Czech Republic at their own expense; pitching takes place during Anifilm, 4–9 May 2027.",
         "English materials and pitch required. Two tracks: experimental/artistic/student projects and established/wide-audience genres; up to 8 projects per track.",
         "Prepare a 3-minute pitch with gameplay, visuals, business model and sales estimates. Selected projects announced 8 March; online mentoring 19 April–3 May.",
         "The stated award is a grant; no equity or recoupment terms were published in the checked rules. Confirm award contract and payment conditions."
       ],
-      "notes": "Discovered by following the official industry-programme link from spreadsheet row 217. Kept separate from the regular Anifilm videogame awards and from cash-prize counts.",
+      "notes": "Official call, announcement and rules PDF rechecked: €10,000 grant fund, January 31 deadline, in-person self-funded attendance. India eligibility and AI policy remain unconfirmed.",
       "sources": [
         {
           "url": "https://www.anifilm.cz/en/game-pitch-arena-2027",
@@ -768,7 +788,120 @@
           "url": "https://www.anifilm.cz/blog/game-pitch-arena-za-podpory-nadace-ppf-2027-prihlasovani-prave-spusteno",
           "note": "Official dated application announcement."
         }
-      ]
+      ],
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
+      "verificationLevel": "primary-page",
+      "refreshNote": "Official call, announcement and rules PDF rechecked: €10,000 grant fund, January 31 deadline, in-person self-funded attendance. India eligibility and AI policy remain unconfirmed."
+    },
+    {
+      "id": "funding-elevate-unnati-2026",
+      "title": "Karnataka ELEVATE Unnati 2026",
+      "url": "https://elevate.startupkarnataka.in/public/",
+      "bucket": "active",
+      "status": "open",
+      "fundingType": "Milestone-based grant-in-aid",
+      "amountSummary": "Up to ₹50 lakh per selected startup",
+      "amountText": "Up to ₹50 lakh for prototype, validation, market development or scaling; subject to selection and milestone disbursement. Separate from the NxT and Minorities calls.",
+      "indiaStatus": "Karnataka-registered startups only. Qualifying SC/ST directors or partners must hold at least 55% equity throughout the project and have a Karnataka caste certificate with RD number.",
+      "aiStatus": "Unconfirmed: this call does not explicitly address AI coding assistants or generated game assets.",
+      "windowLabel": "4 Jan 2027, 5:00 PM IST",
+      "closesAt": "2027-01-04T11:30:00Z",
+      "terms": [
+        "Startup must be independent, no more than 10 years old, with turnover no more than ₹200 crore and no ELEVATE grant in the preceding three years.",
+        "Qualifying SC/ST owner must attend shortlisted in-person pitches. Innovation and programme selection requirements apply; a game project is not automatically eligible."
+      ],
+      "notes": "New call on the government portal; included as conditional startup funding, separate from cash-prize contests.",
+      "sources": [
+        {
+          "url": "https://elevate.startupkarnataka.in/public/",
+          "note": "Official Unnati grant cap, ownership conditions and January deadline."
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "verificationLevel": "primary-page",
+      "excludedByPreference": false
+    },
+    {
+      "id": "funding-nova-fellows-2027",
+      "title": "NOVA ’27 Fellows Program",
+      "url": "https://novagamesfoundation.org/fellows-program",
+      "bucket": "active",
+      "status": "announced",
+      "fundingType": "Nonrecoupable development grant; no equity or revenue share",
+      "amountSummary": "$100,000 per selected fellow",
+      "amountText": "US$100,000 paid against development milestones. A separate $500,000 Luminary Grant is only available to selected Fellows later; it is not guaranteed or directly open to applicants.",
+      "indiaStatus": "Conditional: only eligible programmes at 13 partner universities, graduating September 2025–August 2027. No Indian university is currently listed. Indian nationals with a qualifying overseas degree may fit; payment to India is unconfirmed.",
+      "aiStatus": "GenAI permitted with disclosure for the concept and intended game content. AI images in the concept must each be labelled; routine AI coding assistance is outside this declaration. Human creative authorship remains central.",
+      "windowLabel": "Announced: 7 Dec 2026–10 Jan 2027; cutoff time unstated",
+      "opensOn": "2026-12-07",
+      "closeDate": "2027-01-10",
+      "terms": [
+        "Individual applications only; propose a new original game, not an existing or capstone project.",
+        "Faculty recommendation, portfolio, game concept, execution plan and personal video required. The recommendation must arrive before submission.",
+        "Selected fellows sign a grant agreement and commit primarily to development for roughly 6–12 months. No visa sponsorship."
+      ],
+      "notes": "Applications are not yet open at the 6 December review. The overseas-degree requirement is essential; this is not a general grant for all Indian students.",
+      "sources": [
+        {
+          "url": "https://novagamesfoundation.org/fellows-program",
+          "note": "Grant amount and announced application window."
+        },
+        {
+          "url": "https://novagamesfoundation.org/eligibility",
+          "note": "Eligible university programmes and graduation window."
+        },
+        {
+          "url": "https://novagamesfoundation.org/faqs",
+          "note": "Milestone grant, foreign payments, individual applications and ownership."
+        },
+        {
+          "url": "https://novagamesfoundation.org/how-to-apply/game-concept",
+          "note": "Scoped GenAI permission, image labelling and declaration requirements."
+        },
+        {
+          "url": "https://novagamesfoundation.org/how-to-apply",
+          "note": "Required materials and faculty recommendation."
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "verificationLevel": "primary-page",
+      "excludedByPreference": false
+    },
+    {
+      "id": "funding-bright-gambit",
+      "title": "Bright Gambit — indie game project investment",
+      "url": "https://brightgambit.com/contact/",
+      "bucket": "active",
+      "status": "open-pitch-route",
+      "fundingType": "Game investment with revenue share; no company equity",
+      "amountSummary": "Project amount negotiated",
+      "amountText": "No current minimum or maximum stated on the reviewed official pages. Project investment with revenue share from day one; this is not a grant or cash-prize pool.",
+      "indiaStatus": "Unconfirmed: checked official pages do not specify India eligibility, country limits or payment access.",
+      "aiStatus": "Unconfirmed: no explicit AI-tool or generated-content policy in the checked funding and pitch pages.",
+      "windowLabel": "Pitch form available; no fixed cutoff published",
+      "closesAt": null,
+      "terms": [
+        "Pitch deck should cover the game, team, experience, budget and requested investment. A demo or prototype is helpful.",
+        "Official overview says no company equity or publishing claim and developer creative control is retained. Exact recoupment, revenue percentage and contract terms require agreement."
+      ],
+      "notes": "Public game-investment invitation and pitch form rechecked. Availability of the form does not guarantee a response or funding.",
+      "sources": [
+        {
+          "url": "https://brightgambit.com/",
+          "note": "Official game-investment model, no company equity/publishing claim and revenue share."
+        },
+        {
+          "url": "https://brightgambit.com/contact/",
+          "note": "Live pitch invitation and required materials."
+        }
+      ],
+      "reviewedAt": "2026-12-06T01:11:53.502620+00:00",
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "verificationLevel": "primary-page",
+      "excludedByPreference": false
     }
   ]
 }

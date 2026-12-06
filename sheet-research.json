@@ -1917,7 +1917,7 @@
       "kind": "Game jams – cash prizes",
       "novelty": "New lead",
       "url": "https://itch.io/jam/harvest",
-      "reviewStatus": "qualifies-with-restrictions",
+      "reviewStatus": "closed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "$ (unspecified) 1,000",
@@ -1925,19 +1925,19 @@
         "sheetRow": 10,
         "title": "Harvest — Hack Club × AMD",
         "url": "https://itch.io/jam/harvest",
-        "status": "qualifies-with-restrictions",
-        "prizeText": "$1,900 cash/cash-choice: $1,000 second-place option + $500 third + four $100 categories.",
-        "deadlineText": "5 December 2026, 04:59 UTC",
-        "indiaStatus": "India eligibility and payout unconfirmed; no exclusion found in published jam rules.",
-        "aiStatus": "AI coding assistance limited to one third; AI assets and descriptions prohibited.",
-        "notes": "Ages 13–18, teams of 1–3, browser build and open-source repository. Hardware and separate scholarship excluded.",
+        "status": "closed",
+        "prizeText": "US$1,900 cash / cash option. Includes second place's $1,000 cash alternative, third's $500 and four $100 categories. Excludes hardware, travel stipend and separate scholarships.",
+        "deadlineText": "5 December 2026, 3:29 PM IST (portal cutoff; entry closed)",
+        "indiaStatus": "Teenagers 13–18; age verification for winners. India participation and payout are not expressly confirmed.",
+        "aiStatus": "AI-assisted code may constitute at most one third of the project. No AI-generated art, music or game descriptions.",
+        "notes": "Current itch portal is closed and in voting. Portal displays December 5 09:59 UTC, later than the stored/body-derived December 5 04:59 UTC; both have passed. No verification timestamp renewed.",
         "sources": [
           {
-            "url": "https://itch.io/jam/harvest",
-            "note": "Official overview, schedule and relevant rules checked."
+            "url": "https://itch.io/jam/harvest"
           }
         ],
-        "checkedAt": "2026-12-01T21:35:23Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -2679,7 +2679,7 @@
       "kind": "Platform & AI-tool contests",
       "novelty": "New lead",
       "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "closed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "USD 5,000",
@@ -2687,19 +2687,20 @@
         "sheetRow": 36,
         "title": "Picsart × WAN 3.0: Game Worlds Challenge",
         "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
-        "status": "qualified-existing",
-        "prizeText": "US$25,000, five cash prizes.",
-        "deadlineText": "2 December 2026 09:00 UTC.",
-        "indiaStatus": "India eligible, 18+.",
-        "aiStatus": "WAN 3.0 required",
-        "notes": "Fresh official rules confirm five US$5,000 cash prizes, WAN 3.0 workflow, adult eligibility including India, and the near deadline. Picsart is the sole sponsor; not excluded because WAN is a partner tool.",
+        "status": "closed",
+        "prizeText": "US$25,000. Five winners receive USD 5,000 each, electronically.",
+        "deadlineText": "2 December 2026, 2:30 PM IST",
+        "indiaStatus": "Adults 18+; India is outside the named country exclusions.",
+        "aiStatus": "Use WAN 3.0 as the primary generation tool through Picsart.",
+        "notes": "Official contest page closed 2 December at 09:00 UTC; no extension found.",
         "sources": [
           {
             "url": "https://picsart.com/picsart-x-wan-3-0-game-worlds/",
-            "note": "Fresh official rules confirm five US$5,000 cash prizes, WAN 3.0 workflow, adult eligibility including India, and the near deadline. Picsart is the sole sponsor; not excluded because WAN is a partner tool."
+            "note": "Primary source inspected; see reason."
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:29Z",
+        "refreshAttemptAt": "2026-12-06T01:14:29Z"
       }
     },
     {
@@ -2766,7 +2767,7 @@
       "kind": "Platform & AI-tool contests",
       "novelty": "On current website",
       "url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "registration-closed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "USD 15,000",
@@ -2774,27 +2775,19 @@
         "sheetRow": 39,
         "title": "Playground Game Makers Challenge",
         "url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/",
-        "status": "qualified-existing",
-        "prizeText": "US$91,000 conservative total; gift cards excluded.",
-        "deadlineText": "6 December 2026 23:59 PT; access-request gate applies.",
-        "indiaStatus": "India eligible conditionally: Google One and approved international platform access.",
-        "aiStatus": "Google Playground generation required",
-        "notes": "Landing, guidelines and rules rechecked. India access form closes December 3 with unspecified hour; existing conservative registration gate retained. Approval is not guaranteed. Rules total $93k versus landing/guidelines $91k; lower amount retained.",
+        "status": "registration-closed",
+        "prizeText": "$91,000 cash conservatively counted. 3 × $15,000 + 6 × $5,000 + 8 × $2,000 per landing page/guidelines. Official rules instead allow nine Judges' Choice prizes, totaling $93,000. Gift cards in the $100,000+ headline are excluded.",
+        "deadlineText": "Request India access by December 3 (time unspecified); approved entrants submit by 7 December, 1:29 PM IST",
+        "indiaStatus": "Rules admit adults worldwide outside sanctioned countries. Indian creators need a Google One account and approved early access: submit the interest form by December 3. Approval is not guaranteed; organizers target a response within three days.",
+        "aiStatus": "Create the game using Playground's prompt-based game generation and conversational editing. The invitation expressly promotes this workflow; it does not establish unrestricted use of unrelated external AI tools.",
+        "notes": "The December 3 international early-access request cutoff has passed. Existing registrationDeadline must keep this off the main board for new Indian entrants. Already-approved creators may still submit until December 6 23:59 Pacific (December 7 07:59 UTC). No new broad eligibility claim.",
         "sources": [
           {
-            "url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/",
-            "note": "Landing, guidelines and rules rechecked. India access form closes December 3 with unspecified hour; existing conservative registration gate retained. Approval is not guaranteed. Rules total $93k versus landing/guidelines $91k; lower amount retained."
-          },
-          {
-            "url": "https://www.gamesforchange.org/wp-content/uploads/2026/11/PlaygroundGameMakersChallenge_OfficialRules.pdf",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
-          },
-          {
-            "url": "https://www.gamesforchange.org/wp-content/uploads/2026/11/PlaygroundGameMakersChallenge_Guidelines.pdf",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
+            "url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/"
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -2803,7 +2796,7 @@
       "kind": "Platform & AI-tool contests",
       "novelty": "On current website",
       "url": "https://learn-specs.devpost.com/",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "reverified",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "USD 1,250",
@@ -2811,23 +2804,24 @@
         "sheetRow": 40,
         "title": "Learn AR with SPECS — November round",
         "url": "https://learn-specs.devpost.com/",
-        "status": "qualified-existing",
-        "prizeText": "US$2,500 cash.",
-        "deadlineText": "7 December 2026 22:00 UTC.",
-        "indiaStatus": "India allowed; majority-age individuals, teams and entities outside listed exclusions.",
-        "aiStatus": "AI coding agent required",
-        "notes": "Current rules explicitly permit coding assistants, specify required CLAD/skill-pack workflow and $1,250+$750+$500 cash.",
+        "status": "reverified",
+        "prizeText": "$2,500. ",
+        "deadlineText": "8 December 2026, 3:30 AM IST",
+        "indiaStatus": "Majority-age individuals, teams and organizations qualify; India is absent from named geographic exclusions.",
+        "aiStatus": "AI coding assistants are explicitly allowed; use the required skill pack, CLAD and Lens Studio.",
+        "notes": "AI coding assistants expressly allowed; USD 2,500 cash; India not excluded; 7 December 17:00 Eastern. Lens Studio, skill pack and CLAD required.",
         "sources": [
           {
             "url": "https://learn-specs.devpost.com/",
-            "note": "Current rules explicitly permit coding assistants, specify required CLAD/skill-pack workflow and $1,250+$750+$500 cash."
+            "note": "Primary source inspected; see reason."
           },
           {
             "url": "https://learn-specs.devpost.com/rules",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
+            "note": "Primary source inspected; see reason."
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:29Z",
+        "refreshAttemptAt": "2026-12-06T01:14:29Z"
       }
     },
     {
@@ -3071,7 +3065,7 @@
       "kind": "Platform & AI-tool contests",
       "novelty": "On current website",
       "url": "https://meshy.ai/z-axis-awards",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "refreshed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "USD 300,000 total pool across 6 tracks, 70+ winners. Cash per award is listed on the official page but was not visible; some awards include Meshy plans valued at retail.",
@@ -3079,27 +3073,19 @@
         "sheetRow": 48,
         "title": "Meshy Z-Axis Awards 2026–27 (Games track unconfirmed) — Make it 3D Fund",
         "url": "https://meshy.ai/z-axis-awards",
-        "status": "qualified-existing",
-        "prizeText": "Gaming track: US$11,100 cash = 5,000+3,000+1,000+7×300.",
-        "deadlineText": "24 January 2027 23:59 UTC.",
-        "indiaStatus": "Worldwide adults; country availability needs form confirmation.",
-        "aiStatus": "Meaningful AI-assisted 3D required",
-        "notes": "www rules and main page retrieved. AI-assisted key 3D asset required; any tools accepted. $300k headline includes other tracks and rewards; only dedicated gaming cash counted.",
+        "status": "refreshed",
+        "prizeText": "$11,100 Gaming-track cash. $5,000 + $3,000 + $1,000 + seven $300 finalists. Excludes travel, memberships, other tracks, shared tool awards and performance rewards; $300,000 headline is not gaming cash.",
+        "deadlineText": "25 January 2027, 5:29 AM IST",
+        "indiaStatus": "Official rules admit worldwide adults, subject to legal restrictions. India-specific entry-form availability and payment acceptance remain unconfirmed.",
+        "aiStatus": "AI must create or assist a key model, texture, rig or animation. Any tools; disclose them.",
+        "notes": "Official rules rechecked: Gaming track $11,100 cash, meaningful AI-assisted 3D required, worldwide adult entry and January 24 UTC deadline. India entry-form/payment availability remains unconfirmed. Travel and other tracks excluded.",
         "sources": [
           {
-            "url": "https://meshy.ai/z-axis-awards",
-            "note": "www rules and main page retrieved. AI-assisted key 3D asset required; any tools accepted. $300k headline includes other tracks and rewards; only dedicated gaming cash counted."
-          },
-          {
-            "url": "https://www.meshy.ai/z-axis-awards",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
-          },
-          {
-            "url": "https://www.meshy.ai/z-axis-awards/official-rules",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
+            "url": "https://www.meshy.ai/z-axis-awards/official-rules"
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -3199,7 +3185,7 @@
       "kind": "Platform & AI-tool contests",
       "novelty": "New lead",
       "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
-      "reviewStatus": "qualified-new-with-currency-inference",
+      "reviewStatus": "refreshed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Upcoming",
       "sheetRewardUnverified": "US$3,000 cash (1st); cash pool US$10,000 (2nd $2,000, 3rd $1,500, 4th $1,000, 5th $750, 5 special prizes $250, 5 honourable mentions $100) + US$10,000 partner rewards/ad budgets (non-cash)",
@@ -3207,23 +3193,19 @@
         "sheetRow": 52,
         "title": "Steal a… — The Sandbox Studio launch jam",
         "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
-        "status": "qualified-new-with-currency-inference",
-        "prizeText": "$10,000 explicitly cash; USD interpreted from the page's USD partner valuation and platform USD accounting, not expressly attached to the cash table.",
-        "deadlineText": "4 January 2027 15:00 UTC.",
-        "indiaStatus": "India payout unconfirmed.",
-        "aiStatus": "Meshy-generated assets explicitly eligible.",
-        "notes": "Full proposal supplied with currency caveat for root review. $10k promotion/partner goods excluded. AI-generated Meshy assets expressly qualify alongside main prizes. India eligibility remains unconfirmed.",
+        "status": "refreshed",
+        "prizeText": "$10,000 cash (USD inferred). Cash table: 3,000+2,000+1,500+1,000+750+5×250+5×100. Cash uses '$'; USD is inferred from explicit USD partner valuation and platform accounting. Separate $10k promotion/benefits excluded.",
+        "deadlineText": "4 January 2027, 8:30 PM IST",
+        "indiaStatus": "No jam-specific geographic or payout-country list. Confirm Indian eligibility and payment access before building.",
+        "aiStatus": "Meshy-generated assets expressly qualify, including for main cash prizes. No unrestricted external-AI permission inferred.",
+        "notes": "Current official jam page rechecked: $10,000 cash, January 4 cutoff and Meshy-generated assets explicitly eligible alongside main prizes. India payout eligibility remains unknown. Cash '$' is interpreted as USD from page context; caveat retained and noncash $10,000 excluded.",
         "sources": [
           {
-            "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
-            "note": "Full proposal supplied with currency caveat for root review. $10k promotion/partner goods excluded. AI-generated Meshy assets expressly qualify alongside main prizes. India eligibility remains unconfirmed."
-          },
-          {
-            "url": "https://www.sandbox.game/terms-of-use",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
+            "url": "https://itch.io/jam/thesandbox-steal-a-game-jam"
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -3232,7 +3214,7 @@
       "kind": "Platform & AI-tool contests",
       "novelty": "On current website",
       "url": "https://events.run.world/events/winterjam/",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "refreshed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Upcoming",
       "sheetRewardUnverified": "USD 10,000",
@@ -3240,19 +3222,19 @@
         "sheetRow": 53,
         "title": "RUN Winter Jam 2026–2027",
         "url": "https://events.run.world/events/winterjam/",
-        "status": "qualified-existing",
-        "prizeText": "US$20,000 cash.",
-        "deadlineText": "11 January 2027 noon PT.",
-        "indiaStatus": "Rules due kickoff; India unconfirmed.",
-        "aiStatus": "RUN AI creation.",
-        "notes": "Official page reconfirms $20k cash, permitted Claude/Cursor/ChatGPT/Codex workflow and December 17–January 11 build window. Full geographic rules due kickoff; India remains clearly unconfirmed.",
+        "status": "refreshed",
+        "prizeText": "$20,000 cash. Ten Editor’s Choice awards plus $500 Community Choice; free credits excluded.",
+        "deadlineText": "12 January 2027, 1:30 AM IST",
+        "indiaStatus": "India eligibility unconfirmed; full rules due at kickoff.",
+        "aiStatus": "Build in RUN Game Studio or rundot CLI with AI coding assistants.",
+        "notes": "Official upcoming-jam page rechecked: $20,000 cash, AI-assisted creation explicitly supported, December 17–January 11 noon-Pacific window. Full eligibility rules remain deferred until kickoff; India remains unconfirmed.",
         "sources": [
           {
-            "url": "https://events.run.world/events/winterjam/",
-            "note": "Official page reconfirms $20k cash, permitted Claude/Cursor/ChatGPT/Codex workflow and December 17–January 11 build window. Full geographic rules due kickoff; India remains clearly unconfirmed."
+            "url": "https://events.run.world/events/winterjam/"
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -3600,7 +3582,7 @@
       "kind": "Hackathons & college competitions",
       "novelty": "New lead",
       "url": "https://www.ship-or-die.com/100k-hackathon",
-      "reviewStatus": "partial-refresh",
+      "reviewStatus": "reverified",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "USD 30,000",
@@ -3608,23 +3590,24 @@
         "sheetRow": 65,
         "title": "The $100K Hackathon — Ship or Die × Higgsfield",
         "url": "https://www.ship-or-die.com/100k-hackathon",
-        "status": "partial-refresh",
-        "prizeText": "US$150,000 cash now confirmed on landing.",
-        "deadlineText": "16 December 2026; prior rule exact time 13:00 UTC.",
-        "indiaStatus": "Prior verified eligibility retained.",
-        "aiStatus": "Prior AI permission retained.",
-        "notes": "Current landing updated to $150k; current rules retrieval failed.",
+        "status": "reverified",
+        "prizeText": "US$150,000. 28 November revision: $45,000, $30,000, $15,000, $12,000, $10,500 and five $7,500 awards. Hardware excluded.",
+        "deadlineText": "16 December 2026, 6:30 PM IST",
+        "indiaStatus": "Age 18+/local majority; India is outside the rules' country exclusions. Identity, sanctions and payment verification apply.",
+        "aiStatus": "Rules permit AI-assisted recreation of a new landing page from scratch and account for AI/API product costs; original-business requirements still apply.",
+        "notes": "Rules reconfirm 28 November increase to USD 150,000 cash; AI-assisted fresh landing-page creation; solo adults including India; 16 December 13:00 UTC. Accept rules before building; verified profit and original-business requirements apply.",
         "sources": [
           {
             "url": "https://www.ship-or-die.com/100k-hackathon",
-            "note": "Current landing updated to $150k; current rules retrieval failed."
+            "note": "Primary source inspected; see reason."
           },
           {
             "url": "https://www.ship-or-die.com/100k-hackathon/rules",
-            "note": "Fresh retrieval attempted; limitations described in review."
+            "note": "Primary source inspected; see reason."
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:29Z",
+        "refreshAttemptAt": "2026-12-06T01:14:29Z"
       }
     },
     {
@@ -4042,7 +4025,7 @@
       "kind": "Modding contests",
       "novelty": "New lead",
       "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "refreshed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "USD 2,500",
@@ -4050,23 +4033,25 @@
         "sheetRow": 79,
         "title": "inZOI Script Mod Starter Sprint — KRAFTON",
         "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
-        "status": "qualified-existing",
-        "prizeText": "US$8,000 total.",
-        "deadlineText": "13 December 2026 23:59 UTC, extended.",
-        "indiaStatus": "India eligible, age18+/majority.",
-        "aiStatus": "AI coding workflow explicit.",
-        "notes": "Current full official rules and contest page rechecked: $8k, India outside five exclusions, AI coding workflow, revised December13 deadline. Site still announces upload pause Nov29–Dec2; reopening not assumed.",
+        "status": "refreshed",
+        "prizeText": "US$8,000. Top three: $2,500/$1,500/$1,000; four $500 creative awards; ten $100 mentions. Pre-tax.",
+        "deadlineText": "14 December 2026, 5:29 AM IST — extended",
+        "indiaStatus": "Age 18+/local majority; CurseForge author account. India is outside the rules' five excluded territories.",
+        "aiStatus": "Official workflow supports Claude Code or ChatGPT Codex connected to ModKit; manual Lua development is also accepted.",
+        "notes": "Official contest and full rules rechecked: $8,000 cash, AI coding workflow, India outside five excluded territories and December 13 UTC cutoff. The page still displays the Nov29–Dec2 pause notice. Official Dec2 patch news confirms an update, but live CurseForge upload reopening was not independently confirmed.",
         "sources": [
           {
-            "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
-            "note": "Current full official rules and contest page rechecked: $8k, India outside five exclusions, AI coding workflow, revised December13 deadline. Site still announces upload pause Nov29–Dec2; reopening not assumed."
+            "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/"
           },
           {
-            "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/official-rules/",
-            "note": "Primary supplementary rules, prize detail or indexed fallback read during this review."
+            "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/"
+          },
+          {
+            "url": "https://playinzoi.com/en/news/11409"
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -4133,7 +4118,7 @@
       "kind": "Modding contests",
       "novelty": "On current website",
       "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
-      "reviewStatus": "qualified-existing",
+      "reviewStatus": "refreshed",
       "excludedFromRecommendations": false,
       "sheetStatusUnverified": "Open",
       "sheetRewardUnverified": "GBP 3,500",
@@ -4141,19 +4126,19 @@
         "sheetRow": 82,
         "title": "Cyberpunk Modathon 2026 — Nexus Mods",
         "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
-        "status": "qualified-existing",
-        "prizeText": "£9,800 dedicated mod cash; £200 screenshot award excluded.",
-        "deadlineText": "31 December 2026 23:59 UTC.",
-        "indiaStatus": "International adults; India not excluded, subject to lawful payout.",
-        "aiStatus": "Assistance allowed, generated entry content prohibited.",
-        "notes": "Official current rules rechecked for cash, date, international eligibility and narrow assistance-only AI permission. GBP conversion retains its actual November27 date.",
+        "status": "refreshed",
+        "prizeText": "£9,800 mod cash pool. £10,000 overall minus £200 separate screenshot prize.",
+        "deadlineText": "1 January 2027, 5:29 AM IST (31 December, 23:59 GMT)",
+        "indiaStatus": "International participation, subject to lawful entry/payment and sanctions; 18+ Nexus users. India inclusion is inferred from this rule.",
+        "aiStatus": "Assistance allowed; no generative-AI content or assets in the mod. This does not establish permission to submit generated code.",
+        "notes": "Official rules rechecked for international adult entry, narrow AI assistance permission, £9,800 mod cash excluding £200 screenshots, and December 31 deadline. Ninety-day winning-mod availability remains required. Prior November 27 FX date preserved.",
         "sources": [
           {
-            "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
-            "note": "Official current rules rechecked for cash, date, international eligibility and narrow assistance-only AI permission. GBP conversion retains its actual November27 date."
+            "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions"
           }
         ],
-        "checkedAt": "2026-12-01T21:36:55Z"
+        "checkedAt": "2026-12-06T01:14:09Z",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -8173,11 +8158,11 @@
         "title": "GFF Award 2027 — Game Software",
         "url": "https://www.gff.jp/gffcast/news/2026/09/-tbody-tr-tdinfo-table-tbody-t.html",
         "status": "existing-listing-current-call-confirmed",
-        "prizeText": "JPY 300,000 software grand prize minimum; additional JPY 50,000 excellence awards have no fixed count.",
-        "deadlineText": "6 January 2027, 23:59; timezone not specified.",
-        "indiaStatus": "Existing November 30 rules review: foreign nationals accepted; students/amateurs and Japanese/interpreter requirements apply.",
-        "aiStatus": "Existing November 30 rules review allows disclosed AI in software materials/ideas.",
-        "notes": "Current organizer call reconfirms software deadline and cash. Official PDF fetch failed; mirror was image-only in this reader. Existing detailed rules verification date is retained rather than falsely restamped.",
+        "prizeText": "JPY 300,000 (≈$1,880). JPY 300,000 software grand prize is the conservative minimum. Additional JPY 50,000 excellence awards have unspecified count.",
+        "deadlineText": "6 January 2027, 23:59; timezone unstated, conservative cutoff stored.",
+        "indiaStatus": "Foreign nationals explicitly accepted. Students/amateurs only; software finalists need conversational Japanese or their own interpreter.",
+        "aiStatus": "Software rules allow AI in materials or ideas with tool/use disclosure.",
+        "notes": "Current organizer landing page still lists January 6 software deadline and JPY 300,000 minimum grand prize. The linked rules PDF was unavailable and mirrored PDF/screenshots returned no readable text or usable images, preventing fresh AI/foreign-eligibility recheck. Preserve prior verifiedAt and November 27 FX; no full refresh claimed.",
         "sources": [
           {
             "url": "https://www.gff.jp/gffcast/news/2026/09/-tbody-tr-tdinfo-table-tbody-t.html",
@@ -8185,7 +8170,8 @@
           }
         ],
         "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "verificationLevel": "primary-page",
+        "refreshAttemptAt": "2026-12-06T01:14:09Z"
       }
     },
     {
@@ -8467,7 +8453,7 @@
           "Enter a qualifying monthly EdenSpark jam with a new themed game, published on EdenSpark and itch.io. Annual grant selection is separate; finalists are primarily monthly winners, with discretionary additions.",
           "Organizer retains discretion to withhold awards; verification and payment-provider conditions apply. Promotional licence is perpetual. Grant-specific recoup/equity agreement is not published."
         ],
-        "notes": "General programme rechecked: annual grants remain distinct from $5,000 monthly cash jams. New Game Jam #5 launched December 1; its separate cash listing is verified independently.",
+        "notes": "Annual grants and legal rules rechecked; game-jam cash pools remain separate. AI disclosure and lawful prize delivery conditions remain.",
         "sources": [
           {
             "url": "https://edenspark.io/en/gamejam",
@@ -8482,8 +8468,11 @@
             "note": "24 November announcement confirms fifth jam starts 1 December."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Series ongoing; Game Jam #5 launched 1 December",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Annual grants and legal rules rechecked; game-jam cash pools remain separate. AI disclosure and lawful prize delivery conditions remain."
       }
     },
     {
@@ -8510,15 +8499,18 @@
           "Published RUN game needs an in-app purchase or rewarded ad and standard analytics. Selection is discretionary.",
           "Bonuses depend on retention, revenue and advertising-return milestones; up to US$5,000 revenue match. Paid through the usual revenue-share payout account. No exclusivity or recoup from revenue share."
         ],
-        "notes": "Current page reconfirms December 18 application cutoff, January 4 earning end, up to $10,000 conditional cash bonuses and $5,000 ads. Payment depends on measured milestones; ads are not cash.",
+        "notes": "Programme still accepts published RUN games through 18 December. Up to $10,000 is conditional cash; $5,000 is advertising spend. AI-specific permission and Indian payout support remain unconfirmed.",
         "sources": [
           {
             "url": "https://events.run.world/events/keep-going/",
             "note": "Application dates, separate cash/advertising amounts, milestones and payout terms."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Apply by 18 Dec 2026; exact time unpublished",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Programme still accepts published RUN games through 18 December. Up to $10,000 is conditional cash; $5,000 is advertising spend. AI-specific permission and Indian payout support remain unconfirmed."
       }
     },
     {
@@ -8539,13 +8531,13 @@
         "fundingType": "Nonrecoupable development grant; no equity, revenue share or exclusivity",
         "amountText": "US$50,000 gross per selected project; ten recipients.",
         "indiaStatus": "Eligible by published rules: India is not excluded. Independent 18+/majority individual or valid entity, lawful own-name bank account and verification required.",
-        "aiStatus": "Unconfirmed: no explicit AI-use rule found in Fellowship page or governing terms.",
+        "aiStatus": "Allowed with rights clearance: the current FAQ accepts AI-generated content if you own or hold the necessary rights. Tool-use disclosure is not required.",
         "terms": [
           "Applications close 18 December 2026 at 17:00 Eastern (19 December 03:30 IST).",
           "Unity commercial game expected about a year from launch at March 2027 kickoff, with intended commercial release before 1 March 2028. Playable demo, video and roadmap requested.",
           "Signed grant agreement, bank and tax forms required. Grant is a one-time development payment; misuse, ineligibility or abandonment can trigger repayment."
         ],
-        "notes": "Current FAQ reconfirms 10 selected teams, $50,000 nonrecoupable cash each and December 18 at 17:00 ET. Playable Unity game roughly one year from release required.",
+        "notes": "Current FAQ now explicitly accepts AI-generated content when the applicant owns or holds all necessary rights. The $50,000 grant and December 18 Eastern deadline remain.",
         "sources": [
           {
             "url": "https://unity.com/unity-fellowship",
@@ -8556,8 +8548,11 @@
             "note": "Grant nature, country exclusions, release target, payment and recovery conditions."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "19 Dec 2026, 3:30 AM IST",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Current FAQ now explicitly accepts AI-generated content when the applicant owns or holds all necessary rights. The $50,000 grant and December 18 Eastern deadline remain."
       }
     },
     {
@@ -8584,7 +8579,7 @@
           "European game/XR/audiovisual producer with qualifying recent commercial track record; funds preproduction through first prototype.",
           "Associated partners generally bear their own costs. Eligible beneficiaries must satisfy MEDIA-country and European ownership requirements."
         ],
-        "notes": "EU portal did not expose text; official national desk reconfirms February 2 deadline, European entity/ownership rules, €200,000 maximum and 60% funding rate. Retain restricted status.",
+        "notes": "Official EU portal exposes no readable call details in this check; prior country-restricted review retained.",
         "sources": [
           {
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVVGIM",
@@ -8600,7 +8595,10 @@
           }
         ],
         "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "verificationLevel": "partial-refresh",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Official EU portal exposes no readable call details in this check; prior country-restricted review retained."
       }
     },
     {
@@ -8626,7 +8624,7 @@
           "Official site invites submissions to indie@griffingp.com with pitch deck, budget, playable build and 10–15 minute gameplay video. No cutoff published.",
           "Revenue-share percentage, recoup order and individual deal size require agreement; do not assume the spreadsheet’s reported few-hundred-thousand-to-US$5m range."
         ],
-        "notes": "Official page still invites pitches with deck, budget, build and 10–15 minute gameplay video. $100 million is the whole fund, not a per project grant.",
+        "notes": "Official page still invites game pitches with budget, playable build and 10–15 minute gameplay video. The $100 million figure is the fund size, not a per-game award; commercial terms remain project-specific.",
         "sources": [
           {
             "url": "https://griffingp.com/special-opportunities-fund/",
@@ -8637,8 +8635,11 @@
             "note": "Organizer-issued May 2026 press release explains revenue-share project financing."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Rolling pitch; no fixed cutoff published",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Official page still invites game pitches with budget, playable build and 10–15 minute gameplay video. The $100 million figure is the fund size, not a per-game award; commercial terms remain project-specific."
       }
     },
     {
@@ -8664,7 +8665,7 @@
           "Submit through Xbox Partner Dashboard and select the relevant program. Funding review is separate from publishing approval.",
           "Port support requires neither exclusivity nor company equity. Prototype funding is also offered, with project-specific terms."
         ],
-        "notes": "Current Microsoft guidance reconfirms dashboard pitches and discretionary programme-specific funding review. Earlier official support terms remain linked; no public amount or AI rule added.",
+        "notes": "Microsoft’s pitch guide is now marked archived and points to docs.xbox.com. The published dashboard route and earlier official nonrecoupable porting/prototype support remain linked; current detailed documentation was not fully accessible.",
         "sources": [
           {
             "url": "https://learn.microsoft.com/en-us/gaming/game-publishing/onboarding/onboarding-pitch-your-game",
@@ -8680,7 +8681,10 @@
           }
         ],
         "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "verificationLevel": "partial-refresh",
+        "deadlineText": "Rolling pitch; no fixed cutoff published",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Microsoft’s pitch guide is now marked archived and points to docs.xbox.com. The published dashboard route and earlier official nonrecoupable porting/prototype support remain linked; current detailed documentation was not fully accessible."
       }
     },
     {
@@ -8707,7 +8711,7 @@
           "Official summary: repay initial investment first, then 25% revenue share until total return reaches twice the investment or two years after launch, whichever comes first. Remaining obligations expire after two years.",
           "Budget generally paid in two portions; current contract controls."
         ],
-        "notes": "Application and About pages rechecked: playable prototype, usual $10,000–50,000 range and recoupment followed by 25% revenue share until 2x return or two years.",
+        "notes": "Live application and About pages reconfirm a playable prototype, usual $10,000–50,000 funding and investment repayment followed by limited revenue sharing.",
         "sources": [
           {
             "url": "https://indie-fund.com/apply",
@@ -8722,8 +8726,11 @@
             "note": "Linked agreement exists; full text was not accessible in this review."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Rolling pitch; no fixed cutoff published",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Live application and About pages reconfirm a playable prototype, usual $10,000–50,000 funding and investment repayment followed by limited revenue sharing."
       }
     },
     {
@@ -8750,7 +8757,7 @@
           "Premium PC/console focus; AR/VR and mobile-first pitches accepted. Blockchain, NFT and advergaming content excluded.",
           "Playable build or proof of concept strongly expected; concise pitch and a credible development/release plan."
         ],
-        "notes": "Current Kepler/Kowloon inbound page still accepts playable premium PC/console pitches; no fixed amount/deadline. Blockchain, NFT and advergaming unsupported.",
+        "notes": "Current intake page still accepts premium PC/console project pitches; it excludes blockchain, NFT and advergaming projects. India, AI and financial deal terms are unpublished.",
         "sources": [
           {
             "url": "https://www.kowloonnights.com/contact-us",
@@ -8769,8 +8776,11 @@
             "note": "Linked application endpoint; fields not exposed to text reader."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Rolling pitch; no fixed cutoff published",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Current intake page still accepts premium PC/console project pitches; it excludes blockchain, NFT and advergaming projects. India, AI and financial deal terms are unpublished."
       }
     },
     {
@@ -8797,7 +8807,7 @@
           "Six months to one year typical; funds paid against agreed milestones; creators retain IP. Funding does not include publishing.",
           "Current page requires company registration, but older FAQ permits unregistered student teams; students should obtain clarification before relying on that exception."
         ],
-        "notes": "Landing and FAQ rechecked: India entity/18+, $50,000–150,000 milestone finance, recoupable, IP retained. Older student exception conflicts with current company-registration requirement.",
+        "notes": "Current landing and FAQ reconfirm $50,000–150,000 recoupable milestone funding. Later-stage mobile/PC projects are also considered. Company-registration requirement still conflicts with the older student-team FAQ exception.",
         "sources": [
           {
             "url": "https://krafton.in/kigi/",
@@ -8812,8 +8822,11 @@
             "note": "Official linked application form; text reader did not expose fields."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Application link available; cutoff unpublished",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Current landing and FAQ reconfirm $50,000–150,000 recoupable milestone funding. Later-stage mobile/PC projects are also considered. Company-registration requirement still conflicts with the older student-team FAQ exception."
       }
     },
     {
@@ -8840,7 +8853,7 @@
           "Pitch deck requires budget and production schedule; playable build/demo is optional. Form submission only, not unsolicited email.",
           "Developer keeps game/IP/company rights; contract governs recoupment and revenue sharing."
         ],
-        "notes": "Current page explicitly rejects AI-generated games. Keep restricted; $50,000–2 million is a typical request range, not a grant promise.",
+        "notes": "Pitch criteria still exclude AI-generated games; kept in restricted research.",
         "sources": [
           {
             "url": "https://www.innersloth.com/outersloth/",
@@ -8851,8 +8864,11 @@
             "note": "Organizer’s public-contract announcement."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Pitch criteria still exclude AI-generated games; kept in restricted research."
       }
     },
     {
@@ -8880,15 +8896,18 @@
           "Funding is recoupable and released against approved milestones. Publishing, if offered, is separately negotiated.",
           "Prepare a game/studio pitch, budget and playable build for review. No application fee."
         ],
-        "notes": "Current page reconfirms open applications, India entity, at least 50% India development and minimum$100,000 request; financing is recoupable.",
+        "notes": "Open applications and FAQ rechecked: Indian entity, at least 50% India development for international teams and minimum $100,000 request; funding remains recoupable.",
         "sources": [
           {
             "url": "https://www.playstation.com/en-in/india-hero-project/",
             "note": "Current application invitation and FAQ establish India conditions, minimum request, recoupability and milestone payments."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "Rolling applications; no fixed cutoff published",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Open applications and FAQ rechecked: Indian entity, at least 50% India development for international teams and minimum $100,000 request; funding remains recoupable."
       }
     },
     {
@@ -8915,15 +8934,18 @@
           "Eligible countries: Saudi Arabia, UAE, Egypt, Morocco, Algeria, Jordan, Oman, Bahrain, Kuwait, Qatar, Tunisia and Iraq.",
           "Funding is recoupable and milestone-based; publishing is separate. No application fee."
         ],
-        "notes": "Second-cohort call is open but requires eligible MENA legal entity and at least 50% local development. An India-only studio does not qualify.",
+        "notes": "Second-cohort applications remain open but require a listed MENA country entity and regional development. Kept restricted for India-only applicants.",
         "sources": [
           {
             "url": "https://www.playstation.com/en-au/mena-hero-project/",
             "note": "Current second-cohort invitation, eligible-country list, regional development requirement and funding FAQ."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Second-cohort applications remain open but require a listed MENA country entity and regional development. Kept restricted for India-only applicants."
       }
     },
     {
@@ -8952,15 +8974,18 @@
           "Grant intervention is normally below half the total project budget.",
           "70% is paid in advance; the remaining 30% requires the financing leverage claimed in the application to be secured."
         ],
-        "notes": "Current Content Fund still takes expressions of interest for £100,000–250,000 grants; UK entity / PAYE / UK development conditions remain. Keep restricted.",
+        "notes": "Expressions of interest remain open for £100,000–250,000 grants, but UK company, founder and employment requirements remain. Kept restricted.",
         "sources": [
           {
             "url": "https://contentfund.ukgamesfund.com/",
             "note": "Current EOI status, applicant and UK-work criteria, award range, grant proportion and 70/30 payment conditions."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Expressions of interest remain open for £100,000–250,000 grants, but UK company, founder and employment requirements remain. Kept restricted."
       }
     },
     {
@@ -8989,7 +9014,7 @@
           "Homepage advertises retention of IP/publishing rights and a 50/50 revenue share until recoupment; final contract determines the deal.",
           "VR/mobile-only, free-to-play and already-in-Early-Access games are among the exclusions."
         ],
-        "notes": "Current pitch/FAQ retains women/gender-diverse leadership and playable premium PC requirements. Entirely AI-generated games banned; limited AI permission unstated. Commercial revshare, not grant.",
+        "notes": "Current FAQ explicitly excludes entirely AI-generated games. Limited AI-assistance permission remains unstated; leadership and premium-PC criteria still apply.",
         "sources": [
           {
             "url": "https://www.wingsfund.me/pitch/",
@@ -9004,8 +9029,11 @@
             "note": "Maximum funding, IP/publishing-rights retention and 50/50 share until recoupment."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Current FAQ explicitly excludes entirely AI-generated games. Limited AI-assistance permission remains unstated; leadership and premium-PC criteria still apply."
       }
     },
     {
@@ -9033,15 +9061,18 @@
           "No 2027 Cycle 1 dates were published on the reviewed page.",
           "Program supports Unreal Engine indie games, UEFN experiences, engine migration and relevant real-time 3D/open-source projects."
         ],
-        "notes": "Current calendar still shows 2026 cycle 2 submissions ended September 4; December 7–11 are notices, not application dates. No 2027 submission window confirmed.",
+        "notes": "Submission window still ended 4 September 2026. December 7–11 is notification time, not an application window. No next-cycle dates verified.",
         "sources": [
           {
             "url": "https://www.unrealengine.com/megagrants",
             "note": "Current program timeline has two 2026 cycles and no announced 2027 submission window."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Submission window still ended 4 September 2026. December 7–11 is notification time, not an application window. No next-cycle dates verified."
       }
     },
     {
@@ -9069,15 +9100,18 @@
           "Minorities requires at least 51% qualifying minority ownership, a valid Karnataka minority certificate, incorporation within 10 years and turnover below ₹200 crore.",
           "Funding follows evaluation, agreement and milestones; ordinary game development does not automatically qualify as deep tech."
         ],
-        "notes": "Official portal reconfirms both calls through December 14 at 17:00 IST. NxT up to ₹1crore requires deeptech and relocation to Karnataka for outside-state winners; Minority call up to ₹50lakh has separate ownership/certificate rules.",
+        "notes": "NxT and Minorities remain open through 14 December at 17:00 IST. The newly listed Unnati call has a different January deadline and is recorded separately.",
         "sources": [
           {
             "url": "https://elevate.startupkarnataka.in/public/",
             "note": "Current government application portal publishes both active calls, revised deadline, grant caps and geographic conditions."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "14 Dec 2026, 5:00 PM IST",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "NxT and Minorities remain open through 14 December at 17:00 IST. The newly listed Unnati call has a different January deadline and is recorded separately."
       }
     },
     {
@@ -9104,7 +9138,7 @@
           "No current primary announcement establishing an open TANSEED 9.0 call was found.",
           "The main portal was not text-readable. Older guidelines and annual recurrence do not establish a current deadline."
         ],
-        "notes": "Official portal remains a JavaScript shell. Targeted official-domain search recovered historical policy but no verified current TANSEED call. Keep next-call watch; no fresh open claim.",
+        "notes": "StartupTN remains JavaScript-only in the text reader. No current TANSEED round or deadline verified.",
         "sources": [
           {
             "url": "https://startuptn.in",
@@ -9116,7 +9150,10 @@
           }
         ],
         "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "partial-primary-no-open-call-confirmed"
+        "verificationLevel": "partial-refresh",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "StartupTN remains JavaScript-only in the text reader. No current TANSEED round or deadline verified."
       }
     },
     {
@@ -9144,7 +9181,7 @@
           "Projects must serve charitable purposes and support UN Sustainable Development Goals.",
           "Recipients report how funding was used; nonprofit fiscal sponsorship may be needed."
         ],
-        "notes": "Current FAQ still says applications reopen 2027; dates/amount not announced. Current Unity/prototype/legal-entity requirements retained.",
+        "notes": "Official FAQ still says applications reopen in 2027, without dates. Keep on the watch list.",
         "sources": [
           {
             "url": "https://unity.com/humanity",
@@ -9155,8 +9192,11 @@
             "note": "Official 2026 announcement establishes the historical US$600,000 pool and February 20, 2026 deadline."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Official FAQ still says applications reopen in 2027, without dates. Keep on the watch list."
       }
     },
     {
@@ -9183,15 +9223,18 @@
           "Support covers AI integration, app quality, security, growth and monetization.",
           "No current primary next-cohort application dates were found."
         ],
-        "notes": "Official August 2026 article is a selected-cohort announcement, not a new call. Support-only accelerator stays in watch; no cash invented.",
+        "notes": "Official announcement describes the selected 2026 cohort; no new intake or direct cash award confirmed.",
         "sources": [
           {
             "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-play-accelerator-india/",
             "note": "Official selected-cohort announcement confirms the support-only, equity-free model and India/AI/gaming focus."
           }
         ],
-        "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "primary-page"
+        "checkedAt": "2026-12-06T01:11:53.502620+00:00",
+        "verificationLevel": "primary-page",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Official announcement describes the selected 2026 cohort; no new intake or direct cash award confirmed."
       }
     },
     {
@@ -9219,7 +9262,7 @@
           "Company tracks require at least one year of economic activity; advanced and high-impact tracks also require prior published games.",
           "Grants do not need to be repaid, but spending must be documented."
         ],
-        "notes": "Primary page/FAQ timed out; indexed government page and November 2026 order reconfirm cutoff 25 November 16:00 BuenosAires and city-based applicants. Closed/restricted retained.",
+        "notes": "Official Buenos Aires page could not be retrieved. Prior closed/restricted review retained.",
         "sources": [
           {
             "url": "https://buenosaires.gob.ar/desarrolloeconomico/industrias-creativas/ba-desarrolla-videojuegos",
@@ -9231,7 +9274,10 @@
           }
         ],
         "checkedAt": "2026-12-01T21:35:04.103063+00:00",
-        "verificationLevel": "indexed-primary-rules"
+        "verificationLevel": "partial-refresh",
+        "deadlineText": "See current status and terms",
+        "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+        "refreshNote": "Official Buenos Aires page could not be retrieved. Prior closed/restricted review retained."
       }
     },
     {
@@ -10633,5 +10679,43 @@
         "checkedAt": "2026-12-01T21:37:06Z"
       }
     }
-  ]
+  ],
+  "lastRefreshedAt": "2026-12-06T01:16:26.273505+00:00",
+  "lastRefresh": {
+    "date": "2026-12-06",
+    "rowsRevisited": [
+      10,
+      36,
+      39,
+      40,
+      48,
+      52,
+      53,
+      65,
+      79,
+      82,
+      219,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247
+    ],
+    "note": "Only the listed rows were revisited in this refresh. Original extraction counts and individual evidence dates are preserved."
+  }
 }

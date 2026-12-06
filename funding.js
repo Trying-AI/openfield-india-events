@@ -17,6 +17,7 @@ const fundingStatus = item => {
   if(item.bucket === 'active' && fundingBucket(item) === 'watch') return 'Deadline passed or a fresh review is needed';
   if(item.bucket === 'restricted') return 'Restricted — see eligibility and AI limits';
   if(item.bucket === 'watch') return 'Watch for a new application call';
+  if(item.status === 'announced') return 'Announced application window';
   return item.sheetRow === 228 ? 'Announced funding route' : 'Applications or pitches open';
 };
 
