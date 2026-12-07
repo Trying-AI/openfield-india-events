@@ -8,6 +8,7 @@ const paths = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   code: '<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/>',
   game: '<path d="M6 8h12c2 0 4 9 3 11s-4-1-5-3H8c-1 2-4 5-5 3S4 8 6 8Z"/><path d="M7 10v5m-2.5-2.5h5M16 11h.01M18 14h.01"/>',
+  video: '<rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3"/>',
   spark: '<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c6 5 6 13 0 18-6-5-6-13 0-18Z"/>',
   shield: '<path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/>',
@@ -24,7 +25,8 @@ const detail = value => value?.summary || value?.detail || '';
 const categories = {
   coding: {label:'Coding', full:'Coding competitions', link:'index.html', icon:'code', title:'Your next build.<br>Your next big win.', description:'Hackathons and coding challenges where your AI tools are welcome. Find a worthwhile problem. Build something that matters.', accent:'BUILD / 01'},
   'game-development': {label:'Game development', full:'Game development events', link:'games.html', icon:'game', title:'Small idea.<br>Playable world.', description:'Game jams and development competitions that welcome AI. Bring your tools, make something playable, and put it out there.', accent:'PLAY / 02'},
-  other: {label:'Other competitions', full:'Other competitions', link:'other.html', icon:'spark', title:'Create outside<br>the usual lines.', description:'Film, art, design, and everything beyond code. Competitions that make room for your imagination and your AI tools.', accent:'CREATE / 03'},
+  other: {label:'Other competitions', full:'Other competitions', link:'other.html', icon:'spark', title:'Create outside<br>the usual lines.', description:'Art, music, writing, design and other creative competitions. Find opportunities that welcome your imagination and your AI tools.', accent:'CREATE / 03'},
+  'video-generation': {label:'Video generation', full:'AI video competitions', link:'video.html', icon:'video', title:'Your next frame.<br>A bigger story.', description:'AI films, animation, music videos, ads and short-form challenges. Compare cash prizes, deadlines, required tools and entry conditions.', accent:'FILM / 04'},
 };
 const category = document.body.dataset.category in categories ? document.body.dataset.category : 'coding';
 const page = categories[category];
@@ -125,6 +127,11 @@ function renderResearch() {
   const pending = pendingReview().filter(event => event.category === category).length;
   const update = research.latestUpdate;
   const updateNote = update ? `<div class="dialog-note"><strong>Latest research · ${shortDate(update.checkedAt)}</strong><p><strong>Open or upcoming:</strong> ${escapeHTML(liveCounts())}.</p><p>The review recorded ${escapeHTML(update.listedCount??update.qualifiedCount)} listed events at that time. Live counts exclude closed entries and expired evidence checks.</p><button class="text-link" data-open="updates">What changed ${icon('arrow')}</button></div>` : '';
+  if (category === 'video-generation' && update?.videoResearch) {
+    const video = update.videoResearch;
+    panel.innerHTML = `${updateNote}<div class="research-heading"><div><span class="eyebrow">VIDEO RESEARCH / ${shortDate(update.checkedAt).toUpperCase()}</span><h3 id="research-title">From a short clip to a full series.</h3><p>${escapeHTML(video.summary)}</p><p>${escapeHTML(update.method)}</p></div><span class="research-number">${escapeHTML(video.findings)}<small>video findings reviewed</small></span></div><div class="research-actions"><button data-open="updates">Sources & review findings ${icon('arrow')}</button><button data-open="availability">Closed & unconfirmed contests ${icon('arrow')}</button></div>`;
+    return;
+  }
   panel.innerHTML = `${updateNote}<div class="research-heading"><div><span class="eyebrow">RESEARCH SNAPSHOT / ${shortDate(research.checkedAt).toUpperCase()}</span><h3 id="research-title">A wider search. The same checks.</h3><p>Searches covered ${escapeHTML(research.domainCount)} requested domains, event directories, and official contest pages. The current board includes open or announced upcoming, cash-and-AI-reviewed events; unconfirmed Indian eligibility is labelled.</p></div><span class="research-number">${escapeHTML(research.domainCount)}<small>domains searched</small></span></div><div class="research-actions"><button data-open="research">How we searched ${icon('arrow')}</button><button data-open="sources">${pending} ${pending===1?'lead':'leads'} under review in this field ${icon('arrow')}</button>${research.documentUrl?`<a href="${safeLocalPath(research.documentUrl)}" download>Original research · 26 Oct ${icon('download')}</a>`:''}</div>`;
 }
 
@@ -139,6 +146,7 @@ function card(event) {
     <div class="card-badges"><span class="open-badge"><i></i>${status}</span>${urgent?'<span class="urgent-badge">Closing soon</span>':''}</div>
     <h3><a href="${safeURL(event.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(event.title)}</a></h3><p class="card-summary">${escapeHTML(event.summary)}</p>
     <div class="tags">${(event.tags||[]).slice(0,3).map(tag=>`<span>${escapeHTML(tag)}</span>`).join('')}</div>
+    ${event.category==='video-generation'?`<p class="entry-fee"><strong>Entry:</strong> ${escapeHTML(event.entryFee||'Fee not confirmed — check the rules')}</p>`:''}
     <div class="card-facts"><div><span class="fact-label">CASH PRIZE POOL</span><strong class="prize-amount ${cash(event).length>15?'prize-long':''}">${escapeHTML(cash(event))}</strong><small>${escapeHTML(event.cashPrize.noteShort||'Cash rewards · before taxes')}</small></div><div class="deadline-fact"><span class="fact-label">${event.registrationDeadline?'REGISTER BY':'SUBMIT BY'}</span><strong>${shortDate(dateOnly(event)?event.deadlineDate:deadline(event))}</strong><small>${dateOnly(event)?'Time not stated':remaining===1?'1 day left':`${remaining} days left`}</small></div></div>
     <div class="verification-strip"><span class="${indiaUnconfirmed(event)?'eligibility-uncertain':''}">${icon(indiaUnconfirmed(event)?'info':'check')} ${indiaUnconfirmed(event)?'India eligibility unconfirmed':'India eligible'}</span><span>${icon('spark')} ${escapeHTML(event.aiPolicy.label || (event.aiPolicy.status==='conditional'?'AI, with conditions':'AI welcome'))}</span></div>
     <div class="card-actions"><button data-event="${escapeHTML(event.id)}">View evidence ${icon('shield')}</button><a href="${safeURL(event.url)}" target="_blank" rel="noopener noreferrer">Explore event ${icon('arrow')}</a></div>
@@ -190,7 +198,7 @@ function updatesDialog() {
 }
 
 function liveCounts() {
-  return `${usable.filter(e=>e.category==='coding').length} coding, ${usable.filter(e=>e.category==='game-development').length} game development, ${usable.filter(e=>e.category==='other').length} other`;
+  return Object.entries(categories).map(([key,c])=>`${usable.filter(e=>e.category===key).length} ${key==='other'?'other':c.label.toLowerCase()}`).join(', ');
 }
 
 function availabilityDialog() {
