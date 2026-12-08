@@ -1,279 +1,6 @@
 {
-  "updatedAt": "2026-12-07T19:51:24.974756+00:00",
+  "updatedAt": "2026-12-08T10:40:55.578777+00:00",
   "events": [
-    {
-      "id": "deck-the-pixels-2026",
-      "title": "Deck the Pixels — Nano Banana in Photoshop",
-      "organizer": "Google LLC / Adobe / Devpost",
-      "category": "other",
-      "url": "https://deckthepixels.devpost.com/",
-      "rulesUrl": "https://deckthepixels.devpost.com/rules",
-      "summary": "Create an ugly holiday sweater and holiday card using Nano Banana in Adobe Photoshop. Individual adult entrants from India can participate.",
-      "startsAt": "2026-11-10T14:00:00Z",
-      "deadline": "2026-12-07T21:00:00Z",
-      "registrationDeadline": null,
-      "deadlineLabel": "8 December 2026, 2:30 AM IST (7 December, 4:00 PM Eastern)",
-      "format": "Online",
-      "mode": "online",
-      "location": "Online · India eligible",
-      "teamSize": "Individual entries only",
-      "entryFee": "Free entry; Photoshop web offers five free generations per day",
-      "tags": [
-        "Design",
-        "AI images",
-        "Nano Banana",
-        "Photoshop"
-      ],
-      "verificationStatus": "verified",
-      "verifiedAt": "2026-12-06T01:14:29Z",
-      "aiPolicy": {
-        "status": "conditional",
-        "label": "Nano Banana generation required",
-        "detail": "Both designs must be made in Photoshop using Nano Banana. Submit two final images, process answers and a Layers-panel screenshot.",
-        "evidence": {
-          "url": "https://deckthepixels.devpost.com/rules",
-          "quote": "Rules require Nano Banana in Photoshop for the sweater and holiday-card designs.",
-          "kind": "summary"
-        }
-      },
-      "eligibility": {
-        "indiaEligible": true,
-        "detail": "Local-majority-age individuals qualify; India is absent from the exclusions. Teams, organizations, government employees and organizer-affiliated entrants are excluded. Internet access as of 10 November is required.",
-        "evidence": {
-          "url": "https://deckthepixels.devpost.com/rules",
-          "quote": "The contest accepts adult individuals except listed territories and excluded employment/conflict groups; India is not excluded.",
-          "kind": "summary"
-        }
-      },
-      "cashPrize": {
-        "amount": 25000,
-        "currency": "USD",
-        "usdAmount": 25000,
-        "display": "$25,000",
-        "note": "USD 8,000 + 5,000 + 3,000 overall; up to three USD 2,000 sweater awards; USD 2,500 model-use award; USD 500 community choice."
-      },
-      "prizeEvidence": {
-        "url": "https://deckthepixels.devpost.com/rules",
-        "quote": "The prize table provides up to USD 25,000 in monetary awards.",
-        "kind": "summary"
-      },
-      "conditions": [
-        "Create new original designs during the contest period and submit the required materials in English.",
-        "Use licensed source material and retain creation evidence. One project can win one grand or bonus award plus community choice.",
-        "Free Photoshop web access and a seven-day trial are listed; paid services beyond free allowances are optional."
-      ],
-      "extraSources": [
-        {
-          "label": "Official rules and prize table",
-          "url": "https://deckthepixels.devpost.com/rules"
-        }
-      ],
-      "research": {
-        "lastReviewedAt": "2026-12-06T01:14:29Z",
-        "reviewNotes": "USD 25,000 cash; Nano Banana in Photoshop for both designs; adult individuals in India; 7 December 16:00 Eastern. English process material required; free tool options listed.",
-        "reviewScope": "AI permission, cash, new-entry deadlines and available geography",
-        "deadlineText": "8 December 2026, 2:30 AM IST (7 December, 4:00 PM Eastern)",
-        "refreshSources": [
-          {
-            "url": "https://deckthepixels.devpost.com/rules"
-          }
-        ],
-        "checkedAt": "2026-12-06T01:14:29Z",
-        "snapshotAt": "2026-12-06T01:14:29Z",
-        "origin": "6 December 2026 IST targeted primary-source refresh",
-        "status": "qualified",
-        "sourceNotes": [
-          {
-            "url": "https://deckthepixels.devpost.com/rules",
-            "summary": "Primary source inspected on 6 December; see reviewNotes for confirmed facts and access limitations."
-          }
-        ],
-        "lastAttemptAt": "2026-12-06T01:14:29Z"
-      }
-    },
-    {
-      "id": "learn-ar-with-specs-2026",
-      "title": "Learn AR with SPECS",
-      "organizer": "Snap · Devpost",
-      "category": "coding",
-      "url": "https://learn-specs.devpost.com/",
-      "summary": "Plan and build an augmented-reality Lens with coding agents, CLAD and Lens Studio.",
-      "startsAt": "2026-11-10T17:00:00Z",
-      "deadline": "2026-12-07T22:00:00Z",
-      "registrationDeadline": "2026-12-07T22:00:00Z",
-      "deadlineLabel": "8 December 2026, 3:30 AM IST",
-      "format": "Online",
-      "mode": "online",
-      "location": "Online · India eligible",
-      "teamSize": "Solo or team",
-      "entryFee": "Free",
-      "tags": [
-        "AR",
-        "Snap",
-        "AI coding agents"
-      ],
-      "verificationStatus": "verified",
-      "aiPolicy": {
-        "status": "conditional",
-        "detail": "AI coding assistants are explicitly allowed; use the required skill pack, CLAD and Lens Studio.",
-        "evidence": {
-          "url": "https://learn-specs.devpost.com/rules",
-          "kind": "summary",
-          "quote": "AI coding assistants are explicitly allowed; use the required skill pack, CLAD and Lens Studio."
-        }
-      },
-      "eligibility": {
-        "indiaEligible": true,
-        "detail": "Majority-age individuals, teams and organizations qualify; India is absent from named geographic exclusions.",
-        "evidence": {
-          "url": "https://learn-specs.devpost.com/rules",
-          "kind": "summary",
-          "quote": "Majority-age individuals, teams and organizations qualify; India is absent from named geographic exclusions."
-        }
-      },
-      "cashPrize": {
-        "amount": 2500,
-        "currency": "USD",
-        "usdAmount": 2500,
-        "display": "$2,500"
-      },
-      "prizeEvidence": {
-        "url": "https://learn-specs.devpost.com/rules",
-        "kind": "summary",
-        "quote": "The round awards USD 1,250, 750 and 500 in cash, totaling USD 2,500."
-      },
-      "conditions": [
-        "New project built during 10 November–7 December; runs in Lens Studio preview without glasses.",
-        "Repository may be public or shared privately with judges as the rules require. Include Lens Studio files and the devpost planning folder.",
-        "Public YouTube demonstration under three minutes; English or translation."
-      ],
-      "verifiedAt": "2026-12-06T01:14:29Z",
-      "research": {
-        "checkedAt": "2026-12-06T01:14:29Z",
-        "snapshotAt": "2026-12-06T01:14:29Z",
-        "status": "qualified",
-        "origin": "6 December 2026 IST targeted primary-source refresh",
-        "sourceNotes": [
-          {
-            "url": "https://learn-specs.devpost.com/",
-            "summary": "Primary source inspected on 6 December; see reviewNotes for confirmed facts and access limitations."
-          },
-          {
-            "url": "https://learn-specs.devpost.com/rules",
-            "summary": "Primary source inspected on 6 December; see reviewNotes for confirmed facts and access limitations."
-          }
-        ],
-        "lastReviewedAt": "2026-12-06T01:14:29Z",
-        "reviewScope": "AI permission, cash, new-entry deadlines and available geography",
-        "reviewNotes": "AI coding assistants expressly allowed; USD 2,500 cash; India not excluded; 7 December 17:00 Eastern. Lens Studio, skill pack and CLAD required.",
-        "deadlineText": "8 December 2026, 3:30 AM IST",
-        "refreshSources": [
-          {
-            "url": "https://learn-specs.devpost.com/"
-          },
-          {
-            "url": "https://learn-specs.devpost.com/rules"
-          }
-        ],
-        "sheetRow": 40,
-        "refreshNote": "Current rules explicitly permit coding assistants, specify required CLAD/skill-pack workflow and $1,250+$750+$500 cash.",
-        "refreshStatus": "complete",
-        "lastAttemptAt": "2026-12-06T01:14:29Z"
-      },
-      "reviewReason": "Current rules explicitly permit coding assistants, specify required CLAD/skill-pack workflow and $1,250+$750+$500 cash."
-    },
-    {
-      "id": "enveda-casmi-2026",
-      "title": "Enveda CASMI 2026 — Molecule ID From Mass Spectra",
-      "organizer": "Enveda / Kaggle",
-      "category": "coding",
-      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-      "summary": "Identify molecules from mass spectra using permitted public pretrained models. India eligibility unconfirmed.",
-      "startsAt": null,
-      "deadline": "2026-12-14T23:59:00Z",
-      "registrationDeadline": "2026-12-07T23:59:00Z",
-      "deadlineLabel": "Entry: 8 December, 5:29 AM IST · Final: 15 December 2026, 5:29 AM IST",
-      "format": "Online",
-      "mode": "online",
-      "location": "Online · India eligibility unconfirmed",
-      "teamSize": "See event rules",
-      "entryFee": "Not stated",
-      "tags": [
-        "Molecule identification",
-        "Public pretrained models"
-      ],
-      "verificationStatus": "pending",
-      "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-06T01:14:29Z",
-      "researchLead": false,
-      "reviewReason": "AI permission, cash and open entry verified; India and country-specific prize eligibility unconfirmed.",
-      "aiPolicy": {
-        "status": "conditional",
-        "label": "Models/agents permitted · coding assistants unconfirmed",
-        "detail": "Publicly available pretrained models and external data are permitted, subject to licensing and source restrictions.",
-        "evidence": {
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview",
-          "kind": "summary",
-          "quote": "Publicly available pretrained models and external data are permitted, subject to licensing and source restrictions."
-        }
-      },
-      "eligibility": {
-        "indiaEligible": null,
-        "label": "India eligibility unconfirmed",
-        "detail": "Competition-specific country and prize-eligibility terms could not be verified. Confirm eligibility before investing time or money."
-      },
-      "cashPrize": {
-        "amount": 50000,
-        "currency": "USD",
-        "usdAmount": 50000,
-        "display": "$50,000"
-      },
-      "prizeEvidence": {
-        "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview",
-        "kind": "summary",
-        "quote": "Five cash awards total USD 50,000."
-      },
-      "conditions": [
-        "Enter by 7 December; final submissions 14 December.",
-        "Offline Kaggle notebooks have a nine-hour runtime limit.",
-        "Models/data must permit commercial reuse; prohibited NIST-derived material must not be used."
-      ],
-      "research": {
-        "checkedAt": "2026-12-06T01:14:29Z",
-        "snapshotAt": "2026-12-06T01:14:29Z",
-        "status": "eligibility_unconfirmed",
-        "origin": "6 December 2026 IST targeted primary-source refresh",
-        "sourceNotes": [
-          {
-            "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/",
-            "summary": "Primary source inspected on 6 December; see reviewNotes for confirmed facts and access limitations."
-          },
-          {
-            "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/rules",
-            "summary": "Primary source inspected on 6 December; see reviewNotes for confirmed facts and access limitations."
-          }
-        ],
-        "lastReviewedAt": "2026-12-06T01:14:29Z",
-        "reviewScope": "AI permission, cash, new-entry deadlines and available geography",
-        "reviewNotes": "Indexed official overview: USD 50,000 cash, public pretrained models, entry 7 December and final 14 December at 23:59 UTC. Direct rendering unavailable; country-specific prize eligibility remains unconfirmed.",
-        "deadlineText": "Entry: 8 December, 5:29 AM IST · Final: 15 December 2026, 5:29 AM IST",
-        "refreshSources": [
-          {
-            "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/"
-          },
-          {
-            "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/rules"
-          }
-        ],
-        "lastAttemptAt": "2026-12-06T01:14:29Z"
-      },
-      "extraSources": [
-        {
-          "label": "Official model/data clarification",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741359"
-        }
-      ]
-    },
     {
       "id": "reddit-game-of-the-day-hackathon-2026",
       "title": "Reddit’s Game of the Day Hackathon 2026",
@@ -3995,6 +3722,93 @@
       "reviewReason": "All 23 video-category cash schedules and the governing terms verified on 8 December 2026 IST; merged into one video listing."
     },
     {
+      "id": "internet-archive-public-domain-film-2027",
+      "title": "Internet Archive Public Domain Film Contest 2027",
+      "organizer": "Internet Archive (United States)",
+      "category": "video-generation",
+      "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+      "rulesUrl": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+      "summary": "Create a human-made short film remixing public-domain works; AI assistance is allowed with disclosure. At least $4,500 in cash awards; India eligibility is unconfirmed.",
+      "startsAt": null,
+      "deadline": "2027-01-08T07:59:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "7 January 2027, 11:59 PM PST (8 January, 1:29 PM IST)",
+      "deadlineEvidence": {
+        "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+        "quote": "7 January 2027, 11:59 PM PST (8 January, 1:29 PM IST)",
+        "kind": "summary"
+      },
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligibility unconfirmed",
+      "teamSize": "Not specified",
+      "entryFee": "No submission fee stated; Internet Archive account required",
+      "tags": [
+        "Film remix",
+        "Public domain",
+        "AI assistance"
+      ],
+      "verificationStatus": "pending",
+      "listingStatus": "eligibility-unconfirmed",
+      "verifiedAt": "2026-12-08T10:02:26Z",
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "AI tools permitted with disclosure; human-made film required",
+        "detail": "The final film must reflect human creativity. The rules explicitly ask entrants who use AI tools to explain how those tools were used; this is conditional AI assistance, not unrestricted fully generated films.",
+        "evidence": {
+          "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+          "quote": "The final film must reflect human creativity. The rules explicitly ask entrants who use AI tools to explain how those tools were used; this is conditional AI assistance, not unrestricted fully generated films.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": null,
+        "detail": "India eligibility unconfirmed. The reviewed contest page does not explicitly confirm Indian entry or prize-payment eligibility."
+      },
+      "cashPrize": {
+        "amount": 4500,
+        "currency": "USD",
+        "usdAmount": 4500,
+        "display": "$4,500 minimum",
+        "confirmedFiat": true,
+        "note": "$2,000 first, $1,500 second and $1,000 third total $4,500. Additional $250 honorable mentions have no stated count and are not included in the total."
+      },
+      "prizeEvidence": {
+        "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+        "quote": "$2,000 first, $1,500 second and $1,000 third total $4,500. Additional $250 honorable mentions have no stated count and are not included in the total.",
+        "kind": "summary"
+      },
+      "conditions": [
+        "Maximum length four minutes, with a soundtrack and at least one work published in 1931 that enters the US public domain on 1 January 2027.",
+        "All source materials must be public domain. Original contributions may be included if released under CC0. Verify soundtrack rights separately.",
+        "Upload to archive.org, tag the film remix contest 2027, link source materials, and complete the official submission form.",
+        "Winners’ works are purchased with prize money and made available under a Creative Commons license. The announcement does not specify the exact license version.",
+        "Winners are announced and screened on 27 January 2027. The page does not state that travel is required to receive a prize.",
+        "The linked submission form could not be read by the web tool; confirm any additional form conditions before entering."
+      ],
+      "extraSources": [
+        {
+          "url": "https://forms.gle/4vFCCTsYizD6i5po6",
+          "label": "Official submission form (not readable during research)"
+        }
+      ],
+      "research": {
+        "snapshotAt": "2026-12-08T10:02:26Z",
+        "checkedAt": "2026-12-08T10:02:26Z",
+        "lastReviewedAt": "2026-12-08T10:02:26Z",
+        "origin": "User-supplied X links; indexed profile discovery followed by primary rules",
+        "status": "eligibility-unconfirmed",
+        "deadlineText": "7 January 2027, 11:59 PM PST (8 January, 1:29 PM IST)",
+        "cashText": "$2,000 first, $1,500 second and $1,000 third total $4,500. Additional $250 honorable mentions have no stated count and are not included in the total.",
+        "sourceNotes": [
+          {
+            "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+            "summary": "Official AI requirements, cash awards and current submission deadline reviewed. India eligibility remains unconfirmed."
+          }
+        ]
+      }
+    },
+    {
       "id": "hollywood-ai-short-film-awards-2027",
       "title": "Hollywood AI Short Film Awards 2027",
       "organizer": "Hollywood AI Short Film Awards",
@@ -4476,6 +4290,103 @@
           }
         ],
         "deadlineText": "15 January 2027, 11:59 PM IST"
+      }
+    },
+    {
+      "id": "soundboost-video-awards-2026",
+      "title": "SoundBoost Video Awards 2026",
+      "organizer": "SoundBoost / DIKTATORIAL Inc. (United States)",
+      "category": "video-generation",
+      "url": "https://mastering.soundboost.ai/awards/2026",
+      "rulesUrl": "https://mastering.soundboost.ai/awards/2026",
+      "summary": "Make an AI music video with SoundBoost and publish it on Discover. Six cash awards total $2,100; India eligibility is unconfirmed.",
+      "startsAt": null,
+      "deadline": "2027-01-16T04:59:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "15 January 2027, end of day US Eastern (16 January, 10:29 AM IST; minute-level conversion)",
+      "deadlineEvidence": {
+        "url": "https://mastering.soundboost.ai/awards/2026",
+        "quote": "15 January 2027, end of day US Eastern (16 January, 10:29 AM IST; minute-level conversion)",
+        "kind": "summary"
+      },
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligibility unconfirmed",
+      "teamSize": "Not specified",
+      "entryFee": "No separate submission fee stated; SoundBoost generation credits may cost money",
+      "tags": [
+        "AI video",
+        "Music video"
+      ],
+      "verificationStatus": "pending",
+      "listingStatus": "eligibility-unconfirmed",
+      "verifiedAt": "2026-12-08T10:02:26Z",
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "SoundBoost AI music videos required",
+        "detail": "Entries must be AI music videos created with SoundBoost, longer than one minute, from a new project begun after the awards opened on 1 December 2026.",
+        "evidence": {
+          "url": "https://mastering.soundboost.ai/awards/2026",
+          "quote": "Entries must be AI music videos created with SoundBoost, longer than one minute, from a new project begun after the awards opened on 1 December 2026.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": null,
+        "detail": "India eligibility unconfirmed. The reviewed contest page does not explicitly confirm Indian entry or prize-payment eligibility."
+      },
+      "cashPrize": {
+        "amount": 2100,
+        "currency": "USD",
+        "usdAmount": 2100,
+        "display": "$2,100",
+        "confirmedFiat": true,
+        "note": "Best Music Video pays $1,000, $300 and $200; Story, Cinematography and Color each pay $200. Separate video credits are excluded."
+      },
+      "prizeEvidence": {
+        "url": "https://mastering.soundboost.ai/awards/2026",
+        "quote": "Best Music Video pays $1,000, $300 and $200; Story, Cinematography and Color each pay $200. Separate video credits are excluded.",
+        "kind": "summary"
+      },
+      "conditions": [
+        "Publish on SoundBoost Discover before the deadline and keep the entry public. Unlimited entries; no fixed theme.",
+        "Best Music Video combines jury judgement and public upvotes; the other categories are jury-selected. Results are scheduled for 2 February 2027.",
+        "The service requires age 13+ or the applicable higher local minimum; under-18 users need parental permission. Contest-specific prize-age eligibility is not stated.",
+        "You must hold rights to uploaded music, voices, images and recognizable people. Creators keep ownership; public sharing licenses apply, with broader promotional rights for outputs made using promotional access.",
+        "No separate submission fee is stated. Completing a film may require purchased generation credits; the product page estimates about $18 for a three-minute film."
+      ],
+      "extraSources": [
+        {
+          "url": "https://soundboost.ai/terms-of-use",
+          "label": "Service ownership, age and promotional-access terms"
+        },
+        {
+          "url": "https://soundboost.ai/music-video-generator",
+          "label": "AI music video product and generation costs"
+        }
+      ],
+      "research": {
+        "snapshotAt": "2026-12-08T10:02:26Z",
+        "checkedAt": "2026-12-08T10:02:26Z",
+        "lastReviewedAt": "2026-12-08T10:02:26Z",
+        "origin": "User-supplied X links; indexed profile discovery followed by primary rules",
+        "status": "eligibility-unconfirmed",
+        "deadlineText": "15 January 2027, end of day US Eastern (16 January, 10:29 AM IST; minute-level conversion)",
+        "cashText": "Best Music Video pays $1,000, $300 and $200; Story, Cinematography and Color each pay $200. Separate video credits are excluded.",
+        "sourceNotes": [
+          {
+            "url": "https://mastering.soundboost.ai/awards/2026",
+            "summary": "Official AI requirements, cash awards and current submission deadline reviewed. India eligibility remains unconfirmed."
+          },
+          {
+            "url": "https://soundboost.ai/terms-of-use",
+            "summary": "Delaware organizer; service age rules, creator ownership and conditional showcase license checked."
+          },
+          {
+            "url": "https://soundboost.ai/music-video-generator",
+            "summary": "AI generation workflow and approximate three-minute film cost checked."
+          }
+        ]
       }
     },
     {
@@ -4961,6 +4872,93 @@
         "Music video",
         "India eligibility unconfirmed"
       ]
+    },
+    {
+      "id": "twilio-voice-ai-hackathon-2027",
+      "title": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio · Devpost",
+      "category": "coding",
+      "url": "https://twilio.devpost.com/",
+      "summary": "Build a phone-based AI agent or a fictional voice character with Twilio and your choice of AI backend.",
+      "startsAt": "2026-12-01T17:00:00Z",
+      "deadline": "2027-01-26T01:00:00Z",
+      "registrationDeadline": "2027-01-26T01:00:00Z",
+      "deadlineLabel": "26 January 2027, 6:30 AM IST",
+      "format": "Online",
+      "mode": "online",
+      "location": "Online · India eligible",
+      "teamSize": "Individuals, eligible teams or organizations",
+      "entryFee": "Free entry; Twilio and model usage may cost",
+      "tags": [
+        "Voice AI",
+        "Twilio",
+        "AI agents",
+        "Voice NPC"
+      ],
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-12-08T09:58:38Z",
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "AI models required · coding assistants unconfirmed",
+        "detail": "Use an AI backend for live voice interaction through Twilio. Coding-assistant permission is not separately stated.",
+        "evidence": {
+          "url": "https://twilio.devpost.com/",
+          "kind": "summary",
+          "quote": "Bring an LLM to build a live phone-based voice agent."
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "Majority-age individuals, eligible teams and organizations can enter. India is outside the named country exclusions; conflict-of-interest exclusions apply.",
+        "evidence": {
+          "url": "https://twilio.devpost.com/rules",
+          "kind": "summary",
+          "quote": "International entry subject to listed exclusions."
+        }
+      },
+      "cashPrize": {
+        "amount": 30000,
+        "currency": "USD",
+        "usdAmount": 30000,
+        "display": "$30,000",
+        "confirmedFiat": true,
+        "note": "Each of two tracks awards $7,500 first and $3,000 second, plus six $1,500 honorable mentions. Ten cash awards total; promo credits excluded."
+      },
+      "prizeEvidence": {
+        "url": "https://twilio.devpost.com/",
+        "kind": "summary",
+        "quote": "Ten cash awards sum to USD 30,000."
+      },
+      "conditions": [
+        "Build with Twilio Conversation Relay, Agent Connect, Media Streams or Elastic SIP Trunking; judges must be able to call or trigger the agent.",
+        "Submit a public open-source repository, project description, public YouTube demo under three minutes and testing access. Materials require English or translation.",
+        "Existing projects need substantial changes during the contest. Entrants retain ownership and grant broad promotional rights.",
+        "Trial feature limits apply. A limited $25 promo code can be requested by January 22 noon Pacific; approval is not guaranteed. Extra usage may cost.",
+        "Prize forms are due within ten business days. Payments use mail or bank transfer; winners bear fees and taxes."
+      ],
+      "research": {
+        "status": "qualified",
+        "origin": "8 December 2026 IST user-link investigation; discovery through an indexed jei post quoted by _JayCT, exact supplied-post association unconfirmed",
+        "checkedAt": "2026-12-08T09:58:38Z",
+        "snapshotAt": "2026-12-08T09:58:38Z",
+        "lastReviewedAt": "2026-12-08T09:58:38Z",
+        "lastAttemptAt": "2026-12-08T09:58:38Z",
+        "refreshStatus": "complete",
+        "reviewScope": "Current official AI project requirements, cash, India eligibility, deadline and entry conditions.",
+        "sourceNotes": [
+          {
+            "url": "https://twilio.devpost.com/",
+            "summary": "Live entry and full cash award schedule checked."
+          },
+          {
+            "url": "https://twilio.devpost.com/rules",
+            "summary": "December 7 rules revision checked; no payment required to enter."
+          }
+        ],
+        "deadlineText": "January 25 2027, 17:00 Pacific.",
+        "cashText": "USD 30,000 actual cash.",
+        "reviewNotes": "Missing from the registry at inspection. Exact association with either supplied jei post ID is not established; do not label either post as Twilio without further evidence."
+      }
     },
     {
       "id": "story-league-ai-trailer-season-0-2027",
@@ -8316,24 +8314,94 @@
       "url": "https://www.studiesnetwork.com/en/wettbewerb",
       "access": "Direct official event/rule review",
       "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "docs.google.com",
+      "name": "docs.google.com",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "everyframe.studio",
+      "name": "everyframe.studio",
+      "url": "https://everyframe.studio/contests/christmas/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "huntr.com",
+      "name": "huntr.com",
+      "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "mastering.soundboost.ai",
+      "name": "mastering.soundboost.ai",
+      "url": "https://mastering.soundboost.ai/awards/2026",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "blog.archive.org",
+      "name": "blog.archive.org",
+      "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.fryvox.com",
+      "name": "www.fryvox.com",
+      "url": "https://www.fryvox.com/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "zencreator.pro",
+      "name": "zencreator.pro",
+      "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "wizstar.com",
+      "name": "wizstar.com",
+      "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "twilio.devpost.com",
+      "name": "twilio.devpost.com",
+      "url": "https://twilio.devpost.com/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "xitter.gq",
+      "name": "xitter.gq",
+      "url": "https://xitter.gq/BifuGlobal",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
     }
   ],
   "refresh": {
     "mode": "manual",
-    "lastAttemptAt": "2026-12-07T19:51:24.974756+00:00",
-    "lastCompletedAt": "2026-12-07T19:51:24.974756+00:00",
-    "eventsChecked": 84,
+    "lastAttemptAt": "2026-12-08T10:40:55.578777+00:00",
+    "lastCompletedAt": "2026-12-08T10:40:55.578777+00:00",
+    "eventsChecked": 34,
     "sourceStatuses": [],
     "policy": "Targeted searches and direct official-source review. Automatic source rescanning is not enabled; individual evidence dates are preserved.",
     "discovery": {
       "status": "manual",
-      "lastAttemptAt": "2026-12-07T19:51:24.974756+00:00",
+      "lastAttemptAt": "2026-12-08T10:40:55.578777+00:00",
       "message": "Individual organizer sites and event directories are considered. Search leads require official-rule verification."
     },
     "publication": {
-      "builtAt": "2026-12-07T19:51:35Z",
+      "builtAt": "2026-12-08T10:41:16Z",
       "published": 57,
-      "excluded": 89,
+      "excluded": 92,
       "exclusionReasons": {
         "ai_not_confirmed": 17,
         "cash_prize_below_1000_usd": 6,
@@ -8345,17 +8413,17 @@
         "missing_eligibility_evidence": 18,
         "missing_prize_evidence": 17,
         "not_verified": 26,
-        "registration_closed_or_unknown": 79,
+        "registration_closed_or_unknown": 82,
         "verification_stale_or_unknown": 83
       },
       "maxVerificationAgeDays": 7
     }
   },
-  "researchUpdatedAt": "2026-12-07T19:51:24.974756+00:00",
+  "researchUpdatedAt": "2026-12-08T10:40:55.578777+00:00",
   "researchSnapshot": "research-coverage.json",
   "publicationPolicy": {
     "allowUnconfirmedIndianEligibility": true,
-    "policyUpdatedAt": "2026-12-07T19:51:24.974756+00:00",
+    "policyUpdatedAt": "2026-12-08T10:40:55.578777+00:00",
     "note": "User requested inclusion of AI-and-cash-reviewed events even when Indian eligibility is uncertain. Such listings carry an explicit eligibility-unconfirmed marker; known India exclusions still fail.",
     "excludedOrganizerCountries": [
       "CN"
@@ -8925,6 +8993,17 @@
       "reason": "The entry deadline has passed."
     },
     {
+      "id": "learn-ar-with-specs-2026",
+      "title": "Learn AR with SPECS",
+      "category": "coding",
+      "url": "https://learn-specs.devpost.com/",
+      "deadline": "2026-12-07T22:00:00Z",
+      "deadlineIsConservativeCutoff": false,
+      "deadlineLabel": "8 December 2026, 3:30 AM IST",
+      "outcome": "Entry closed",
+      "reason": "The entry deadline has passed."
+    },
+    {
       "id": "vultr-agent-rush-2026",
       "title": "Vultr: Agent Rush Hackathon",
       "category": "coding",
@@ -9075,6 +9154,17 @@
       "deadline": "2026-11-07T23:59:00Z",
       "deadlineIsConservativeCutoff": false,
       "deadlineLabel": "Entry: 8 November, 5:29 AM IST · Final: 16 November 2026, 5:29 AM IST",
+      "outcome": "Entry closed",
+      "reason": "The entry deadline has passed."
+    },
+    {
+      "id": "enveda-casmi-2026",
+      "title": "Enveda CASMI 2026 — Molecule ID From Mass Spectra",
+      "category": "coding",
+      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+      "deadline": "2026-12-07T23:59:00Z",
+      "deadlineIsConservativeCutoff": false,
+      "deadlineLabel": "Entry: 8 December, 5:29 AM IST · Final: 15 December 2026, 5:29 AM IST",
       "outcome": "Entry closed",
       "reason": "The entry deadline has passed."
     },
@@ -9354,6 +9444,17 @@
       "reason": "The entry deadline has passed."
     },
     {
+      "id": "deck-the-pixels-2026",
+      "title": "Deck the Pixels — Nano Banana in Photoshop",
+      "category": "other",
+      "url": "https://deckthepixels.devpost.com/",
+      "deadline": "2026-12-07T21:00:00Z",
+      "deadlineIsConservativeCutoff": false,
+      "deadlineLabel": "8 December 2026, 2:30 AM IST (7 December, 4:00 PM Eastern)",
+      "outcome": "Entry closed",
+      "reason": "The entry deadline has passed."
+    },
+    {
       "id": "playground-game-makers-challenge-2026",
       "title": "Playground Game Makers Challenge",
       "category": "game-development",
@@ -9413,8 +9514,8 @@
     "categories": {
       "coding": {
         "eligible": 7,
-        "eligibilityUnconfirmed": 3,
-        "listed": 10,
+        "eligibilityUnconfirmed": 2,
+        "listed": 9,
         "underReview": 3
       },
       "game-development": {
@@ -9424,20 +9525,20 @@
         "underReview": 2
       },
       "other": {
-        "eligible": 3,
+        "eligible": 2,
         "eligibilityUnconfirmed": 0,
-        "listed": 3,
+        "listed": 2,
         "underReview": 0
       },
       "video-generation": {
         "eligible": 21,
-        "eligibilityUnconfirmed": 10,
-        "listed": 31,
+        "eligibilityUnconfirmed": 12,
+        "listed": 33,
         "underReview": 3
       }
     },
-    "eligible": 40,
-    "eligibilityUnconfirmed": 17,
+    "eligible": 39,
+    "eligibilityUnconfirmed": 18,
     "listed": 57,
     "underReview": 8
   }
