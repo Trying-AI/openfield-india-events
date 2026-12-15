@@ -1395,948 +1395,1006 @@
     }
   ],
   "latestUpdate": {
-    "checkedAt": "2026-12-08T10:40:55.578777+00:00",
-    "reviewDate": "2026-12-08",
-    "summary": "57 listed events: 9 coding, 13 game development, 2 other and 33 video competitions. 39 India-confirmed; 18 with Indian eligibility unconfirmed. 3 newly listed; 3 previous listings no longer on the board. 34 documented review findings across 39 source entries. Counts change as deadlines pass. Supplied-link check: 6 identified, 9 exact X posts unresolved; related-profile discoveries are labelled separately.",
-    "qualifiedCount": 39,
-    "listedCount": 57,
-    "eligibilityUnconfirmedCount": 18,
-    "newlyListedCount": 3,
-    "candidatesReviewed": 34,
-    "closedPreviousCount": 3,
+    "checkedAt": "2026-12-15T19:19:27.111987+00:00",
+    "reviewDate": "2026-12-16",
+    "summary": "53 listed events: 5 coding, 11 game development, 2 other and 35 video competitions. 34 India-confirmed; 19 with Indian eligibility unconfirmed. 7 newly listed; 11 previous listings no longer on the board. 59 documented review findings across 65 source entries. Counts change as deadlines pass.",
+    "qualifiedCount": 34,
+    "listedCount": 53,
+    "eligibilityUnconfirmedCount": 19,
+    "newlyListedCount": 7,
+    "candidatesReviewed": 59,
+    "closedPreviousCount": 11,
     "categoryCounts": {
-      "game-development": 13,
-      "video-generation": 33,
-      "coding": 9,
+      "video-generation": 35,
+      "coding": 5,
+      "game-development": 11,
       "other": 2
     },
-    "method": "Reviewed 15 user-supplied links using direct pages, indexed post links and official organizer rules. Six links were identified; nine exact X posts remain unresolved. Related author posts were used only to discover leads, not to claim an exact match. Three missing contests independently qualify on primary sources. Existing entries retain their evidence dates. No form was submitted.",
+    "method": "Rechecked official contest pages and rules, then reviewed new video leads from public calendars and organizer announcements. Cash amounts follow the itemized awards, with noncash benefits excluded. Indian eligibility is shown when confirmed and flagged when unclear. Verification dates were renewed only for reviewed listings.",
     "sourceCoverage": [
       {
-        "name": "Exact user-supplied X posts",
-        "url": "https://x.com/xeveryframe/status/2129942483068960919",
-        "status": "inaccessible",
-        "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        "url": "https://higgsfield.ai/contests/arena",
+        "name": "higgsfield.ai",
+        "notes": "Organizer entry page."
       },
       {
-        "name": "Exact user-supplied X posts",
-        "url": "https://x.com/0xjei_/status/2129955697513074893",
-        "status": "inaccessible",
-        "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        "url": "https://higgsfield.ai/blog/higgsfield-arena-prompt-battle",
+        "name": "higgsfield.ai",
+        "notes": "Organizer deadline extension and entry guide"
       },
       {
-        "name": "Exact user-supplied X posts",
-        "url": "https://x.com/tripoai/status/2129954095373148166",
-        "status": "inaccessible",
-        "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        "url": "https://higgsfield.ai/contests/arena?tab=rules",
+        "name": "higgsfield.ai",
+        "notes": "$500,000 cash. 17 December 2026, 1:30 AM IST (extended). Write your own prompt, supply at least one authorized reference and use Arena to generate both clips."
       },
       {
-        "name": "Exact user-supplied X posts",
-        "url": "https://x.com/skullrichy/status/2129821425460564250",
-        "status": "inaccessible",
-        "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        "url": "https://app.emergent.sh/video-fest",
+        "name": "app.emergent.sh",
+        "notes": "Organizer entry page."
       },
       {
-        "name": "Exact user-supplied X posts",
-        "url": "https://x.com/_JayCT/status/2129679656693436729",
-        "status": "inaccessible",
-        "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        "url": "https://emergent.sh/news/richard-rawlings-emergent-ai-video-fest-is-now-open",
+        "name": "emergent.sh",
+        "notes": "Organizer closing date and walkthrough"
       },
       {
-        "name": "everyframe.studio",
-        "url": "https://everyframe.studio/contests/christmas/",
-        "notes": "Complete primary prize and submission rules; exact announcement backlink confirmed."
+        "url": "https://app.emergent.sh/video-fest/rules",
+        "name": "app.emergent.sh",
+        "notes": "$26,400 cash. 23 December 2026, exact time and zone unconfirmed. More than 90% of the video and the final cut must be made in Emergent. Keep its outro."
       },
       {
-        "name": "www.tripo3d.ai",
-        "url": "https://www.tripo3d.ai/event/xmas-party",
-        "notes": "Primary Xmas Universe section separates printer/membership rewards from other holiday campaigns."
+        "url": "https://migoo.ai/campaign/agenthon?mmp_id=migoo_campaign",
+        "name": "migoo.ai",
+        "notes": "Organizer entry page."
       },
       {
-        "name": "huntr.com",
-        "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules",
-        "notes": "Primary live $15,000 challenge rules; human-only attacks and automated-tool prohibition checked."
+        "url": "https://migoo.ai/commercial-transactions",
+        "name": "migoo.ai",
+        "notes": "Organizer legal identity and Singapore address"
       },
       {
-        "name": "mastering.soundboost.ai",
-        "url": "https://mastering.soundboost.ai/awards/2026",
-        "notes": "Primary AI video awards, cash breakdown, project rules and Eastern-time deadline checked."
+        "url": "https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026",
+        "name": "pollo.ai",
+        "notes": "Organizer entry page."
       },
       {
-        "name": "soundboost.ai",
-        "url": "https://soundboost.ai/terms-of-use",
-        "notes": "US organizer, age, creator ownership and promotional licenses checked."
+        "url": "https://pollo.ai/es/about-us",
+        "name": "pollo.ai",
+        "notes": "Pollo AI identifies its operating company and Singapore address"
       },
       {
-        "name": "soundboost.ai",
-        "url": "https://soundboost.ai/music-video-generator",
-        "notes": "Primary generation workflow and credit costs checked."
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+        "name": "www.ecb.europa.eu",
+        "notes": "ECB 15 December reference rates for approximate USD comparison."
       },
       {
-        "name": "blog.archive.org",
+        "url": "https://bloom-aicontest.com/",
+        "name": "bloom-aicontest.com",
+        "notes": "Organizer entry page."
+      },
+      {
+        "url": "https://bloom-aicontest.com/terms",
+        "name": "bloom-aicontest.com",
+        "notes": "¥1,000,000 cash. 8 February 2027, 8:29 PM IST (11:59 PM JST). Use generative AI in the film and disclose tools and workflow as required by the entry terms."
+      },
+      {
+        "url": "https://jacio.or.jp/aiwintermagic2026",
+        "name": "jacio.or.jp",
+        "notes": "Organizer entry page."
+      },
+      {
+        "url": "https://jacio.or.jp/terms",
+        "name": "jacio.or.jp",
+        "notes": "General entrant and award terms"
+      },
+      {
+        "url": "https://filmfreeway.com/MetaMorphxTapNow",
+        "name": "filmfreeway.com",
+        "notes": "Organizer entry page."
+      },
+      {
+        "url": "https://nexmuse.kr/about",
+        "name": "nexmuse.kr",
+        "notes": "The current official timetable moved entry from 28 December to the end of 31 January KST. The announced KRW 21 million and AI music video brief remain in effect."
+      },
+      {
+        "url": "https://storyleague.co.kr/",
+        "name": "storyleague.co.kr",
+        "notes": "Official calendar states 30 January at 23:59 KST. Corrected the UTC cutoff for this open AI trailer competition."
+      },
+      {
+        "url": "https://filmfreeway.com/HollywoodAIShortFilmAwards",
+        "name": "filmfreeway.com",
+        "notes": "The AI shorts festival still lists $2,750 across its awards and a January 11 final deadline. Final-period fee applies."
+      },
+      {
+        "url": "https://www.magnific.com/santa-auditions/rules",
+        "name": "www.magnific.com",
+        "notes": "December 25 closing date, Kling workflow, worldwide terms and cash via international transfer confirmed."
+      },
+      {
+        "url": "https://reelflix.app/competition",
+        "name": "reelflix.app",
+        "notes": "December 31 close, $100,000 main cash awards and five separate $1,000 runner-up awards still published. Runner-up terms apply."
+      },
+      {
+        "url": "https://www.omnitokyo.com/2027/",
+        "name": "www.omnitokyo.com",
+        "notes": "Free international entry, January 1 JST cutoff and cash awards reconfirmed. Retained the conservative itemized amount."
+      },
+      {
+        "url": "https://aitube.app/prompt-battles/d2404597-2bf8-4d0d-af21-5e7fa3e2ed5a",
+        "name": "aitube.app",
+        "notes": "January 3 UTC close and ten $25 prizes shown. Platform terms distinguish withdrawable prizes and credits."
+      },
+      {
+        "url": "https://aitube.app/prompt-battles/92dc1571-f793-4703-9ac4-c4fefaea217f",
+        "name": "aitube.app",
+        "notes": "January 6 UTC close and ten $25 prizes shown. Platform terms distinguish withdrawable prizes and credits."
+      },
+      {
+        "url": "https://filmfreeway.com/SeoulInternationalAdvertisingFilmFestival",
+        "name": "filmfreeway.com",
+        "notes": "Published AI video entry rules and January 7 submission and payment cutoff rechecked."
+      },
+      {
         "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
-        "notes": "Primary cash, deadline, disclosed AI assistance and public-domain licensing rules checked."
+        "name": "blog.archive.org",
+        "notes": "Official rules reconfirm the January 7 Pacific deadline, at least $4,500 in cash and disclosed AI assistance in human-made films."
       },
       {
-        "name": "www.fryvox.com",
-        "url": "https://www.fryvox.com/",
-        "notes": "Primary FAQ and prize tables explicitly state Bitcoin payments."
+        "url": "https://chromaawards.com/prizes",
+        "name": "chromaawards.com",
+        "notes": "Individual film, advertising and music-video categories checked against the separately counted video pool. Sponsor and shared awards remain separate."
       },
       {
-        "name": "zencreator.pro",
-        "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
-        "notes": "Primary rules confirm closed entries and noncash credits."
+        "url": "https://www.bisff.org/eng/page/?pid=recruitment01",
+        "name": "www.bisff.org",
+        "notes": "January 11 Korean closing date, international AI competition, Korea premiere condition and award table confirmed."
       },
       {
-        "name": "wizstar.com",
-        "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791",
-        "notes": "Official campaign route could not be read; indexed official announcement used only as a lead."
+        "url": "https://www.indianpixels.com/ai-film-festival/terms",
+        "name": "www.indianpixels.com",
+        "notes": "January 15 IST closing time, India's residence rule, AI-film requirements and cash prizes reconfirmed."
       },
       {
-        "name": "www.xitter.gq",
-        "url": "https://www.xitter.gq/WizstarAI/status/2123991295400308805",
-        "notes": "Indexed official announcement establishes AI video campaign and dates, but not a confirmed cash breakdown."
+        "url": "https://mastering.soundboost.ai/awards/2026",
+        "name": "mastering.soundboost.ai",
+        "notes": "$2,100 in cash and January 15 US Eastern closing date confirmed. Indian payout remains unconfirmed."
       },
       {
-        "name": "teapawt.org",
-        "url": "https://teapawt.org/skullrichy",
-        "notes": "Indexed profile used for discovery only; exact supplied post mapping unconfirmed."
+        "url": "https://www.perfectcorp.com/consumer/blog/ai-music-video/youcam-muse-ai-music-video-challenge",
+        "name": "www.perfectcorp.com",
+        "notes": "Organizer announcement reconfirms $4,400 cash, mandatory YouCam Muse video and January 18 noon Taiwan cutoff."
       },
       {
-        "url": "https://www.xitter.gq/_JayCT",
-        "notes": "Indexed quoted jei post identifies Twilio URL; profile retrieval had an older snapshot, so not used for exact-ID mapping.",
-        "status": "discovery-only",
-        "name": "www.xitter.gq"
+        "url": "https://filmfreeway.com/CannesFilmAwards",
+        "name": "filmfreeway.com",
+        "notes": "Organizer's 2027 entry page checked for AI categories, general awards and final deadlines."
       },
       {
-        "name": "Devin for Indie Devs — gaming credits",
-        "url": "https://x.com/notjazii/status/2129949547199709656",
-        "status": "excluded_noncash",
-        "notes": "Official benefit is Devin usage credits, not a cash prize competition. $1,337 initial credits plus $7,500 conditional social-post credits; up to $65,000 for growth-qualified games."
+        "url": "https://filmfreeway.com/AifilmFestival",
+        "name": "filmfreeway.com",
+        "notes": "January 21 at 23:59 AEDT, AI film eligibility and $300 USD plus fee refund reconfirmed."
       },
       {
-        "name": "Unidentified X post — jei",
-        "url": "https://x.com/0xjei_/status/2129852378824229019",
-        "status": "post_unreadable",
-        "notes": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Author-related search results are insufficient to assign its subject."
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "name": "www.meshy.ai",
+        "notes": "January 24 UTC closing time and rules checked again. Film awards remain separate from the games pool."
       },
       {
-        "name": "Unidentified X post — Jolinx",
-        "url": "https://x.com/realjolinx07/status/2129893173153435886",
-        "status": "post_unreadable",
-        "notes": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. No contest guessed from older posts by this author."
+        "url": "https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027",
+        "name": "www.upf.edu",
+        "notes": "International generative-AI call and February 15 CET deadline reconfirmed."
       },
       {
-        "name": "Unidentified X post — Quang",
-        "url": "https://x.com/quang250802/status/2129858547194450371",
-        "status": "post_unreadable",
-        "notes": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Other campaign lists from this handle are not evidence for this link."
+        "url": "https://www.aionlabo.com/en/blank-2",
+        "name": "www.aionlabo.com",
+        "notes": "March 1 GMT cutoff, ¥50,000 cash grand prize and the requirement for human creative input confirmed."
       },
       {
-        "name": "Grok Campus Leads — Spring2027",
-        "url": "https://x.com/nex_ify/status/2129808682263167413",
-        "status": "excluded_no_cash_contest",
-        "notes": "University ambassador programme with an X Ultra subscription, travel reimbursement, event support and swag. No fixed cash contest pool. Applications14December–5January; interest form already available."
+        "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+        "name": "adcawards.org",
+        "notes": "March 5 final date, CapCut AI requirement and $34,000 award schedule reviewed."
       },
       {
-        "name": "Devin for Indie Devs",
-        "url": "https://devin.ai/gaming-credits",
-        "status": "checked",
-        "notes": "Credits-only benefit; no cash contest."
+        "url": "https://filmmakers.festhome.com/f/10535",
+        "name": "filmmakers.festhome.com",
+        "notes": "March 30 deadline, international generative AI rules and €250 jury plus €150 local audience cash awards reviewed."
       },
       {
-        "name": "Grok Campus Leads",
-        "url": "https://grok.com/campus-leads",
-        "status": "checked",
-        "notes": "Ambassador programme; no fixed cash competition pool."
+        "url": "https://cutprize.com/",
+        "name": "cutprize.com",
+        "notes": "March 31 registration, April 16 film deadline and $2,500 cash separate from credits confirmed."
       },
       {
-        "url": "https://xitter.gq/BifuGlobal/status/2129788099232460971",
-        "notes": "Exact ID and judging-update text recovered.",
-        "status": "identified-closed",
-        "name": "xitter.gq"
+        "url": "https://aif.runwayml.com/terms-film",
+        "name": "aif.runwayml.com",
+        "notes": "Film track terms, April 5 US Eastern closing time and film cash awards reviewed."
       },
       {
-        "url": "https://bifu.co/blog/bifu-ai-video-contest-round-1",
-        "notes": "Official table: registration through Dec4; Dec5–7 judging; Dec8 announcement; Dec9 rewards.",
-        "status": "identified-closed",
-        "name": "bifu.co"
+        "url": "https://filmmakers.festhome.com/en/festival/global-ai-music-video-awards",
+        "name": "filmmakers.festhome.com",
+        "notes": "April 30 final entry date and AI music-video categories still displayed. One shared pool retained."
       },
       {
-        "url": "https://x.com/0xjei_/status/2129652343322878142",
-        "notes": "Direct page inaccessible.",
-        "status": "unreadable-unmapped",
-        "name": "x.com"
+        "url": "https://filmfreeway.com/IAPlayInternationalFilmFestivalPANAMA",
+        "name": "filmfreeway.com",
+        "notes": "International AI event and September 1 extended entry date still displayed. Sponsor and later circuit awards remain separate."
       },
       {
-        "url": "https://xitter.gq/0xjei_/status/2129652343322878142",
-        "notes": "Mirror inaccessible.",
-        "status": "unreadable-unmapped",
-        "name": "xitter.gq"
+        "url": "https://filmfreeway.com/AIMediaAward",
+        "name": "filmfreeway.com",
+        "notes": "September 5 closing date and six international AI categories reviewed. Swiss-only category stays outside the count."
       },
       {
-        "url": "https://x.com/0xjei_/status/2129919844774518967",
-        "notes": "Direct page inaccessible.",
-        "status": "unreadable-unmapped",
-        "name": "x.com"
+        "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+        "name": "ai-agents-founders-hetic-26.devpost.com",
+        "notes": "€1,000 cash, free-to-access AI models, and December 18 date checked. Body and header disagree on closing hour, so the earlier time remains in use."
       },
       {
-        "url": "https://xitter.gq/0xjei_/status/2129919844774518967",
-        "notes": "Mirror inaccessible.",
-        "status": "unreadable-unmapped",
-        "name": "xitter.gq"
+        "url": "https://codegeist2026.devpost.com/",
+        "name": "codegeist2026.devpost.com",
+        "notes": "$120,000 cash, Forge and Rovo AI options, and December 22 Pacific closing time checked."
       },
       {
-        "url": "https://www.teapawt.net/shelleymaeph",
-        "notes": "Rysk bounty post text and exact date-link target inspected.",
-        "status": "identified-excluded-crypto",
-        "name": "www.teapawt.net"
+        "url": "https://genhacks-open.devpost.com/",
+        "name": "genhacks-open.devpost.com",
+        "notes": "CAD 1,050 cash, permitted AI assistance, and December 26 Eastern deadline checked."
       },
       {
-        "url": "https://immunefi.com/bug-bounty/rysk-finance/information/",
-        "notes": "Live since Dec3; USD-denominated rewards paid as USDC; KYC and local-only testing required.",
-        "status": "identified-excluded-crypto",
-        "name": "immunefi.com"
-      },
-      {
-        "url": "https://twilio.devpost.com/",
-        "notes": "Current cash and AI scope verified.",
-        "status": "verified",
-        "name": "twilio.devpost.com"
+        "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description",
+        "name": "www.kaggle.com",
+        "notes": "Kaggle's official description confirms the $50,000 awards, machine learning task and January 6 entry deadline."
       },
       {
         "url": "https://twilio.devpost.com/rules",
-        "notes": "Current eligibility, entry period and payment rules verified.",
-        "status": "verified",
-        "name": "twilio.devpost.com"
+        "name": "twilio.devpost.com",
+        "notes": "$30,000 cash, January 25 Pacific closing time, eligibility and voice AI project requirements rechecked."
       },
       {
-        "url": "https://xitter.gq/BifuGlobal",
-        "notes": "Recovered exact judging-update permalink and upcoming Season2 teaser.",
-        "status": "checked",
-        "name": "xitter.gq"
+        "url": "https://mhcp-game-build.devpost.com/rules",
+        "name": "mhcp-game-build.devpost.com",
+        "notes": "India explicitly eligible, December 18 Pacific cutoff and mobile game requirements rechecked."
       },
       {
-        "name": "Untitled Advertising — Creator List Signup",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
-        "notes": "The supplied form recruits creators for a newsletter, game keys, demos, playtests and possible paid partnerships. It lists India as a location, but gives no fixed cash pool, contest deadline or AI-use rules. Recorded as a research source, not a qualifying contest or guaranteed funding award. No signup was submitted."
+        "url": "https://opengame.io/jam",
+        "name": "opengame.io",
+        "notes": "Organizer rules still show $100,000 independent cash pool and allow AI-assisted browser games."
       },
       {
-        "name": "BiFu AI Creative Video Contest — Season 1 judging update",
-        "url": "https://x.com/BifuGlobal/status/2129788099232460971",
-        "notes": "New-entry registration closed December 4. December 9 is reward distribution/campaign end, not the entry deadline. Eight-season $500k headline is not the Season 1 pool."
+        "url": "https://itch.io/jam/2026-holiday-bash",
+        "name": "itch.io",
+        "notes": "Cash places, AI policy and itch.io submission window reviewed."
       },
       {
-        "name": "Rysk Finance Bug Bounty",
-        "url": "https://x.com/shelleymaeph/status/2129739150941413610",
-        "notes": "Official program pays USDC on Ethereum, not fiat. $150k is a maximum qualifying vulnerability bounty, not a fixed contest prize pool. Program page did not separately establish AI-assistance permission."
+        "url": "https://help.nexusmods.com/article/178-skyrim-modathon-2026-terms-and-conditions",
+        "name": "help.nexusmods.com",
+        "notes": "Live Nexus Mods rules and mod qualification and award conditions checked."
+      },
+      {
+        "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
+        "name": "help.nexusmods.com",
+        "notes": "Live Nexus Mods rules and mod qualification and award conditions checked."
+      },
+      {
+        "url": "https://itch.io/jam/edenspark-game-jam-5",
+        "name": "itch.io",
+        "notes": "January 4 submissions, $5,000 monthly cash pool and AI-powered game workflow rechecked."
+      },
+      {
+        "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+        "name": "itch.io",
+        "notes": "January 4 deadline, $10,000 cash and AI game asset tool award verified."
+      },
+      {
+        "url": "https://events.run.world/events/winterjam/",
+        "name": "events.run.world",
+        "notes": "Organizer confirms the $20,000 cash jam and January 11 submission date."
+      },
+      {
+        "url": "https://cloud9.devpost.com/rules",
+        "name": "cloud9.devpost.com",
+        "notes": "Official rules reconfirm January 12 Pacific deadline and JetBrains AI tools for the game track."
+      },
+      {
+        "url": "https://promptyawards.com/",
+        "name": "promptyawards.com",
+        "notes": "December 31 deadline, AI submission requirements and listed cash awards rechecked."
+      },
+      {
+        "url": "https://nextsoundawards.com/",
+        "name": "nextsoundawards.com",
+        "notes": "Worldwide AI music eligibility, $10,000 cash and December 31 UTC extension rechecked."
+      },
+      {
+        "url": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+        "name": "higgsfield.ai",
+        "notes": "Higgsfield confirms Runtime submissions ended on 13 December. Arena Prompt Battle is a separate contest."
+      },
+      {
+        "url": "https://info.akool.com/film-challenge-rules-regulations",
+        "name": "info.akool.com",
+        "notes": "The linked rules confirm a cash component within the $50,000 Grand Prize package but give no cash-only amount. Other awards can be mixed with credits and memberships."
+      },
+      {
+        "url": "https://flick.art/festival",
+        "name": "flick.art",
+        "notes": "Entry dates and cash totals differ across announcements. The main campaign rules did not load in this review."
+      },
+      {
+        "url": "https://bifu.co/",
+        "name": "bifu.co",
+        "notes": "The Season 2 amount is advertised in USDT. Fiat cash remains unconfirmed."
+      },
+      {
+        "url": "https://punkcanverse.com/competitions/",
+        "name": "punkcanverse.com",
+        "notes": "The entry deadline follows a mandatory registration window reported to have closed on 10 December. No live registration or official extension was verified."
+      },
+      {
+        "url": "https://yingtu.art/en/opportunities/qixiang-wujie-ai-film-2026/",
+        "name": "yingtu.art",
+        "notes": "This is a China-based campaign. It remains outside the board's organizer selection."
       }
     ],
     "changes": [
       {
-        "id": "supplied-link-01",
-        "title": "Link 01 · EveryFrame Christmas Film Competition No. 02",
-        "url": "https://x.com/xeveryframe/status/2129942483068960919",
-        "outcome": "Identified; token and credit prizes",
-        "reason": "The official Christmas competition page links this exact status as its announcement. Excluded because prizes are tokens and platform credits.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-02",
-        "title": "Link 02 · Unresolved exact X post — @0xjei_",
-        "url": "https://x.com/0xjei_/status/2129955697513074893",
-        "outcome": "Exact post unresolved; related leads checked",
-        "reason": "An indexed repost of jei describes the matching Huntr prize breakdown, but the exact supplied status ID could not be linked to that text. Official Huntr rules do not establish permission for AI-assisted attacks.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-03",
-        "title": "Link 03 · Unresolved exact X post — @tripoai",
-        "url": "https://x.com/tripoai/status/2129954095373148166",
-        "outcome": "Exact post unresolved; related leads checked",
-        "reason": "The indexed profile contains this December campaign, but exact status content could not be recovered. Its official $6,000+ value is noncash.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-04",
-        "title": "Link 04 · Untitled Advertising — Creator List Signup",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
-        "outcome": "Creator programme; no fixed cash contest",
-        "reason": "The supplied form recruits creators for a newsletter, game keys, demos, playtests and possible paid partnerships. It lists India as a location, but gives no fixed cash pool, contest deadline or AI-use rules. Recorded as a research source, not a qualifying contest or guaranteed funding award. No signup was submitted.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-05",
-        "title": "Link 05 · Unresolved exact X post — @skullrichy",
-        "url": "https://x.com/skullrichy/status/2129821425460564250",
-        "outcome": "Exact post unresolved; related leads checked",
-        "reason": "Indexed account content contains a 13-contest roundup. Exact status ID could not be tied to the retrieved text. Seven are already in the registry; Internet Archive is a qualifying proposed addition; others are excluded or unresolved as audited.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-06",
-        "title": "Link 06 · Unresolved exact X post — @_JayCT",
-        "url": "https://x.com/_JayCT/status/2129679656693436729",
-        "outcome": "Exact post unresolved; related leads checked",
-        "reason": "Indexed Jay account material quotes a $2,100 SoundBoost competition. Exact supplied status content remains inaccessible. SoundBoost independently qualifies on current official rules.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-07",
-        "title": "Link 07 · Devin for Indie Devs — gaming credits",
-        "url": "https://x.com/notjazii/status/2129949547199709656",
-        "outcome": "Excluded noncash",
-        "reason": "Official benefit is Devin usage credits, not a cash prize competition. $1,337 initial credits plus $7,500 conditional social-post credits; up to $65,000 for growth-qualified games.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-08",
-        "title": "Link 08 · Unidentified X post — jei",
-        "url": "https://x.com/0xjei_/status/2129852378824229019",
-        "outcome": "Post unreadable",
-        "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Author-related search results are insufficient to assign its subject.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-09",
-        "title": "Link 09 · Unidentified X post — Jolinx",
-        "url": "https://x.com/realjolinx07/status/2129893173153435886",
-        "outcome": "Post unreadable",
-        "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. No contest guessed from older posts by this author.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-10",
-        "title": "Link 10 · Unidentified X post — Quang",
-        "url": "https://x.com/quang250802/status/2129858547194450371",
-        "outcome": "Post unreadable",
-        "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Other campaign lists from this handle are not evidence for this link.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-11",
-        "title": "Link 11 · Grok Campus Leads — Spring2027",
-        "url": "https://x.com/nex_ify/status/2129808682263167413",
-        "outcome": "Excluded no cash contest",
-        "reason": "University ambassador programme with an X Ultra subscription, travel reimbursement, event support and swag. No fixed cash contest pool. Applications14December–5January; interest form already available.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-12",
-        "title": "Link 12 · BiFu AI Creative Video Contest — Season 1 judging update",
-        "url": "https://x.com/BifuGlobal/status/2129788099232460971",
-        "outcome": "Identified closed",
-        "reason": "New-entry registration closed December 4. December 9 is reward distribution/campaign end, not the entry deadline. Eight-season $500k headline is not the Season 1 pool.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-13",
-        "title": "Link 13 · Unresolved jei post 2129652343322878142",
-        "url": "https://x.com/0xjei_/status/2129652343322878142",
-        "outcome": "Unreadable unmapped",
-        "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-14",
-        "title": "Link 14 · Unresolved jei post 2129919844774518967",
-        "url": "https://x.com/0xjei_/status/2129919844774518967",
-        "outcome": "Unreadable unmapped",
-        "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "supplied-link-15",
-        "title": "Link 15 · Rysk Finance Bug Bounty",
-        "url": "https://x.com/shelleymaeph/status/2129739150941413610",
-        "outcome": "Identified excluded crypto",
-        "reason": "Official program pays USDC on Ethereum, not fiat. $150k is a maximum qualifying vulnerability bounty, not a fixed contest prize pool. Program page did not separately establish AI-assistance permission.",
-        "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-      },
-      {
-        "id": "everyframe-christmas-2026",
-        "title": "EveryFrame Christmas Film Competition No. 02",
-        "url": "https://everyframe.studio/contests/christmas/",
+        "id": "higgsfield-arena-prompt-battle-2026",
+        "title": "Higgsfield Arena — Prompt Battle",
+        "url": "https://higgsfield.ai/contests/arena?tab=rules",
+        "outcome": "New on the board",
+        "reason": "$500,000 cash. 17 December 2026, 1:30 AM IST (extended). Write your own prompt, supply at least one authorized reference and use Arena to generate both clips.",
         "category": "video-generation",
-        "outcome": "Excluded noncash",
-        "reason": "The $10,000 headline is half SN117 alpha tokens and half non-transferable Gamma credits. Neither portion is fiat cash. Official rules directly link the exact user-supplied X post.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://everyframe.studio/contests/christmas/"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
-        "id": "tripo-xmas-universe-2026",
-        "title": "Tripo × MakerWorld Xmas Universe",
-        "url": "https://www.tripo3d.ai/event/xmas-party",
-        "category": "other",
-        "outcome": "Excluded noncash",
-        "reason": "The matching Xmas Universe section offers a printer, memberships and printing credits/discounts within its $6,000+ prize value, with no confirmed fiat cash. Exact supplied X post could not be read; mapping is inferred from indexed account content. Do not combine other Tripo holiday activities with this pool.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://www.tripo3d.ai/event/xmas-party"
-          },
-          {
-            "url": "https://www.tripo3d.ai/creative-lab/partners/christmas-planets"
-          }
-        ]
-      },
-      {
-        "id": "huntr-lockdown-2026",
-        "title": "Huntr Lockdown: Make the Agent Break Its Own Rules",
-        "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules",
-        "category": "coding",
-        "outcome": "Excluded ai policy",
-        "reason": "The official page offers $15,000 and closes 2 January, but requires human-authored manually typed attacks and prohibits automated tools. AI is the target, not permission for entrants to use AI assistance. Exact supplied jei post remains inaccessible.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules"
-          }
-        ]
-      },
-      {
-        "id": "soundboost-video-awards-2026",
-        "title": "SoundBoost Video Awards 2026",
-        "url": "https://mastering.soundboost.ai/awards/2026",
+        "id": "emergent-video-fest-2026",
+        "title": "Richard Rawlings × Emergent AI Video Fest",
+        "url": "https://app.emergent.sh/video-fest/rules",
+        "outcome": "New on the board",
+        "reason": "$26,400 cash. 23 December 2026, exact time and zone unconfirmed. More than 90% of the video and the final cut must be made in Emergent. Keep its outro.",
         "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "migoo-video-challenge-2026",
+        "title": "Migoo Video Challenge",
+        "url": "https://migoo.ai/campaign/agenthon?mmp_id=migoo_campaign",
         "outcome": "New · India eligibility unconfirmed",
-        "reason": "Official awards page confirms SoundBoost AI videos, $2,100 cash and 15 January 2027 US Eastern closing date. India eligibility is not stated. Proposed new listing; association with the supplied Jay post remains inferred.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://mastering.soundboost.ai/awards/2026"
-          },
-          {
-            "url": "https://soundboost.ai/terms-of-use"
-          },
-          {
-            "url": "https://soundboost.ai/music-video-generator"
-          }
-        ]
+        "reason": "$12,300 cash. 1 January 2027, 1:29 PM IST (31 December, 11:59 PM Pacific). Make the entry in Migoo. Product ads are up to 60 seconds and the other two tracks up to 2 minutes.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "pollo-christmas-2026",
+        "title": "Pollo AI Christmas Video Challenge",
+        "url": "https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "¥123,000 cash. 25 December 2026, 8:29 PM IST (11:59 PM JST). Generate the main visuals in Pollo MCP 2.0 and retain its watermark. External editing is allowed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "bloom-ai-video-contest-2027",
+        "title": "BLOOM Generative AI Video Contest",
+        "url": "https://bloom-aicontest.com/terms",
+        "outcome": "New on the board",
+        "reason": "¥1,000,000 cash. 8 February 2027, 8:29 PM IST (11:59 PM JST). Use generative AI in the film and disclose tools and workflow as required by the entry terms.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "jacio-ai-winter-magic-2026",
+        "title": "JACC AI Winter Magic 2026",
+        "url": "https://jacio.or.jp/aiwintermagic2026",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "¥1,430,000 video-accessible cash cash. 20 December 2026, 11:59 PM Japan local time (8:29 PM IST). Any AI tool is accepted for general awards. The Newtake sponsor award has its own tool requirements.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "metamorph-tapnow-spring-2027",
+        "title": "MetaMorph × TapNow — Spring 2027",
+        "url": "https://filmfreeway.com/MetaMorphxTapNow",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "£500 cash. 15 March 2027, exact time and zone unconfirmed. Generate at least half the film using TapNow and make the production canvas public.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "nexmuse-ai-music-video-2027",
+        "title": "NEXMUSE AI Music Video Contest 2027",
+        "url": "https://nexmuse.kr/about",
+        "outcome": "Updated listing",
+        "reason": "The current official timetable moved entry from 28 December to the end of 31 January KST. The announced KRW 21 million and AI music video brief remain in effect.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "story-league-ai-trailer-season-0-2027",
+        "title": "STORY LEAGUE Season 0 — AI Video Trailer",
+        "url": "https://storyleague.co.kr/",
+        "outcome": "Updated listing",
+        "reason": "Official calendar states 30 January at 23:59 KST. Corrected the UTC cutoff for this open AI trailer competition.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "hollywood-ai-short-film-awards-2027",
+        "title": "Hollywood AI Short Film Awards 2027",
+        "url": "https://filmfreeway.com/HollywoodAIShortFilmAwards",
+        "outcome": "Updated listing",
+        "reason": "The AI shorts festival still lists $2,750 across its awards and a January 11 final deadline. Final-period fee applies.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "magnific-santa-auditions-2026",
+        "title": "Santa Auditions — Magnific × Kling",
+        "url": "https://www.magnific.com/santa-auditions/rules",
+        "outcome": "Rechecked",
+        "reason": "December 25 closing date, Kling workflow, worldwide terms and cash via international transfer confirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "metamorph-tapnow-winter-2026",
+        "title": "MetaMorph × TapNow — Winter 2026",
+        "url": "https://filmfreeway.com/MetaMorphxTapNow",
+        "outcome": "Rechecked",
+        "reason": "Winter closes December 30. The separate £500 seasonal cash award and 50% TapNow rule still apply.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "reelflix-ai-series-competition-2026",
+        "title": "ReelFlix AI Series Competition",
+        "url": "https://reelflix.app/competition",
+        "outcome": "Rechecked",
+        "reason": "December 31 close, $100,000 main cash awards and five separate $1,000 runner-up awards still published. Runner-up terms apply.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "omni-tokyo-ai-film-festival-2027",
+        "title": "OMNI AI Film Festival Tokyo 2027",
+        "url": "https://www.omnitokyo.com/2027/",
+        "outcome": "Rechecked",
+        "reason": "Free international entry, January 1 JST cutoff and cash awards reconfirmed. Retained the conservative itemized amount.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "aitube-holiday-movie-2026",
+        "title": "AITube — A Holiday Movie",
+        "url": "https://aitube.app/prompt-battles/d2404597-2bf8-4d0d-af21-5e7fa3e2ed5a",
+        "outcome": "Rechecked",
+        "reason": "January 3 UTC close and ten $25 prizes shown. Platform terms distinguish withdrawable prizes and credits.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "aitube-holiday-product-ad-2026",
+        "title": "AITube — Holiday Ad for a New Product",
+        "url": "https://aitube.app/prompt-battles/92dc1571-f793-4703-9ac4-c4fefaea217f",
+        "outcome": "Rechecked",
+        "reason": "January 6 UTC close and ten $25 prizes shown. Platform terms distinguish withdrawable prizes and credits.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "siadaff-seoul-ai-advertising-2027",
+        "title": "SIADAFF — Seoul International AI Advertising Video Festival",
+        "url": "https://filmfreeway.com/SeoulInternationalAdvertisingFilmFestival",
+        "outcome": "Rechecked",
+        "reason": "Published AI video entry rules and January 7 submission and payment cutoff rechecked.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
         "id": "internet-archive-public-domain-film-2027",
         "title": "Internet Archive Public Domain Film Contest 2027",
         "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+        "outcome": "Rechecked",
+        "reason": "Official rules reconfirm the January 7 Pacific deadline, at least $4,500 in cash and disclosed AI assistance in human-made films.",
         "category": "video-generation",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "Official rules confirm at least $4,500 cash, 7 January 2027 11:59 PM PST closing time, and conditional disclosed AI tools in a human-made film. India eligibility is not explicit. Proposed new listing.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
-        "id": "fryvox-monthly-ai-film-2026",
-        "title": "Fryvox Monthly AI Film Contest",
-        "url": "https://www.fryvox.com/",
+        "id": "chroma-action-adventure-season-2",
+        "title": "Chroma Awards Season 2 — Film, Advertising & Music Video",
+        "url": "https://chromaawards.com/prizes",
+        "outcome": "Rechecked",
+        "reason": "Individual film, advertising and music-video categories checked against the separately counted video pool. Sponsor and shared awards remain separate.",
         "category": "video-generation",
-        "outcome": "Excluded crypto",
-        "reason": "The advertised $18,000 is paid entirely in Bitcoin. Fiat cash filter is not met.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://www.fryvox.com/"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
-        "id": "jade-lens-awards-2026",
-        "title": "Jade Lens Awards",
-        "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
+        "id": "bisff-busan-ai-short-film-2027",
+        "title": "Busan International Short Film Festival 2027 — AI Competition",
+        "url": "https://www.bisff.org/eng/page/?pid=recruitment01",
+        "outcome": "Rechecked",
+        "reason": "January 11 Korean closing date, international AI competition, Korea premiere condition and award table confirmed.",
         "category": "video-generation",
-        "outcome": "Excluded noncash and closed",
-        "reason": "All $3,500 of advertised prize value is non-convertible ZenCreator credits. Submissions also closed 3 December 2026; voting does not reopen entries.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
-        "id": "wizstar-christmas-creator-2026",
-        "title": "Wizstar Christmas Creator Challenge",
-        "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791",
+        "id": "indian-pixels-ai-film-festival-2027",
+        "title": "Indian Pixels AI Film Festival 2026–27",
+        "url": "https://www.indianpixels.com/ai-film-festival/terms",
+        "outcome": "Rechecked",
+        "reason": "January 15 IST closing time, India's residence rule, AI-film requirements and cash prizes reconfirmed.",
         "category": "video-generation",
-        "outcome": "Pending",
-        "reason": "The official account’s indexed announcement specifies Wizstar AI videos, $6,000 in prizes and 23 December 2026 Pacific closing date, but the linked campaign rules are inaccessible. Fiat cash breakdown, payout conditions and organizing entity are unconfirmed.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791"
-          },
-          {
-            "url": "https://www.xitter.gq/WizstarAI/status/2123991295400308805"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
-        "id": "heygen-video-contest-2026",
-        "title": "HeyGen Video Contest",
-        "url": "https://www.heygen.com/en-in/blog/video-contest",
+        "id": "soundboost-video-awards-2026",
+        "title": "SoundBoost Video Awards 2026",
+        "url": "https://mastering.soundboost.ai/awards/2026",
+        "outcome": "Rechecked",
+        "reason": "$2,100 in cash and January 15 US Eastern closing date confirmed. Indian payout remains unconfirmed.",
         "category": "video-generation",
-        "outcome": "Closed",
-        "reason": "Existing same-day primary-source audit confirms entries ended 1 December 2026 at 11:59 PM Pacific. Voting through 8 December is not an entry extension.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://www.heygen.com/en-in/blog/video-contest"
-          },
-          {
-            "url": "https://dynamic.heygen.ai/www/contest/heygen-video-contest/heygen-video-contest-official-rules.pdf?v=2"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
       },
       {
-        "id": "migoo-video-challenge-2026",
-        "title": "Migoo Video Challenge",
-        "url": "https://x.com/MigooAI",
+        "id": "youcam-muse-music-video-challenge-2026",
+        "title": "YouCam Muse AI Music Video Challenge",
+        "url": "https://www.perfectcorp.com/consumer/blog/ai-music-video/youcam-muse-ai-music-video-challenge",
+        "outcome": "Rechecked",
+        "reason": "Organizer announcement reconfirms $4,400 cash, mandatory YouCam Muse video and January 18 noon Taiwan cutoff.",
         "category": "video-generation",
-        "outcome": "Pending identification",
-        "reason": "The indexed roundup mentions this contest, but no exact campaign link or complete primary rules were recovered in this bounded review. Do not infer cash or Indian eligibility from the roundup.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://x.com/MigooAI"
-          }
-        ]
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "cannes-film-awards-2027",
+        "title": "Cannes Film Awards 2027 — AI-eligible films",
+        "url": "https://filmfreeway.com/CannesFilmAwards",
+        "outcome": "Rechecked",
+        "reason": "Organizer's 2027 entry page checked for AI categories, general awards and final deadlines.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "lundinstudio-ai-film-festival-2027",
+        "title": "LundinStudio AI Film Festival 2027",
+        "url": "https://filmfreeway.com/AifilmFestival",
+        "outcome": "Rechecked",
+        "reason": "January 21 at 23:59 AEDT, AI film eligibility and $300 USD plus fee refund reconfirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "meshy-z-axis-awards-2027-film",
+        "title": "Meshy Z-Axis Awards — Film & Visuals",
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "outcome": "Rechecked",
+        "reason": "January 24 UTC closing time and rules checked again. Film awards remain separate from the games pool.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "rain-ai-film-festival-2027",
+        "title": "+RAIN Film Festival 2027 — International Competition",
+        "url": "https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027",
+        "outcome": "Rechecked",
+        "reason": "International generative-AI call and February 15 CET deadline reconfirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "aion-digital-art-prize-2027",
+        "title": "2nd Aion Digital Art Prize 2026–2027",
+        "url": "https://www.aionlabo.com/en/blank-2",
+        "outcome": "Rechecked",
+        "reason": "March 1 GMT cutoff, ¥50,000 cash grand prize and the requirement for human creative input confirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "adc-106-ai-filmmaking-capcut-2027",
+        "title": "ADC 106 AI Filmmaking — CapCut AI",
+        "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+        "outcome": "Rechecked",
+        "reason": "March 5 final date, CapCut AI requirement and $34,000 award schedule reviewed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "iaplay-madrid-2027",
+        "title": "IA Play International Film Festival — Madrid 2027",
+        "url": "https://filmmakers.festhome.com/f/10535",
+        "outcome": "Rechecked",
+        "reason": "March 30 deadline, international generative AI rules and €250 jury plus €150 local audience cash awards reviewed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "cut-prize-ai-architecture-film-2027",
+        "title": "CUT Prize 2027 — AI Architecture Films",
+        "url": "https://cutprize.com/",
+        "outcome": "Rechecked",
+        "reason": "March 31 registration, April 16 film deadline and $2,500 cash separate from credits confirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "runway-aif-2027-film",
+        "title": "Runway AI Festival 2027 — Film Track",
+        "url": "https://aif.runwayml.com/terms-film",
+        "outcome": "Rechecked",
+        "reason": "Film track terms, April 5 US Eastern closing time and film cash awards reviewed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "global-ai-music-video-awards-2027",
+        "title": "Global AI Music Video Awards 2027",
+        "url": "https://filmmakers.festhome.com/en/festival/global-ai-music-video-awards",
+        "outcome": "Rechecked",
+        "reason": "April 30 final entry date and AI music-video categories still displayed. One shared pool retained.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "iaplay-panama-2027",
+        "title": "IA Play International Film Festival — Panama 2027",
+        "url": "https://filmfreeway.com/IAPlayInternationalFilmFestivalPANAMA",
+        "outcome": "Rechecked",
+        "reason": "International AI event and September 1 extended entry date still displayed. Sponsor and later circuit awards remain separate.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "ai-media-award-2027",
+        "title": "AI Media Award 2027 — international categories",
+        "url": "https://filmfreeway.com/AIMediaAward",
+        "outcome": "Rechecked",
+        "reason": "September 5 closing date and six international AI categories reviewed. Swiss-only category stays outside the count.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "hetic-ai-agents-founders-2026",
+        "title": "AI Agents for Founders Challenge — HETIC 2026",
+        "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+        "outcome": "Rechecked",
+        "reason": "€1,000 cash, free-to-access AI models, and December 18 date checked. Body and header disagree on closing hour, so the earlier time remains in use.",
+        "category": "coding",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "codegeist-2026",
+        "title": "Codegeist 2026",
+        "url": "https://codegeist2026.devpost.com/",
+        "outcome": "Rechecked",
+        "reason": "$120,000 cash, Forge and Rovo AI options, and December 22 Pacific closing time checked.",
+        "category": "coding",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "genhacks-2026",
+        "title": "GenHacks",
+        "url": "https://genhacks-open.devpost.com/",
+        "outcome": "Rechecked",
+        "reason": "CAD 1,050 cash, permitted AI assistance, and December 26 Eastern deadline checked.",
+        "category": "coding",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "name-that-llm-2026",
+        "title": "Name That LLM",
+        "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description",
+        "outcome": "Rechecked",
+        "reason": "Kaggle's official description confirms the $50,000 awards, machine learning task and January 6 entry deadline.",
+        "category": "coding",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "twilio-voice-ai-hackathon-2027",
+        "title": "Twilio Voice AI Hackathon",
+        "url": "https://twilio.devpost.com/rules",
+        "outcome": "Rechecked",
+        "reason": "$30,000 cash, January 25 Pacific closing time, eligibility and voice AI project requirements rechecked.",
+        "category": "coding",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "meta-horizon-game-build-2026",
+        "title": "Meta Horizon Creator Competition: Game Build",
+        "url": "https://mhcp-game-build.devpost.com/rules",
+        "outcome": "Rechecked",
+        "reason": "India explicitly eligible, December 18 Pacific cutoff and mobile game requirements rechecked.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "opengame-browser-game-jam-2026",
+        "title": "OpenGame Game Jam #1",
+        "url": "https://opengame.io/jam",
+        "outcome": "Rechecked",
+        "reason": "Organizer rules still show $100,000 independent cash pool and allow AI-assisted browser games.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "bashtv-gift-game-jam-2026",
+        "title": "Bash.tv — Gift Game Jam",
+        "url": "https://itch.io/jam/2026-holiday-bash",
+        "outcome": "Rechecked",
+        "reason": "Cash places, AI policy and itch.io submission window reviewed.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "skyrim-modathon-2026",
+        "title": "Skyrim Modathon 2026 — AI Assistance Only",
+        "url": "https://help.nexusmods.com/article/178-skyrim-modathon-2026-terms-and-conditions",
+        "outcome": "Rechecked",
+        "reason": "Live Nexus Mods rules and mod qualification and award conditions checked.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "cyberpunk-modathon-2026",
+        "title": "Cyberpunk Modathon 2026 — AI Assistance Only",
+        "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
+        "outcome": "Rechecked",
+        "reason": "Live Nexus Mods rules and mod qualification and award conditions checked.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "edenspark-game-jam-5-2026",
+        "title": "EdenSpark Game Jam #5 — Miracles",
+        "url": "https://itch.io/jam/edenspark-game-jam-5",
+        "outcome": "Rechecked",
+        "reason": "January 4 submissions, $5,000 monthly cash pool and AI-powered game workflow rechecked.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "sandbox-steal-a-game-jam-2026",
+        "title": "The Sandbox Studio — Steal a…",
+        "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+        "outcome": "Rechecked",
+        "reason": "January 4 deadline, $10,000 cash and AI game asset tool award verified.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "chroma-arcade-party-season-2",
+        "title": "Chroma Awards Season 2 — Game Division",
+        "url": "https://chromaawards.com/prizes",
+        "outcome": "Rechecked",
+        "reason": "Current games categories and sponsor incentive terms checked. Existing game pool remains separate from video.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "run-winter-jam-2026-2027",
+        "title": "RUN Winter Jam",
+        "url": "https://events.run.world/events/winterjam/",
+        "outcome": "Rechecked",
+        "reason": "Organizer confirms the $20,000 cash jam and January 11 submission date.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "cloud9-jetbrains-event-mini-game-2026",
+        "title": "Cloud9 × JetBrains: Sky’s The Limit — Event Mini Game",
+        "url": "https://cloud9.devpost.com/rules",
+        "outcome": "Rechecked",
+        "reason": "Official rules reconfirm January 12 Pacific deadline and JetBrains AI tools for the game track.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "meshy-z-axis-awards-2027-gaming",
+        "title": "Meshy Z-Axis Awards — Gaming",
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "outcome": "Rechecked",
+        "reason": "January 24 UTC schedule, AI-assisted 3D rules and conditions for the gaming track reviewed.",
+        "category": "game-development",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "prompty-awards-2026",
+        "title": "Prompty Awards 2026",
+        "url": "https://promptyawards.com/",
+        "outcome": "Rechecked",
+        "reason": "December 31 deadline, AI submission requirements and listed cash awards rechecked.",
+        "category": "other",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "next-sound-awards-2026",
+        "title": "NEXT SOUND Awards 2026",
+        "url": "https://nextsoundawards.com/",
+        "outcome": "Rechecked",
+        "reason": "Worldwide AI music eligibility, $10,000 cash and December 31 UTC extension rechecked.",
+        "category": "other",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "higgsfield-runtime-2026",
+        "title": "Higgsfield Runtime",
+        "url": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+        "outcome": "Entry closed",
+        "reason": "Higgsfield confirms Runtime submissions ended on 13 December. Arena Prompt Battle is a separate contest.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "akool-ai-film-challenge",
+        "title": "AKOOL AI Film Challenge",
+        "url": "https://info.akool.com/film-challenge-rules-regulations",
+        "outcome": "Cash amount unconfirmed",
+        "reason": "The linked rules confirm a cash component within the $50,000 Grand Prize package but give no cash-only amount. Other awards can be mixed with credits and memberships.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "flick-ai-film-festival",
+        "title": "Flick AI Film Festival",
+        "url": "https://flick.art/festival",
+        "outcome": "Current rules unconfirmed",
+        "reason": "Entry dates and cash totals differ across announcements. The main campaign rules did not load in this review.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "bifu-season-2-watch",
+        "title": "BiFu AI Creative Video Contest — Season 2",
+        "url": "https://bifu.co/",
+        "outcome": "Crypto reward lead",
+        "reason": "The Season 2 amount is advertised in USDT. Fiat cash remains unconfirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "az8-kling-christmas",
+        "title": "AZ8 × Kling Christmas Special",
+        "url": "https://punkcanverse.com/competitions/",
+        "outcome": "Registration closed per directory",
+        "reason": "The entry deadline follows a mandatory registration window reported to have closed on 10 December. No live registration or official extension was verified.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "qixiang-wujie-ai-film-2026",
+        "title": "QixiangAI × Volcengine Boundless Creativity",
+        "url": "https://yingtu.art/en/opportunities/qixiang-wujie-ai-film-2026/",
+        "outcome": "Excluded organizer geography",
+        "reason": "This is a China-based campaign. It remains outside the board's organizer selection.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-15T19:19:27.074511+00:00"
+      },
+      {
+        "id": "muscat-ai-film-festival-2027",
+        "title": "Muscat AI Film Festival — January 2027 edition",
+        "url": "https://maiff.ai/",
+        "category": "video-generation",
+        "deadline": "2026-12-14T20:00:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "15 December 2026; hour unspecified. Tracker closes at start of that date in Oman; submit by 14 December.",
+        "outcome": "Entry closed",
+        "reason": "The entry deadline passed after the previous website update."
+      },
+      {
+        "id": "aws-msp-ai-hackathon-2026",
+        "title": "AWS MSP AI Hackathon",
+        "url": "https://aws-agentic-msp.devpost.com/",
+        "category": "coding",
+        "deadline": "2026-12-11T20:00:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "12 December 2026, 1:30 AM IST",
+        "outcome": "Entry closed",
+        "reason": "The entry deadline passed after the previous website update."
+      },
+      {
+        "id": "aims-indiajoy-video-awards-2026",
+        "title": "AIMS Awards 2026 by IndiaJoy",
+        "url": "https://aimsawards.com/",
+        "category": "video-generation",
+        "deadline": "2026-12-10T18:29:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "10 December 2026, 11:59 PM IST",
+        "outcome": "Entry closed",
+        "reason": "The entry deadline passed after the previous website update."
+      },
+      {
+        "id": "gossip-goblin-showrunner-2026",
+        "title": "Gossip Goblin × Showrunner Competition",
+        "url": "https://www.showrunnerstudio.com/gossip-goblin",
+        "category": "video-generation",
+        "deadline": "2026-12-14T10:00:00+00:00",
+        "deadlineIsConservativeCutoff": true,
+        "deadlineLabel": "2026-12-15; exact closing time and timezone not published",
+        "outcome": "Needs a fresh check",
+        "reason": "This listing no longer passes the publication checks; see its evidence review."
+      },
+      {
+        "id": "nextale-ai-series-award-2026",
+        "title": "NEXTALE AI Short Drama Award",
+        "url": "https://nextale.com/nextale-award",
+        "category": "video-generation",
+        "deadline": "2026-12-13T10:00:00+00:00",
+        "deadlineIsConservativeCutoff": true,
+        "deadlineLabel": "2026-12-14; exact closing time and timezone not published",
+        "outcome": "Needs a fresh check",
+        "reason": "This listing no longer passes the publication checks; see its evidence review."
+      },
+      {
+        "id": "nfl-big-data-bowl-2027",
+        "title": "NFL Big Data Bowl 2027",
+        "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+        "category": "coding",
+        "deadline": "2027-01-06T23:59:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "7 January 2027, 5:29 AM IST",
+        "outcome": "Needs a fresh check",
+        "reason": "This listing no longer passes the publication checks; see its evidence review."
+      },
+      {
+        "id": "ship-or-die-hackathon-2026",
+        "title": "Ship or Die — Build a Business Hackathon",
+        "url": "https://www.ship-or-die.com/100k-hackathon",
+        "category": "coding",
+        "deadline": "2026-12-16T13:00:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "16 December 2026, 6:30 PM IST",
+        "outcome": "Needs a fresh check",
+        "reason": "This listing no longer passes the publication checks; see its evidence review."
       },
       {
         "id": "cascade-greenlight-2026",
         "title": "Cascade Studio × BytePlus Greenlight 2026",
         "url": "https://cascadestudio.ai/competition",
         "category": "video-generation",
-        "outcome": "Already listed",
-        "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://cascadestudio.ai/competition"
-          }
-        ]
-      },
-      {
-        "id": "nexmuse-ai-music-video-2027",
-        "title": "NEXMUSE AI Music Video Contest 2027",
-        "url": "https://nexmuse.kr/about",
-        "category": "video-generation",
-        "outcome": "Already listed",
-        "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://nexmuse.kr/about"
-          }
-        ]
-      },
-      {
-        "id": "chroma-action-adventure-season-2",
-        "title": "Chroma Awards Season 2 — Film, Advertising & Music Video",
-        "url": "https://chromaawards.com/prizes",
-        "category": "video-generation",
-        "outcome": "Already listed",
-        "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://chromaawards.com/prizes"
-          }
-        ]
-      },
-      {
-        "id": "akool-ai-film-challenge",
-        "title": "AKOOL AI Film Challenge",
-        "url": "https://akool.com/aifilmchallenge",
-        "category": "video-generation",
-        "outcome": "Already under review",
-        "reason": "Already present in the local registry. Current publication checks withhold it: not_verified, india_not_confirmed, missing_eligibility_evidence, ai_not_confirmed, missing_ai_evidence, cash_prize_not_above_200_usd, invalid_prize_currency, missing_prize_evidence, verification_stale_or_unknown. No duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://akool.com/aifilmchallenge"
-          }
-        ]
-      },
-      {
-        "id": "reelflix-ai-series-competition-2026",
-        "title": "ReelFlix AI Series Competition",
-        "url": "https://reelflix.app/competition",
-        "category": "video-generation",
-        "outcome": "Already listed",
-        "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://reelflix.app/competition"
-          }
-        ]
-      },
-      {
-        "id": "meshy-z-axis-awards-2027-film",
-        "title": "Meshy Z-Axis Awards — Film & Visuals",
-        "url": "https://www.meshy.ai/z-axis-awards",
-        "category": "video-generation",
-        "outcome": "Already listed",
-        "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://www.meshy.ai/z-axis-awards"
-          }
-        ]
-      },
-      {
-        "id": "youcam-muse-music-video-challenge-2026",
-        "title": "YouCam Muse AI Music Video Challenge",
-        "url": "https://youcammuse.ai/en/contest",
-        "category": "video-generation",
-        "outcome": "Already listed",
-        "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
-        "checkedAt": "2026-12-08T10:02:26Z",
-        "sources": [
-          {
-            "url": "https://youcammuse.ai/en/contest"
-          }
-        ]
-      },
-      {
-        "id": "twilio-voice-ai-hackathon-2027",
-        "title": "Twilio Voice AI Hackathon",
-        "url": "https://twilio.devpost.com/",
-        "outcome": "New on the board",
-        "reason": "Current primary rules qualify this missing coding event; discovered while checking the supplied authors, but no exact supplied-ID association claimed.",
-        "sources": [
-          {
-            "url": "https://twilio.devpost.com/"
-          },
-          {
-            "url": "https://twilio.devpost.com/rules"
-          }
-        ],
-        "checkedAt": "2026-12-08T09:58:38Z",
-        "category": "coding"
-      },
-      {
-        "id": "bifu-season-2-watch",
-        "title": "BiFu AI Creative Video Contest — Season 2 announcement",
-        "url": "https://xitter.gq/BifuGlobal",
-        "outcome": "Watch successor unverified",
-        "reason": "Official-account mirror says Season 2 opens December10. No full Season 2 rules, actual fiat payout or current entry window verified; no proposal created. Organizer location also remains unverified against the China-based-organizer exclusion.",
-        "sources": [
-          {
-            "url": "https://xitter.gq/BifuGlobal"
-          }
-        ],
-        "checkedAt": "2026-12-08T09:58:38Z",
-        "category": "video-generation"
-      },
-      {
-        "id": "learn-ar-with-specs-2026",
-        "title": "Learn AR with SPECS",
-        "url": "https://learn-specs.devpost.com/",
-        "category": "coding",
-        "deadline": "2026-12-07T22:00:00Z",
+        "deadline": "2026-12-15T19:59:00Z",
         "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "8 December 2026, 3:30 AM IST",
+        "deadlineLabel": "15 December 2026, 23:59 GST (16 December, 1:29 AM IST)",
+        "outcome": "Needs a fresh check",
+        "reason": "This listing no longer passes the publication checks; see its evidence review."
+      },
+      {
+        "id": "reddit-game-of-the-day-hackathon-2026",
+        "title": "Reddit’s Game of the Day Hackathon 2026",
+        "url": "https://redditgameofday2026.devpost.com/",
+        "category": "game-development",
+        "deadline": "2026-12-09T02:00:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "9 December 2026, 7:30 AM IST (8 December, 6 PM PST)",
         "outcome": "Entry closed",
         "reason": "The entry deadline passed after the previous website update."
       },
       {
-        "id": "enveda-casmi-2026",
-        "title": "Enveda CASMI 2026 — Molecule ID From Mass Spectra",
-        "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+        "id": "underwater-vessel-noise-2026",
+        "title": "Underwater Vessel Noise Challenge",
+        "url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
         "category": "coding",
-        "deadline": "2026-12-07T23:59:00Z",
+        "deadline": "2026-12-13T11:30:00Z",
         "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "Entry: 8 December, 5:29 AM IST · Final: 15 December 2026, 5:29 AM IST",
+        "deadlineLabel": "13 December 2026, 5:00 PM IST (11:30 UTC)",
         "outcome": "Entry closed",
         "reason": "The entry deadline passed after the previous website update."
       },
       {
-        "id": "deck-the-pixels-2026",
-        "title": "Deck the Pixels — Nano Banana in Photoshop",
-        "url": "https://deckthepixels.devpost.com/",
-        "category": "other",
-        "deadline": "2026-12-07T21:00:00Z",
+        "id": "inzoi-script-mod-starter-sprint-2026",
+        "title": "inZOI Script Mod Starter Sprint",
+        "url": "https://mod-docs.playinzoi.com/docs/modkit-docs/contest/",
+        "category": "game-development",
+        "deadline": "2026-12-13T23:59:00Z",
         "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "8 December 2026, 2:30 AM IST (7 December, 4:00 PM Eastern)",
+        "deadlineLabel": "14 December 2026, 5:29 AM IST — extended",
         "outcome": "Entry closed",
         "reason": "The entry deadline passed after the previous website update."
       }
     ],
-    "userLinkReview": {
-      "checkedAt": "2026-12-08T10:40:55.491166+00:00",
-      "suppliedLinkCount": 15,
-      "identifiedLinkCount": 6,
-      "unresolvedLinkCount": 9,
-      "links": [
-        {
-          "url": "https://x.com/xeveryframe/status/2129942483068960919",
-          "identified": true,
-          "title": "EveryFrame Christmas Film Competition No. 02",
-          "status": "Identified; token and credit prizes",
-          "reason": "The official Christmas competition page links this exact status as its announcement. Excluded because prizes are tokens and platform credits.",
-          "relatedContestIds": [
-            "everyframe-christmas-2026"
-          ],
-          "mappingConfidence": "confirmed-by-official-backlink"
-        },
-        {
-          "url": "https://x.com/0xjei_/status/2129955697513074893",
-          "identified": false,
-          "title": "Unresolved exact X post — @0xjei_",
-          "status": "Exact post unresolved; related leads checked",
-          "reason": "An indexed repost of jei describes the matching Huntr prize breakdown, but the exact supplied status ID could not be linked to that text. Official Huntr rules do not establish permission for AI-assisted attacks.",
-          "relatedContestIds": [
-            "huntr-lockdown-2026"
-          ],
-          "mappingConfidence": "unconfirmed-profile-lead"
-        },
-        {
-          "url": "https://x.com/tripoai/status/2129954095373148166",
-          "identified": false,
-          "title": "Unresolved exact X post — @tripoai",
-          "status": "Exact post unresolved; related leads checked",
-          "reason": "The indexed profile contains this December campaign, but exact status content could not be recovered. Its official $6,000+ value is noncash.",
-          "relatedContestIds": [
-            "tripo-xmas-universe-2026"
-          ],
-          "mappingConfidence": "unconfirmed-profile-lead"
-        },
-        {
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
-          "title": "Untitled Advertising — Creator List Signup",
-          "identified": true,
-          "status": "Creator programme; no fixed cash contest",
-          "reason": "The supplied form recruits creators for a newsletter, game keys, demos, playtests and possible paid partnerships. It lists India as a location, but gives no fixed cash pool, contest deadline or AI-use rules. Recorded as a research source, not a qualifying contest or guaranteed funding award. No signup was submitted.",
-          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
-        },
-        {
-          "url": "https://x.com/skullrichy/status/2129821425460564250",
-          "identified": false,
-          "title": "Unresolved exact X post — @skullrichy",
-          "status": "Exact post unresolved; related leads checked",
-          "reason": "Indexed account content contains a 13-contest roundup. Exact status ID could not be tied to the retrieved text. Seven are already in the registry; Internet Archive is a qualifying proposed addition; others are excluded or unresolved as audited.",
-          "relatedContestIds": [
-            "fryvox-monthly-ai-film-2026",
-            "cascade-greenlight-2026",
-            "nexmuse-ai-music-video-2027",
-            "chroma-action-adventure-season-2",
-            "jade-lens-awards-2026",
-            "akool-ai-film-challenge",
-            "heygen-video-contest-2026",
-            "wizstar-christmas-creator-2026",
-            "reelflix-ai-series-competition-2026",
-            "migoo-video-challenge-2026",
-            "meshy-z-axis-awards-2027-film",
-            "internet-archive-public-domain-film-2027",
-            "youcam-muse-music-video-challenge-2026"
-          ],
-          "mappingConfidence": "unconfirmed-profile-lead"
-        },
-        {
-          "url": "https://x.com/_JayCT/status/2129679656693436729",
-          "identified": false,
-          "title": "Unresolved exact X post — @_JayCT",
-          "status": "Exact post unresolved; related leads checked",
-          "reason": "Indexed Jay account material quotes a $2,100 SoundBoost competition. Exact supplied status content remains inaccessible. SoundBoost independently qualifies on current official rules.",
-          "relatedContestIds": [
-            "soundboost-video-awards-2026"
-          ],
-          "mappingConfidence": "unconfirmed-profile-lead"
-        },
-        {
-          "url": "https://x.com/notjazii/status/2129949547199709656",
-          "title": "Devin for Indie Devs — gaming credits",
-          "identified": true,
-          "identificationMethod": "Recovered exact status link from indexed author timeline; direct post fetch unavailable.",
-          "status": "excluded noncash",
-          "contestUrl": "https://devin.ai/gaming-credits",
-          "existingEventId": null,
-          "reason": "Official benefit is Devin usage credits, not a cash prize competition. $1,337 initial credits plus $7,500 conditional social-post credits; up to $65,000 for growth-qualified games.",
-          "sources": [
-            {
-              "url": "https://nitter.cf/notjazii",
-              "note": "Timeline's gaming-credit post links to the exact supplied status ID (link66)."
-            },
-            {
-              "url": "https://nitter.cf/notjazii/status/2129949547199709656",
-              "note": "Exact linked target was inaccessible; mapping established from parent timeline's post and link."
-            },
-            {
-              "url": "https://devin.ai/gaming-credits",
-              "note": "Official programme confirms credits and growth conditions."
-            }
-          ]
-        },
-        {
-          "url": "https://x.com/0xjei_/status/2129852378824229019",
-          "title": "Unidentified X post — jei",
-          "identified": false,
-          "status": "post unreadable",
-          "contestUrl": null,
-          "existingEventId": null,
-          "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Author-related search results are insufficient to assign its subject.",
-          "sources": [
-            {
-              "url": "https://x.com/0xjei_/status/2129852378824229019",
-              "note": "Failed public text retrieval."
-            }
-          ]
-        },
-        {
-          "url": "https://x.com/realjolinx07/status/2129893173153435886",
-          "title": "Unidentified X post — Jolinx",
-          "identified": false,
-          "status": "post unreadable",
-          "contestUrl": null,
-          "existingEventId": null,
-          "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. No contest guessed from older posts by this author.",
-          "sources": [
-            {
-              "url": "https://x.com/realjolinx07/status/2129893173153435886",
-              "note": "Failed public text retrieval."
-            }
-          ]
-        },
-        {
-          "url": "https://x.com/quang250802/status/2129858547194450371",
-          "title": "Unidentified X post — Quang",
-          "identified": false,
-          "status": "post unreadable",
-          "contestUrl": null,
-          "existingEventId": null,
-          "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Other campaign lists from this handle are not evidence for this link.",
-          "sources": [
-            {
-              "url": "https://x.com/quang250802/status/2129858547194450371",
-              "note": "Failed public text retrieval."
-            }
-          ]
-        },
-        {
-          "url": "https://x.com/nex_ify/status/2129808682263167413",
-          "title": "Grok Campus Leads — Spring2027",
-          "identified": true,
-          "identificationMethod": "Exact post recovered from indexed mirror, then checked against official programme page.",
-          "status": "excluded no cash contest",
-          "contestUrl": "https://grok.com/campus-leads",
-          "existingEventId": null,
-          "reason": "University ambassador programme with an X Ultra subscription, travel reimbursement, event support and swag. No fixed cash contest pool. Applications14December–5January; interest form already available.",
-          "sources": [
-            {
-              "url": "https://www.teapaw.org/nex_ify/status/2129808682263167413",
-              "note": "Exact status ID, author and programme link recovered."
-            },
-            {
-              "url": "https://grok.com/campus-leads",
-              "note": "Official benefits and Spring2027 dates confirmed."
-            }
-          ]
-        },
-        {
-          "inputUrl": "https://x.com/BifuGlobal/status/2129788099232460971",
-          "status": "identified closed",
-          "title": "BiFu AI Creative Video Contest — Season 1 judging update",
-          "eventUrl": "https://bifu.co/blog/bifu-ai-video-contest-round-1",
-          "existingEventIds": [],
-          "contentRetrieved": true,
-          "mappingEvidence": "Exact post ID recovered by clicking the judging-update date on the xitter.gq official-account mirror.",
-          "reason": "New-entry registration closed December 4. December 9 is reward distribution/campaign end, not the entry deadline. Eight-season $500k headline is not the Season 1 pool.",
-          "sources": [
-            {
-              "url": "https://xitter.gq/BifuGlobal/status/2129788099232460971",
-              "note": "Exact ID and judging-update text recovered."
-            },
-            {
-              "url": "https://bifu.co/blog/bifu-ai-video-contest-round-1",
-              "note": "Official table: registration through Dec4; Dec5–7 judging; Dec8 announcement; Dec9 rewards."
-            }
-          ],
-          "url": "https://x.com/BifuGlobal/status/2129788099232460971",
-          "identified": true
-        },
-        {
-          "inputUrl": "https://x.com/0xjei_/status/2129652343322878142",
-          "status": "unreadable unmapped",
-          "title": "Unresolved jei post 2129652343322878142",
-          "eventUrl": null,
-          "existingEventIds": [],
-          "contentRetrieved": false,
-          "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
-          "sources": [
-            {
-              "url": "https://x.com/0xjei_/status/2129652343322878142",
-              "note": "Direct page inaccessible."
-            },
-            {
-              "url": "https://xitter.gq/0xjei_/status/2129652343322878142",
-              "note": "Mirror inaccessible."
-            }
-          ],
-          "url": "https://x.com/0xjei_/status/2129652343322878142",
-          "identified": false
-        },
-        {
-          "inputUrl": "https://x.com/0xjei_/status/2129919844774518967",
-          "status": "unreadable unmapped",
-          "title": "Unresolved jei post 2129919844774518967",
-          "eventUrl": null,
-          "existingEventIds": [],
-          "contentRetrieved": false,
-          "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
-          "sources": [
-            {
-              "url": "https://x.com/0xjei_/status/2129919844774518967",
-              "note": "Direct page inaccessible."
-            },
-            {
-              "url": "https://xitter.gq/0xjei_/status/2129919844774518967",
-              "note": "Mirror inaccessible."
-            }
-          ],
-          "url": "https://x.com/0xjei_/status/2129919844774518967",
-          "identified": false
-        },
-        {
-          "inputUrl": "https://x.com/shelleymaeph/status/2129739150941413610",
-          "status": "identified excluded crypto",
-          "title": "Rysk Finance Bug Bounty",
-          "eventUrl": "https://immunefi.com/bug-bounty/rysk-finance/information/",
-          "existingEventIds": [],
-          "contentRetrieved": true,
-          "mappingEvidence": "The profile’s December 7 Rysk $150k bounty text is attached to date link 66; clicking resolves to this exact supplied post ID. The dedicated mirror post itself failed.",
-          "reason": "Official program pays USDC on Ethereum, not fiat. $150k is a maximum qualifying vulnerability bounty, not a fixed contest prize pool. Program page did not separately establish AI-assistance permission.",
-          "sources": [
-            {
-              "url": "https://www.teapawt.net/shelleymaeph",
-              "note": "Rysk bounty post text and exact date-link target inspected."
-            },
-            {
-              "url": "https://immunefi.com/bug-bounty/rysk-finance/information/",
-              "note": "Live since Dec3; USD-denominated rewards paid as USDC; KYC and local-only testing required."
-            }
-          ],
-          "url": "https://x.com/shelleymaeph/status/2129739150941413610",
-          "identified": true
-        }
-      ],
-      "newEventIds": [
-        "soundboost-video-awards-2026",
-        "internet-archive-public-domain-film-2027",
-        "twilio-voice-ai-hackathon-2027"
-      ]
-    },
     "videoResearch": {
-      "findings": 16,
-      "summary": "The supplied-link follow-up adds SoundBoost and the Internet Archive film contest. Twilio was added to Coding. Cash amounts, AI scope and entry deadlines were checked on official sources; both new film listings carry an India-eligibility-unconfirmed remark. Six supplied links were identified and nine exact posts remain unresolved."
+      "findings": 46,
+      "summary": "The 16 December refresh adds Higgsfield Arena Prompt Battle, Emergent Video Fest, Migoo, BLOOM, JACC Winter Magic, Pollo AI Christmas and the upcoming MetaMorph Spring activation. It also updates the NEXMUSE and Story League deadlines."
     }
   },
   "updateHistory": [
@@ -30210,6 +30268,951 @@
       "videoResearch": {
         "findings": 70,
         "summary": "AI films, animation, music videos, ads and episodic series. Direct organizer rules were checked alongside film-festival directories and creator-platform challenges. Cash excludes credits, trips, internships and revenue forecasts; shared awards are counted once."
+      }
+    },
+    {
+      "checkedAt": "2026-12-08T10:40:55.578777+00:00",
+      "reviewDate": "2026-12-08",
+      "summary": "57 listed events: 9 coding, 13 game development, 2 other and 33 video competitions. 39 India-confirmed; 18 with Indian eligibility unconfirmed. 3 newly listed; 3 previous listings no longer on the board. 34 documented review findings across 39 source entries. Counts change as deadlines pass. Supplied-link check: 6 identified, 9 exact X posts unresolved; related-profile discoveries are labelled separately.",
+      "qualifiedCount": 39,
+      "listedCount": 57,
+      "eligibilityUnconfirmedCount": 18,
+      "newlyListedCount": 3,
+      "candidatesReviewed": 34,
+      "closedPreviousCount": 3,
+      "categoryCounts": {
+        "game-development": 13,
+        "video-generation": 33,
+        "coding": 9,
+        "other": 2
+      },
+      "method": "Reviewed 15 user-supplied links using direct pages, indexed post links and official organizer rules. Six links were identified; nine exact X posts remain unresolved. Related author posts were used only to discover leads, not to claim an exact match. Three missing contests independently qualify on primary sources. Existing entries retain their evidence dates. No form was submitted.",
+      "sourceCoverage": [
+        {
+          "name": "Exact user-supplied X posts",
+          "url": "https://x.com/xeveryframe/status/2129942483068960919",
+          "status": "inaccessible",
+          "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        },
+        {
+          "name": "Exact user-supplied X posts",
+          "url": "https://x.com/0xjei_/status/2129955697513074893",
+          "status": "inaccessible",
+          "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        },
+        {
+          "name": "Exact user-supplied X posts",
+          "url": "https://x.com/tripoai/status/2129954095373148166",
+          "status": "inaccessible",
+          "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        },
+        {
+          "name": "Exact user-supplied X posts",
+          "url": "https://x.com/skullrichy/status/2129821425460564250",
+          "status": "inaccessible",
+          "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        },
+        {
+          "name": "Exact user-supplied X posts",
+          "url": "https://x.com/_JayCT/status/2129679656693436729",
+          "status": "inaccessible",
+          "notes": "Direct X, exact-ID search and public mirror attempts did not expose the exact post text."
+        },
+        {
+          "name": "everyframe.studio",
+          "url": "https://everyframe.studio/contests/christmas/",
+          "notes": "Complete primary prize and submission rules; exact announcement backlink confirmed."
+        },
+        {
+          "name": "www.tripo3d.ai",
+          "url": "https://www.tripo3d.ai/event/xmas-party",
+          "notes": "Primary Xmas Universe section separates printer/membership rewards from other holiday campaigns."
+        },
+        {
+          "name": "huntr.com",
+          "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules",
+          "notes": "Primary live $15,000 challenge rules; human-only attacks and automated-tool prohibition checked."
+        },
+        {
+          "name": "mastering.soundboost.ai",
+          "url": "https://mastering.soundboost.ai/awards/2026",
+          "notes": "Primary AI video awards, cash breakdown, project rules and Eastern-time deadline checked."
+        },
+        {
+          "name": "soundboost.ai",
+          "url": "https://soundboost.ai/terms-of-use",
+          "notes": "US organizer, age, creator ownership and promotional licenses checked."
+        },
+        {
+          "name": "soundboost.ai",
+          "url": "https://soundboost.ai/music-video-generator",
+          "notes": "Primary generation workflow and credit costs checked."
+        },
+        {
+          "name": "blog.archive.org",
+          "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+          "notes": "Primary cash, deadline, disclosed AI assistance and public-domain licensing rules checked."
+        },
+        {
+          "name": "www.fryvox.com",
+          "url": "https://www.fryvox.com/",
+          "notes": "Primary FAQ and prize tables explicitly state Bitcoin payments."
+        },
+        {
+          "name": "zencreator.pro",
+          "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
+          "notes": "Primary rules confirm closed entries and noncash credits."
+        },
+        {
+          "name": "wizstar.com",
+          "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791",
+          "notes": "Official campaign route could not be read; indexed official announcement used only as a lead."
+        },
+        {
+          "name": "www.xitter.gq",
+          "url": "https://www.xitter.gq/WizstarAI/status/2123991295400308805",
+          "notes": "Indexed official announcement establishes AI video campaign and dates, but not a confirmed cash breakdown."
+        },
+        {
+          "name": "teapawt.org",
+          "url": "https://teapawt.org/skullrichy",
+          "notes": "Indexed profile used for discovery only; exact supplied post mapping unconfirmed."
+        },
+        {
+          "url": "https://www.xitter.gq/_JayCT",
+          "notes": "Indexed quoted jei post identifies Twilio URL; profile retrieval had an older snapshot, so not used for exact-ID mapping.",
+          "status": "discovery-only",
+          "name": "www.xitter.gq"
+        },
+        {
+          "name": "Devin for Indie Devs — gaming credits",
+          "url": "https://x.com/notjazii/status/2129949547199709656",
+          "status": "excluded_noncash",
+          "notes": "Official benefit is Devin usage credits, not a cash prize competition. $1,337 initial credits plus $7,500 conditional social-post credits; up to $65,000 for growth-qualified games."
+        },
+        {
+          "name": "Unidentified X post — jei",
+          "url": "https://x.com/0xjei_/status/2129852378824229019",
+          "status": "post_unreadable",
+          "notes": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Author-related search results are insufficient to assign its subject."
+        },
+        {
+          "name": "Unidentified X post — Jolinx",
+          "url": "https://x.com/realjolinx07/status/2129893173153435886",
+          "status": "post_unreadable",
+          "notes": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. No contest guessed from older posts by this author."
+        },
+        {
+          "name": "Unidentified X post — Quang",
+          "url": "https://x.com/quang250802/status/2129858547194450371",
+          "status": "post_unreadable",
+          "notes": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Other campaign lists from this handle are not evidence for this link."
+        },
+        {
+          "name": "Grok Campus Leads — Spring2027",
+          "url": "https://x.com/nex_ify/status/2129808682263167413",
+          "status": "excluded_no_cash_contest",
+          "notes": "University ambassador programme with an X Ultra subscription, travel reimbursement, event support and swag. No fixed cash contest pool. Applications14December–5January; interest form already available."
+        },
+        {
+          "name": "Devin for Indie Devs",
+          "url": "https://devin.ai/gaming-credits",
+          "status": "checked",
+          "notes": "Credits-only benefit; no cash contest."
+        },
+        {
+          "name": "Grok Campus Leads",
+          "url": "https://grok.com/campus-leads",
+          "status": "checked",
+          "notes": "Ambassador programme; no fixed cash competition pool."
+        },
+        {
+          "url": "https://xitter.gq/BifuGlobal/status/2129788099232460971",
+          "notes": "Exact ID and judging-update text recovered.",
+          "status": "identified-closed",
+          "name": "xitter.gq"
+        },
+        {
+          "url": "https://bifu.co/blog/bifu-ai-video-contest-round-1",
+          "notes": "Official table: registration through Dec4; Dec5–7 judging; Dec8 announcement; Dec9 rewards.",
+          "status": "identified-closed",
+          "name": "bifu.co"
+        },
+        {
+          "url": "https://x.com/0xjei_/status/2129652343322878142",
+          "notes": "Direct page inaccessible.",
+          "status": "unreadable-unmapped",
+          "name": "x.com"
+        },
+        {
+          "url": "https://xitter.gq/0xjei_/status/2129652343322878142",
+          "notes": "Mirror inaccessible.",
+          "status": "unreadable-unmapped",
+          "name": "xitter.gq"
+        },
+        {
+          "url": "https://x.com/0xjei_/status/2129919844774518967",
+          "notes": "Direct page inaccessible.",
+          "status": "unreadable-unmapped",
+          "name": "x.com"
+        },
+        {
+          "url": "https://xitter.gq/0xjei_/status/2129919844774518967",
+          "notes": "Mirror inaccessible.",
+          "status": "unreadable-unmapped",
+          "name": "xitter.gq"
+        },
+        {
+          "url": "https://www.teapawt.net/shelleymaeph",
+          "notes": "Rysk bounty post text and exact date-link target inspected.",
+          "status": "identified-excluded-crypto",
+          "name": "www.teapawt.net"
+        },
+        {
+          "url": "https://immunefi.com/bug-bounty/rysk-finance/information/",
+          "notes": "Live since Dec3; USD-denominated rewards paid as USDC; KYC and local-only testing required.",
+          "status": "identified-excluded-crypto",
+          "name": "immunefi.com"
+        },
+        {
+          "url": "https://twilio.devpost.com/",
+          "notes": "Current cash and AI scope verified.",
+          "status": "verified",
+          "name": "twilio.devpost.com"
+        },
+        {
+          "url": "https://twilio.devpost.com/rules",
+          "notes": "Current eligibility, entry period and payment rules verified.",
+          "status": "verified",
+          "name": "twilio.devpost.com"
+        },
+        {
+          "url": "https://xitter.gq/BifuGlobal",
+          "notes": "Recovered exact judging-update permalink and upcoming Season2 teaser.",
+          "status": "checked",
+          "name": "xitter.gq"
+        },
+        {
+          "name": "Untitled Advertising — Creator List Signup",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
+          "notes": "The supplied form recruits creators for a newsletter, game keys, demos, playtests and possible paid partnerships. It lists India as a location, but gives no fixed cash pool, contest deadline or AI-use rules. Recorded as a research source, not a qualifying contest or guaranteed funding award. No signup was submitted."
+        },
+        {
+          "name": "BiFu AI Creative Video Contest — Season 1 judging update",
+          "url": "https://x.com/BifuGlobal/status/2129788099232460971",
+          "notes": "New-entry registration closed December 4. December 9 is reward distribution/campaign end, not the entry deadline. Eight-season $500k headline is not the Season 1 pool."
+        },
+        {
+          "name": "Rysk Finance Bug Bounty",
+          "url": "https://x.com/shelleymaeph/status/2129739150941413610",
+          "notes": "Official program pays USDC on Ethereum, not fiat. $150k is a maximum qualifying vulnerability bounty, not a fixed contest prize pool. Program page did not separately establish AI-assistance permission."
+        }
+      ],
+      "changes": [
+        {
+          "id": "supplied-link-01",
+          "title": "Link 01 · EveryFrame Christmas Film Competition No. 02",
+          "url": "https://x.com/xeveryframe/status/2129942483068960919",
+          "outcome": "Identified; token and credit prizes",
+          "reason": "The official Christmas competition page links this exact status as its announcement. Excluded because prizes are tokens and platform credits.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-02",
+          "title": "Link 02 · Unresolved exact X post — @0xjei_",
+          "url": "https://x.com/0xjei_/status/2129955697513074893",
+          "outcome": "Exact post unresolved; related leads checked",
+          "reason": "An indexed repost of jei describes the matching Huntr prize breakdown, but the exact supplied status ID could not be linked to that text. Official Huntr rules do not establish permission for AI-assisted attacks.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-03",
+          "title": "Link 03 · Unresolved exact X post — @tripoai",
+          "url": "https://x.com/tripoai/status/2129954095373148166",
+          "outcome": "Exact post unresolved; related leads checked",
+          "reason": "The indexed profile contains this December campaign, but exact status content could not be recovered. Its official $6,000+ value is noncash.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-04",
+          "title": "Link 04 · Untitled Advertising — Creator List Signup",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
+          "outcome": "Creator programme; no fixed cash contest",
+          "reason": "The supplied form recruits creators for a newsletter, game keys, demos, playtests and possible paid partnerships. It lists India as a location, but gives no fixed cash pool, contest deadline or AI-use rules. Recorded as a research source, not a qualifying contest or guaranteed funding award. No signup was submitted.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-05",
+          "title": "Link 05 · Unresolved exact X post — @skullrichy",
+          "url": "https://x.com/skullrichy/status/2129821425460564250",
+          "outcome": "Exact post unresolved; related leads checked",
+          "reason": "Indexed account content contains a 13-contest roundup. Exact status ID could not be tied to the retrieved text. Seven are already in the registry; Internet Archive is a qualifying proposed addition; others are excluded or unresolved as audited.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-06",
+          "title": "Link 06 · Unresolved exact X post — @_JayCT",
+          "url": "https://x.com/_JayCT/status/2129679656693436729",
+          "outcome": "Exact post unresolved; related leads checked",
+          "reason": "Indexed Jay account material quotes a $2,100 SoundBoost competition. Exact supplied status content remains inaccessible. SoundBoost independently qualifies on current official rules.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-07",
+          "title": "Link 07 · Devin for Indie Devs — gaming credits",
+          "url": "https://x.com/notjazii/status/2129949547199709656",
+          "outcome": "Excluded noncash",
+          "reason": "Official benefit is Devin usage credits, not a cash prize competition. $1,337 initial credits plus $7,500 conditional social-post credits; up to $65,000 for growth-qualified games.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-08",
+          "title": "Link 08 · Unidentified X post — jei",
+          "url": "https://x.com/0xjei_/status/2129852378824229019",
+          "outcome": "Post unreadable",
+          "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Author-related search results are insufficient to assign its subject.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-09",
+          "title": "Link 09 · Unidentified X post — Jolinx",
+          "url": "https://x.com/realjolinx07/status/2129893173153435886",
+          "outcome": "Post unreadable",
+          "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. No contest guessed from older posts by this author.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-10",
+          "title": "Link 10 · Unidentified X post — Quang",
+          "url": "https://x.com/quang250802/status/2129858547194450371",
+          "outcome": "Post unreadable",
+          "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Other campaign lists from this handle are not evidence for this link.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-11",
+          "title": "Link 11 · Grok Campus Leads — Spring2027",
+          "url": "https://x.com/nex_ify/status/2129808682263167413",
+          "outcome": "Excluded no cash contest",
+          "reason": "University ambassador programme with an X Ultra subscription, travel reimbursement, event support and swag. No fixed cash contest pool. Applications14December–5January; interest form already available.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-12",
+          "title": "Link 12 · BiFu AI Creative Video Contest — Season 1 judging update",
+          "url": "https://x.com/BifuGlobal/status/2129788099232460971",
+          "outcome": "Identified closed",
+          "reason": "New-entry registration closed December 4. December 9 is reward distribution/campaign end, not the entry deadline. Eight-season $500k headline is not the Season 1 pool.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-13",
+          "title": "Link 13 · Unresolved jei post 2129652343322878142",
+          "url": "https://x.com/0xjei_/status/2129652343322878142",
+          "outcome": "Unreadable unmapped",
+          "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-14",
+          "title": "Link 14 · Unresolved jei post 2129919844774518967",
+          "url": "https://x.com/0xjei_/status/2129919844774518967",
+          "outcome": "Unreadable unmapped",
+          "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "supplied-link-15",
+          "title": "Link 15 · Rysk Finance Bug Bounty",
+          "url": "https://x.com/shelleymaeph/status/2129739150941413610",
+          "outcome": "Identified excluded crypto",
+          "reason": "Official program pays USDC on Ethereum, not fiat. $150k is a maximum qualifying vulnerability bounty, not a fixed contest prize pool. Program page did not separately establish AI-assistance permission.",
+          "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+        },
+        {
+          "id": "everyframe-christmas-2026",
+          "title": "EveryFrame Christmas Film Competition No. 02",
+          "url": "https://everyframe.studio/contests/christmas/",
+          "category": "video-generation",
+          "outcome": "Excluded noncash",
+          "reason": "The $10,000 headline is half SN117 alpha tokens and half non-transferable Gamma credits. Neither portion is fiat cash. Official rules directly link the exact user-supplied X post.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://everyframe.studio/contests/christmas/"
+            }
+          ]
+        },
+        {
+          "id": "tripo-xmas-universe-2026",
+          "title": "Tripo × MakerWorld Xmas Universe",
+          "url": "https://www.tripo3d.ai/event/xmas-party",
+          "category": "other",
+          "outcome": "Excluded noncash",
+          "reason": "The matching Xmas Universe section offers a printer, memberships and printing credits/discounts within its $6,000+ prize value, with no confirmed fiat cash. Exact supplied X post could not be read; mapping is inferred from indexed account content. Do not combine other Tripo holiday activities with this pool.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://www.tripo3d.ai/event/xmas-party"
+            },
+            {
+              "url": "https://www.tripo3d.ai/creative-lab/partners/christmas-planets"
+            }
+          ]
+        },
+        {
+          "id": "huntr-lockdown-2026",
+          "title": "Huntr Lockdown: Make the Agent Break Its Own Rules",
+          "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules",
+          "category": "coding",
+          "outcome": "Excluded ai policy",
+          "reason": "The official page offers $15,000 and closes 2 January, but requires human-authored manually typed attacks and prohibits automated tools. AI is the target, not permission for entrants to use AI assistance. Exact supplied jei post remains inaccessible.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules"
+            }
+          ]
+        },
+        {
+          "id": "soundboost-video-awards-2026",
+          "title": "SoundBoost Video Awards 2026",
+          "url": "https://mastering.soundboost.ai/awards/2026",
+          "category": "video-generation",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "Official awards page confirms SoundBoost AI videos, $2,100 cash and 15 January 2027 US Eastern closing date. India eligibility is not stated. Proposed new listing; association with the supplied Jay post remains inferred.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://mastering.soundboost.ai/awards/2026"
+            },
+            {
+              "url": "https://soundboost.ai/terms-of-use"
+            },
+            {
+              "url": "https://soundboost.ai/music-video-generator"
+            }
+          ]
+        },
+        {
+          "id": "internet-archive-public-domain-film-2027",
+          "title": "Internet Archive Public Domain Film Contest 2027",
+          "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+          "category": "video-generation",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "Official rules confirm at least $4,500 cash, 7 January 2027 11:59 PM PST closing time, and conditional disclosed AI tools in a human-made film. India eligibility is not explicit. Proposed new listing.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/"
+            }
+          ]
+        },
+        {
+          "id": "fryvox-monthly-ai-film-2026",
+          "title": "Fryvox Monthly AI Film Contest",
+          "url": "https://www.fryvox.com/",
+          "category": "video-generation",
+          "outcome": "Excluded crypto",
+          "reason": "The advertised $18,000 is paid entirely in Bitcoin. Fiat cash filter is not met.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://www.fryvox.com/"
+            }
+          ]
+        },
+        {
+          "id": "jade-lens-awards-2026",
+          "title": "Jade Lens Awards",
+          "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
+          "category": "video-generation",
+          "outcome": "Excluded noncash and closed",
+          "reason": "All $3,500 of advertised prize value is non-convertible ZenCreator credits. Submissions also closed 3 December 2026; voting does not reopen entries.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules"
+            }
+          ]
+        },
+        {
+          "id": "wizstar-christmas-creator-2026",
+          "title": "Wizstar Christmas Creator Challenge",
+          "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791",
+          "category": "video-generation",
+          "outcome": "Pending",
+          "reason": "The official account’s indexed announcement specifies Wizstar AI videos, $6,000 in prizes and 23 December 2026 Pacific closing date, but the linked campaign rules are inaccessible. Fiat cash breakdown, payout conditions and organizing entity are unconfirmed.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://wizstar.com/activitypages/creator-contest?activity_id=36f93a76-2d40-46d3-b361-446c1b529791"
+            },
+            {
+              "url": "https://www.xitter.gq/WizstarAI/status/2123991295400308805"
+            }
+          ]
+        },
+        {
+          "id": "heygen-video-contest-2026",
+          "title": "HeyGen Video Contest",
+          "url": "https://www.heygen.com/en-in/blog/video-contest",
+          "category": "video-generation",
+          "outcome": "Closed",
+          "reason": "Existing same-day primary-source audit confirms entries ended 1 December 2026 at 11:59 PM Pacific. Voting through 8 December is not an entry extension.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://www.heygen.com/en-in/blog/video-contest"
+            },
+            {
+              "url": "https://dynamic.heygen.ai/www/contest/heygen-video-contest/heygen-video-contest-official-rules.pdf?v=2"
+            }
+          ]
+        },
+        {
+          "id": "migoo-video-challenge-2026",
+          "title": "Migoo Video Challenge",
+          "url": "https://x.com/MigooAI",
+          "category": "video-generation",
+          "outcome": "Pending identification",
+          "reason": "The indexed roundup mentions this contest, but no exact campaign link or complete primary rules were recovered in this bounded review. Do not infer cash or Indian eligibility from the roundup.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://x.com/MigooAI"
+            }
+          ]
+        },
+        {
+          "id": "cascade-greenlight-2026",
+          "title": "Cascade Studio × BytePlus Greenlight 2026",
+          "url": "https://cascadestudio.ai/competition",
+          "category": "video-generation",
+          "outcome": "Already listed",
+          "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://cascadestudio.ai/competition"
+            }
+          ]
+        },
+        {
+          "id": "nexmuse-ai-music-video-2027",
+          "title": "NEXMUSE AI Music Video Contest 2027",
+          "url": "https://nexmuse.kr/about",
+          "category": "video-generation",
+          "outcome": "Already listed",
+          "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://nexmuse.kr/about"
+            }
+          ]
+        },
+        {
+          "id": "chroma-action-adventure-season-2",
+          "title": "Chroma Awards Season 2 — Film, Advertising & Music Video",
+          "url": "https://chromaawards.com/prizes",
+          "category": "video-generation",
+          "outcome": "Already listed",
+          "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://chromaawards.com/prizes"
+            }
+          ]
+        },
+        {
+          "id": "akool-ai-film-challenge",
+          "title": "AKOOL AI Film Challenge",
+          "url": "https://akool.com/aifilmchallenge",
+          "category": "video-generation",
+          "outcome": "Already under review",
+          "reason": "Already present in the local registry. Current publication checks withhold it: not_verified, india_not_confirmed, missing_eligibility_evidence, ai_not_confirmed, missing_ai_evidence, cash_prize_not_above_200_usd, invalid_prize_currency, missing_prize_evidence, verification_stale_or_unknown. No duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://akool.com/aifilmchallenge"
+            }
+          ]
+        },
+        {
+          "id": "reelflix-ai-series-competition-2026",
+          "title": "ReelFlix AI Series Competition",
+          "url": "https://reelflix.app/competition",
+          "category": "video-generation",
+          "outcome": "Already listed",
+          "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://reelflix.app/competition"
+            }
+          ]
+        },
+        {
+          "id": "meshy-z-axis-awards-2027-film",
+          "title": "Meshy Z-Axis Awards — Film & Visuals",
+          "url": "https://www.meshy.ai/z-axis-awards",
+          "category": "video-generation",
+          "outcome": "Already listed",
+          "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://www.meshy.ai/z-axis-awards"
+            }
+          ]
+        },
+        {
+          "id": "youcam-muse-music-video-challenge-2026",
+          "title": "YouCam Muse AI Music Video Challenge",
+          "url": "https://youcammuse.ai/en/contest",
+          "category": "video-generation",
+          "outcome": "Already listed",
+          "reason": "Already present in the local registry. Current publication checks pass; no duplicate created.",
+          "checkedAt": "2026-12-08T10:02:26Z",
+          "sources": [
+            {
+              "url": "https://youcammuse.ai/en/contest"
+            }
+          ]
+        },
+        {
+          "id": "twilio-voice-ai-hackathon-2027",
+          "title": "Twilio Voice AI Hackathon",
+          "url": "https://twilio.devpost.com/",
+          "outcome": "New on the board",
+          "reason": "Current primary rules qualify this missing coding event; discovered while checking the supplied authors, but no exact supplied-ID association claimed.",
+          "sources": [
+            {
+              "url": "https://twilio.devpost.com/"
+            },
+            {
+              "url": "https://twilio.devpost.com/rules"
+            }
+          ],
+          "checkedAt": "2026-12-08T09:58:38Z",
+          "category": "coding"
+        },
+        {
+          "id": "bifu-season-2-watch",
+          "title": "BiFu AI Creative Video Contest — Season 2 announcement",
+          "url": "https://xitter.gq/BifuGlobal",
+          "outcome": "Watch successor unverified",
+          "reason": "Official-account mirror says Season 2 opens December10. No full Season 2 rules, actual fiat payout or current entry window verified; no proposal created. Organizer location also remains unverified against the China-based-organizer exclusion.",
+          "sources": [
+            {
+              "url": "https://xitter.gq/BifuGlobal"
+            }
+          ],
+          "checkedAt": "2026-12-08T09:58:38Z",
+          "category": "video-generation"
+        },
+        {
+          "id": "learn-ar-with-specs-2026",
+          "title": "Learn AR with SPECS",
+          "url": "https://learn-specs.devpost.com/",
+          "category": "coding",
+          "deadline": "2026-12-07T22:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "8 December 2026, 3:30 AM IST",
+          "outcome": "Entry closed",
+          "reason": "The entry deadline passed after the previous website update."
+        },
+        {
+          "id": "enveda-casmi-2026",
+          "title": "Enveda CASMI 2026 — Molecule ID From Mass Spectra",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+          "category": "coding",
+          "deadline": "2026-12-07T23:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "Entry: 8 December, 5:29 AM IST · Final: 15 December 2026, 5:29 AM IST",
+          "outcome": "Entry closed",
+          "reason": "The entry deadline passed after the previous website update."
+        },
+        {
+          "id": "deck-the-pixels-2026",
+          "title": "Deck the Pixels — Nano Banana in Photoshop",
+          "url": "https://deckthepixels.devpost.com/",
+          "category": "other",
+          "deadline": "2026-12-07T21:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "8 December 2026, 2:30 AM IST (7 December, 4:00 PM Eastern)",
+          "outcome": "Entry closed",
+          "reason": "The entry deadline passed after the previous website update."
+        }
+      ],
+      "userLinkReview": {
+        "checkedAt": "2026-12-08T10:40:55.491166+00:00",
+        "suppliedLinkCount": 15,
+        "identifiedLinkCount": 6,
+        "unresolvedLinkCount": 9,
+        "links": [
+          {
+            "url": "https://x.com/xeveryframe/status/2129942483068960919",
+            "identified": true,
+            "title": "EveryFrame Christmas Film Competition No. 02",
+            "status": "Identified; token and credit prizes",
+            "reason": "The official Christmas competition page links this exact status as its announcement. Excluded because prizes are tokens and platform credits.",
+            "relatedContestIds": [
+              "everyframe-christmas-2026"
+            ],
+            "mappingConfidence": "confirmed-by-official-backlink"
+          },
+          {
+            "url": "https://x.com/0xjei_/status/2129955697513074893",
+            "identified": false,
+            "title": "Unresolved exact X post — @0xjei_",
+            "status": "Exact post unresolved; related leads checked",
+            "reason": "An indexed repost of jei describes the matching Huntr prize breakdown, but the exact supplied status ID could not be linked to that text. Official Huntr rules do not establish permission for AI-assisted attacks.",
+            "relatedContestIds": [
+              "huntr-lockdown-2026"
+            ],
+            "mappingConfidence": "unconfirmed-profile-lead"
+          },
+          {
+            "url": "https://x.com/tripoai/status/2129954095373148166",
+            "identified": false,
+            "title": "Unresolved exact X post — @tripoai",
+            "status": "Exact post unresolved; related leads checked",
+            "reason": "The indexed profile contains this December campaign, but exact status content could not be recovered. Its official $6,000+ value is noncash.",
+            "relatedContestIds": [
+              "tripo-xmas-universe-2026"
+            ],
+            "mappingConfidence": "unconfirmed-profile-lead"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1WmvdlHiOmM5T2sTvdyl-wiuahKOEXSkzTk1vQIs62iO3YA/viewform",
+            "title": "Untitled Advertising — Creator List Signup",
+            "identified": true,
+            "status": "Creator programme; no fixed cash contest",
+            "reason": "The supplied form recruits creators for a newsletter, game keys, demos, playtests and possible paid partnerships. It lists India as a location, but gives no fixed cash pool, contest deadline or AI-use rules. Recorded as a research source, not a qualifying contest or guaranteed funding award. No signup was submitted.",
+            "checkedAt": "2026-12-08T10:40:55.491166+00:00"
+          },
+          {
+            "url": "https://x.com/skullrichy/status/2129821425460564250",
+            "identified": false,
+            "title": "Unresolved exact X post — @skullrichy",
+            "status": "Exact post unresolved; related leads checked",
+            "reason": "Indexed account content contains a 13-contest roundup. Exact status ID could not be tied to the retrieved text. Seven are already in the registry; Internet Archive is a qualifying proposed addition; others are excluded or unresolved as audited.",
+            "relatedContestIds": [
+              "fryvox-monthly-ai-film-2026",
+              "cascade-greenlight-2026",
+              "nexmuse-ai-music-video-2027",
+              "chroma-action-adventure-season-2",
+              "jade-lens-awards-2026",
+              "akool-ai-film-challenge",
+              "heygen-video-contest-2026",
+              "wizstar-christmas-creator-2026",
+              "reelflix-ai-series-competition-2026",
+              "migoo-video-challenge-2026",
+              "meshy-z-axis-awards-2027-film",
+              "internet-archive-public-domain-film-2027",
+              "youcam-muse-music-video-challenge-2026"
+            ],
+            "mappingConfidence": "unconfirmed-profile-lead"
+          },
+          {
+            "url": "https://x.com/_JayCT/status/2129679656693436729",
+            "identified": false,
+            "title": "Unresolved exact X post — @_JayCT",
+            "status": "Exact post unresolved; related leads checked",
+            "reason": "Indexed Jay account material quotes a $2,100 SoundBoost competition. Exact supplied status content remains inaccessible. SoundBoost independently qualifies on current official rules.",
+            "relatedContestIds": [
+              "soundboost-video-awards-2026"
+            ],
+            "mappingConfidence": "unconfirmed-profile-lead"
+          },
+          {
+            "url": "https://x.com/notjazii/status/2129949547199709656",
+            "title": "Devin for Indie Devs — gaming credits",
+            "identified": true,
+            "identificationMethod": "Recovered exact status link from indexed author timeline; direct post fetch unavailable.",
+            "status": "excluded noncash",
+            "contestUrl": "https://devin.ai/gaming-credits",
+            "existingEventId": null,
+            "reason": "Official benefit is Devin usage credits, not a cash prize competition. $1,337 initial credits plus $7,500 conditional social-post credits; up to $65,000 for growth-qualified games.",
+            "sources": [
+              {
+                "url": "https://nitter.cf/notjazii",
+                "note": "Timeline's gaming-credit post links to the exact supplied status ID (link66)."
+              },
+              {
+                "url": "https://nitter.cf/notjazii/status/2129949547199709656",
+                "note": "Exact linked target was inaccessible; mapping established from parent timeline's post and link."
+              },
+              {
+                "url": "https://devin.ai/gaming-credits",
+                "note": "Official programme confirms credits and growth conditions."
+              }
+            ]
+          },
+          {
+            "url": "https://x.com/0xjei_/status/2129852378824229019",
+            "title": "Unidentified X post — jei",
+            "identified": false,
+            "status": "post unreadable",
+            "contestUrl": null,
+            "existingEventId": null,
+            "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Author-related search results are insufficient to assign its subject.",
+            "sources": [
+              {
+                "url": "https://x.com/0xjei_/status/2129852378824229019",
+                "note": "Failed public text retrieval."
+              }
+            ]
+          },
+          {
+            "url": "https://x.com/realjolinx07/status/2129893173153435886",
+            "title": "Unidentified X post — Jolinx",
+            "identified": false,
+            "status": "post unreadable",
+            "contestUrl": null,
+            "existingEventId": null,
+            "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. No contest guessed from older posts by this author.",
+            "sources": [
+              {
+                "url": "https://x.com/realjolinx07/status/2129893173153435886",
+                "note": "Failed public text retrieval."
+              }
+            ]
+          },
+          {
+            "url": "https://x.com/quang250802/status/2129858547194450371",
+            "title": "Unidentified X post — Quang",
+            "identified": false,
+            "status": "post unreadable",
+            "contestUrl": null,
+            "existingEventId": null,
+            "reason": "Direct X, exact-ID searches, mirror routes and public oEmbed did not recover this exact post. Other campaign lists from this handle are not evidence for this link.",
+            "sources": [
+              {
+                "url": "https://x.com/quang250802/status/2129858547194450371",
+                "note": "Failed public text retrieval."
+              }
+            ]
+          },
+          {
+            "url": "https://x.com/nex_ify/status/2129808682263167413",
+            "title": "Grok Campus Leads — Spring2027",
+            "identified": true,
+            "identificationMethod": "Exact post recovered from indexed mirror, then checked against official programme page.",
+            "status": "excluded no cash contest",
+            "contestUrl": "https://grok.com/campus-leads",
+            "existingEventId": null,
+            "reason": "University ambassador programme with an X Ultra subscription, travel reimbursement, event support and swag. No fixed cash contest pool. Applications14December–5January; interest form already available.",
+            "sources": [
+              {
+                "url": "https://www.teapaw.org/nex_ify/status/2129808682263167413",
+                "note": "Exact status ID, author and programme link recovered."
+              },
+              {
+                "url": "https://grok.com/campus-leads",
+                "note": "Official benefits and Spring2027 dates confirmed."
+              }
+            ]
+          },
+          {
+            "inputUrl": "https://x.com/BifuGlobal/status/2129788099232460971",
+            "status": "identified closed",
+            "title": "BiFu AI Creative Video Contest — Season 1 judging update",
+            "eventUrl": "https://bifu.co/blog/bifu-ai-video-contest-round-1",
+            "existingEventIds": [],
+            "contentRetrieved": true,
+            "mappingEvidence": "Exact post ID recovered by clicking the judging-update date on the xitter.gq official-account mirror.",
+            "reason": "New-entry registration closed December 4. December 9 is reward distribution/campaign end, not the entry deadline. Eight-season $500k headline is not the Season 1 pool.",
+            "sources": [
+              {
+                "url": "https://xitter.gq/BifuGlobal/status/2129788099232460971",
+                "note": "Exact ID and judging-update text recovered."
+              },
+              {
+                "url": "https://bifu.co/blog/bifu-ai-video-contest-round-1",
+                "note": "Official table: registration through Dec4; Dec5–7 judging; Dec8 announcement; Dec9 rewards."
+              }
+            ],
+            "url": "https://x.com/BifuGlobal/status/2129788099232460971",
+            "identified": true
+          },
+          {
+            "inputUrl": "https://x.com/0xjei_/status/2129652343322878142",
+            "status": "unreadable unmapped",
+            "title": "Unresolved jei post 2129652343322878142",
+            "eventUrl": null,
+            "existingEventIds": [],
+            "contentRetrieved": false,
+            "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
+            "sources": [
+              {
+                "url": "https://x.com/0xjei_/status/2129652343322878142",
+                "note": "Direct page inaccessible."
+              },
+              {
+                "url": "https://xitter.gq/0xjei_/status/2129652343322878142",
+                "note": "Mirror inaccessible."
+              }
+            ],
+            "url": "https://x.com/0xjei_/status/2129652343322878142",
+            "identified": false
+          },
+          {
+            "inputUrl": "https://x.com/0xjei_/status/2129919844774518967",
+            "status": "unreadable unmapped",
+            "title": "Unresolved jei post 2129919844774518967",
+            "eventUrl": null,
+            "existingEventIds": [],
+            "contentRetrieved": false,
+            "reason": "Exact X page and multiple indexed-mirror routes failed. Exact-ID searches produced no matching content. Nearby profile posts cannot establish this post’s identity.",
+            "sources": [
+              {
+                "url": "https://x.com/0xjei_/status/2129919844774518967",
+                "note": "Direct page inaccessible."
+              },
+              {
+                "url": "https://xitter.gq/0xjei_/status/2129919844774518967",
+                "note": "Mirror inaccessible."
+              }
+            ],
+            "url": "https://x.com/0xjei_/status/2129919844774518967",
+            "identified": false
+          },
+          {
+            "inputUrl": "https://x.com/shelleymaeph/status/2129739150941413610",
+            "status": "identified excluded crypto",
+            "title": "Rysk Finance Bug Bounty",
+            "eventUrl": "https://immunefi.com/bug-bounty/rysk-finance/information/",
+            "existingEventIds": [],
+            "contentRetrieved": true,
+            "mappingEvidence": "The profile’s December 7 Rysk $150k bounty text is attached to date link 66; clicking resolves to this exact supplied post ID. The dedicated mirror post itself failed.",
+            "reason": "Official program pays USDC on Ethereum, not fiat. $150k is a maximum qualifying vulnerability bounty, not a fixed contest prize pool. Program page did not separately establish AI-assistance permission.",
+            "sources": [
+              {
+                "url": "https://www.teapawt.net/shelleymaeph",
+                "note": "Rysk bounty post text and exact date-link target inspected."
+              },
+              {
+                "url": "https://immunefi.com/bug-bounty/rysk-finance/information/",
+                "note": "Live since Dec3; USD-denominated rewards paid as USDC; KYC and local-only testing required."
+              }
+            ],
+            "url": "https://x.com/shelleymaeph/status/2129739150941413610",
+            "identified": true
+          }
+        ],
+        "newEventIds": [
+          "soundboost-video-awards-2026",
+          "internet-archive-public-domain-film-2027",
+          "twilio-voice-ai-hackathon-2027"
+        ]
+      },
+      "videoResearch": {
+        "findings": 16,
+        "summary": "The supplied-link follow-up adds SoundBoost and the Internet Archive film contest. Twilio was added to Coding. Cash amounts, AI scope and entry deadlines were checked on official sources; both new film listings carry an India-eligibility-unconfirmed remark. Six supplied links were identified and nine exact posts remain unresolved."
       }
     }
   ]
