@@ -6,7 +6,7 @@ let sheetData = null;
 let fundingView = 'active';
 let fundingQuery = '';
 const fundingBucket = item => {
-  if (item.excludedByPreference) return 'hidden';
+  if (item.excludedByPreference || !(item.fundingMaximumUsd >= 5000)) return 'hidden';
   if (item.bucket !== 'active') return item.bucket;
   if ((item.closesAt && Date.parse(item.closesAt) <= now()) ||
       (item.closeDate && new Date(now()).toISOString().slice(0,10) >= item.closeDate)) return 'watch';
@@ -28,9 +28,9 @@ function renderFunding() {
   const items = records.filter(item => fundingBucket(item) === fundingView &&
     (!fundingQuery || [item.title,item.fundingType,item.amountText,item.indiaStatus,item.aiStatus].join(' ').toLowerCase().includes(fundingQuery)));
   panel.innerHTML = `<div class="section-heading"><div><span class="eyebrow section-eyebrow">DEVELOP THE NEXT CHAPTER</span><h2 id="funding-title">Game funding<span>${records.filter(item=>fundingBucket(item)==='active').length}</span></h2></div><span class="strict-label">Grants & project finance</span></div>
-    <p class="funding-intro">Grants, repayable funding and creator support, shown separately from cash-prize competitions. Unknown India eligibility and AI policies are marked; these are not all AI-approved offers.</p>
+    <p class="funding-intro">Grants, repayable funding and creator support with a documented funding amount or fund size of at least US$5,000. Individual funding remains subject to selection. Indian eligibility and AI policies are shown on each card.</p>
     <div class="funding-toolbar"><label>Search funding<input id="funding-search" type="search" placeholder="Programme, grant or investment…" value="${escapeHTML(fundingQuery)}"></label><label>Show<select id="funding-view">${[['active','Open / announced'],['watch','Closed / next call / needs review'],['restricted','Restricted research']].map(([value,label])=>`<option value="${value}" ${value===fundingView?'selected':''}>${label} (${records.filter(item=>fundingBucket(item)===value).length})</option>`).join('')}</select></label></div>
-    <p class="muted" role="status">${items.length} ${fundingView==='restricted'?'restricted records — check the exclusion before considering these':(items.length===1?'funding record':'funding records')} · reviewed ${escapeHTML(dateTime(fundingData.checkedAt))}. Amounts are per project or selected recipient unless stated; no combined funding total.</p>
+    <p class="muted" role="status">${items.length} ${fundingView==='restricted'?'restricted records — check the exclusion before considering these':(items.length===1?'funding record':'funding records')} · reviewed ${escapeHTML(dateTime(fundingData.checkedAt))}. Amounts are per project or selected recipient unless an aggregate fund is specified.</p>
     <div class="funding-grid">${items.map(item=>`<article class="funding-card"><span class="eyebrow">${escapeHTML(fundingStatus(item))}</span><h3>${escapeHTML(item.title)}</h3><p class="funding-amount">${escapeHTML(item.amountSummary)}</p><p class="funding-type">${escapeHTML(item.fundingType)}</p><dl><dt>India</dt><dd>${escapeHTML(item.indiaStatus)}</dd><dt>AI policy</dt><dd>${escapeHTML(item.aiStatus)}</dd><dt>Application window</dt><dd>${escapeHTML(item.windowLabel)}</dd></dl><button class="text-link" data-funding="${escapeHTML(item.id)}">Funding terms & sources ${icon('arrow')}</button></article>`).join('') || '<p>No matching funding records.</p>'}</div>
     <p class="funding-footnote">A live pitch form does not guarantee funding. Closed or stale calls move out of the open view. <a href="funding.json" download>Download funding data</a></p>`;
 }

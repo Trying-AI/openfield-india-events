@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-19T23:01:53.698055+00:00",
-  "policy": "Funding is separate from cash-prize competitions. Unknown AI policy and India eligibility are labelled. Known geographic or AI exclusions are shown only in restricted research. No China-based tournaments are recommended. Funding amounts are not cash prize pools.",
+  "policy": "Funding is separate from cash-prize competitions. Unknown AI policy and India eligibility are labelled. Known geographic or AI exclusions are shown only in restricted research. No China-based tournaments are recommended. Funding amounts are not cash prize pools. Display funding only when a published monetary programme/fund size or award maximum is at least US$5,000. Negotiated or unquantified amounts are retained in the research data.",
   "opportunities": [
     {
       "sheetRow": 228,
@@ -40,7 +40,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "Series and annual grant amounts remain advertised. The official site still links Game Jam #5; check the next monthly entry window.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 50000
     },
     {
       "sheetRow": 229,
@@ -74,7 +75,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "Official application deadline remains 18 December. Selected games may earn milestones through 4 January.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 10000
     },
     {
       "sheetRow": 230,
@@ -111,7 +113,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "The official Unity page confirms applications have closed.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 50000
     },
     {
       "sheetRow": 231,
@@ -152,7 +155,8 @@
       "previousReviewAt": "2026-11-29T21:09:21.084033+00:00",
       "refreshNote": "Official EU portal exposes no readable call details in this check; prior country-restricted review retained.",
       "verificationLevel": "partial-refresh",
-      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "fundingMaximumUsd": 214080.0
     },
     {
       "sheetRow": 232,
@@ -160,7 +164,7 @@
       "url": "https://griffingp.com/special-opportunities-fund/",
       "status": "open-pitch-route",
       "fundingType": "Project financing in exchange for game revenue share; not standard equity investment",
-      "amountText": "Per-project amount not published in checked primary sources. US$100 million is fund capital, not an applicant award or guaranteed allocation.",
+      "amountText": "The official Special Opportunities Fund advertises $100 million in aggregate project finance. Individual project amounts and terms depend on selection and agreement.",
       "indiaStatus": "Unconfirmed; current pitch page does not publish a country whitelist or India rule.",
       "aiStatus": "Unconfirmed; no AI policy published in checked fund page/announcement.",
       "terms": [
@@ -181,14 +185,15 @@
       "id": "funding-sheet-232",
       "bucket": "active",
       "reviewedAt": "2026-12-19T23:01:53.698055+00:00",
-      "amountSummary": "Project amount unpublished",
+      "amountSummary": "$100 million aggregate fund; project amount unpublished",
       "windowLabel": "Rolling pitch; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "The $100m fund and pitch invitation with a playable build, budget and gameplay video remain published.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 100000000
     },
     {
       "sheetRow": 233,
@@ -269,7 +274,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "Public funding application still accepts proposals with a playable prototype. Selection and funding are discretionary.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 50000
     },
     {
       "sheetRow": 235,
@@ -355,7 +361,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "KIGI continues to advertise milestone funding of $50k–$150k. Its expanded mandate includes later-stage Indian mobile titles in beta or soft launch and PC games with live demos.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 150000
     },
     {
       "sheetRow": 237,
@@ -392,7 +399,8 @@
       "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
       "refreshNote": "Pitch criteria still exclude AI-generated games; kept in restricted research.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "fundingMaximumUsd": 2000000
     },
     {
       "sheetRow": 238,
@@ -426,7 +434,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "Sony explicitly confirms applications are open and the application link is available. Recoupable development funding remains a programme benefit.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 100000
     },
     {
       "sheetRow": 239,
@@ -459,7 +468,8 @@
       "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
       "refreshNote": "Second-cohort applications remain open but require a listed MENA country entity and regional development. Kept restricted for India-only applicants.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "fundingMaximumUsd": 100000
     },
     {
       "sheetRow": 240,
@@ -494,7 +504,8 @@
       "previousReviewAt": "2026-12-01T21:35:04.103063+00:00",
       "refreshNote": "Expressions of interest remain open for £100,000–250,000 grants, but UK company, founder and employment requirements remain. Kept restricted.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00"
+      "refreshAttemptAt": "2026-12-06T01:11:53.502620+00:00",
+      "fundingMaximumUsd": 125000
     },
     {
       "sheetRow": 241,
@@ -605,7 +616,8 @@
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "refreshNote": "The government portal extends the NxT and Minorities deadline to 21 December. Unnati closes 4 January.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00"
+      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "fundingMaximumUsd": 108325.83
     },
     {
       "sheetRow": 244,
@@ -792,7 +804,8 @@
       "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
       "verificationLevel": "primary-page",
-      "refreshNote": "The official festival page continues to advertise a €10,000 grant and accepts pitches from domestic and foreign studios. Confirm the applicant’s eligibility and rules before applying."
+      "refreshNote": "The official festival page continues to advertise a €10,000 grant and accepts pitches from domestic and foreign studios. Confirm the applicant’s eligibility and rules before applying.",
+      "fundingMaximumUsd": 10704.0
     },
     {
       "id": "funding-elevate-unnati-2026",
@@ -823,7 +836,8 @@
       "verificationLevel": "primary-page",
       "excludedByPreference": false,
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
-      "refreshNote": "Government portal reconfirms the 4 January 2027 application deadline and ₹50 lakh cap."
+      "refreshNote": "Government portal reconfirms the 4 January 2027 application deadline and ₹50 lakh cap.",
+      "fundingMaximumUsd": 54162.91
     },
     {
       "id": "funding-nova-fellows-2027",
@@ -872,7 +886,8 @@
       "verificationLevel": "primary-page",
       "excludedByPreference": false,
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
-      "refreshNote": "The official foundation now confirms applications are open through 10 January and the $100,000 philanthropic grant remains advertised."
+      "refreshNote": "The official foundation now confirms applications are open through 10 January and the $100,000 philanthropic grant remains advertised.",
+      "fundingMaximumUsd": 100000
     },
     {
       "id": "funding-bright-gambit",
@@ -907,7 +922,8 @@
       "verificationLevel": "primary-page",
       "excludedByPreference": false,
       "previousReviewAt": "2026-12-06T01:11:53.502620+00:00",
-      "refreshNote": "Current pitch form offers project or prototype funding. Prototype route specifies $10,000 maximum; larger project proposals remain negotiable."
+      "refreshNote": "Current pitch form offers project or prototype funding. Prototype route specifies $10,000 maximum; larger project proposals remain negotiable.",
+      "fundingMaximumUsd": 10000
     },
     {
       "id": "funding-players-beacon-january-2027",
