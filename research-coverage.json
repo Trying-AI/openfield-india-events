@@ -1395,1186 +1395,846 @@
     }
   ],
   "latestUpdate": {
-    "checkedAt": "2026-12-19T23:49:57.517374+00:00",
-    "reviewDate": "2026-12-20",
-    "summary": "44 listed events: 11 coding, 12 game development, 3 other and 18 video competitions. 24 India-confirmed; 20 with Indian eligibility unconfirmed. 16 newly listed; 31 previous listings no longer on the board. 44 documented review findings across 84 source entries. Counts change as deadlines pass.",
-    "qualifiedCount": 24,
-    "listedCount": 44,
-    "eligibilityUnconfirmedCount": 20,
-    "newlyListedCount": 16,
-    "candidatesReviewed": 44,
-    "closedPreviousCount": 31,
+    "checkedAt": "2026-12-22T14:41:29.996638+00:00",
+    "reviewDate": "2026-12-22",
+    "summary": "54 listed events: 16 coding, 14 game development, 4 other and 20 video competitions. 30 India-confirmed; 24 with Indian eligibility unconfirmed. 13 newly listed; 3 previous listings no longer on the board. 50 documented review findings across 69 source entries. Counts change as deadlines pass.",
+    "qualifiedCount": 30,
+    "listedCount": 54,
+    "eligibilityUnconfirmedCount": 24,
+    "newlyListedCount": 13,
+    "candidatesReviewed": 50,
+    "closedPreviousCount": 3,
     "categoryCounts": {
-      "video-generation": 18,
-      "coding": 11,
-      "game-development": 12,
-      "other": 3
+      "coding": 16,
+      "video-generation": 20,
+      "game-development": 14,
+      "other": 4
     },
-    "method": "Targeted searches, directories and direct organizer rules, including linked guides and award agreements. AI permission, actual cash of at least US$5,000 across every category and open entry dates are checked separately. Indian eligibility is confirmed or explicitly labelled unconfirmed, as requested. Unresolved AI or cash evidence and known India exclusions remain off the board. Funding listings require a documented monetary fund size or award amount of US$5,000 or more. The public funding panel excludes unquantified offers; research data retains them.",
+    "method": "Targeted searches, directories and direct organizer rules, including linked guides and award agreements. AI permission, actual cash of at least US$5,000 across every category and open entry dates are checked separately. Indian eligibility is confirmed or explicitly labelled unconfirmed, as requested. Unresolved AI or cash evidence and known India exclusions remain off the board.",
     "sourceCoverage": [
       {
-        "url": "https://playground.google/end-of-year-best-contest",
-        "name": "playground.google",
+        "url": "https://codegeist2026.devpost.com/rules",
+        "name": "codegeist2026.devpost.com",
+        "notes": "Registration and submission end December 22 at noon PT; published $120,000 competition and Forge/Rovo agent requirements still apply."
+      },
+      {
+        "url": "https://www.magnific.com/santa-auditions/rules",
+        "name": "www.magnific.com",
+        "notes": "Official terms confirm $25,000, $15,000 and $10,000 cash, December 25 date without hour, mandatory Kling in Magnific and international eligibility."
+      },
+      {
+        "url": "https://reelflix.app/competition",
+        "name": "reelflix.app",
+        "notes": "FAQ confirms $100,000 in main cash awards plus five $1,000 awards, 20 episodes for runner-up awards and 40 for the top three; AI-generated visuals, worldwide, December 31 date only."
+      },
+      {
+        "url": "https://nextsoundawards.com/competition-rules",
+        "name": "nextsoundawards.com",
+        "notes": "Ten $1,000 cash awards, extended deadline December 31 at 23:59 UTC, at least one AI tool required and disclosed."
+      },
+      {
+        "url": "https://help.nexusmods.com/article/178-skyrim-modathon-2026-terms-and-conditions",
+        "name": "help.nexusmods.com",
+        "notes": "Terms confirm December 31 deadline and £10,000 cash/cash-choice awards; section 3.6 permits AI-powered assistance but prohibits any generative-AI content or assets in submitted mods."
+      },
+      {
+        "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
+        "name": "help.nexusmods.com",
+        "notes": "Terms confirm December 31 deadline and £9,800 mod-specific portion of £10,000 overall pool. AI assistance is allowed, generated mod content/assets are forbidden; separate £200 photo award excluded."
+      },
+      {
+        "url": "https://itch.io/jam/edenspark-game-jam-5",
+        "name": "itch.io",
+        "notes": "Official jam confirms $5,000 and January 4 submission close; Gaijin jam rules allow rights-cleared AI use with disclosure."
+      },
+      {
+        "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+        "name": "itch.io",
+        "notes": "Organizer confirms January 4 deadline at 15:00 UTC, $10,000 cash excluding additional marketing and credit rewards, and Meshy/AI-assisted Studio workflow. Prize geography remains unclear."
+      },
+      {
+        "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description",
+        "name": "www.kaggle.com",
+        "notes": "Indexed official Kaggle overview confirms ten $5,000 awards, entry gate January 6, submission January 13, and offline notebooks allowing accessible external data/models."
+      },
+      {
+        "url": "https://chromaawards.com/prizes",
+        "name": "chromaawards.com",
+        "notes": "Five game genres list $3,500 each; $17,500 verified cash, other sponsor and travel awards excluded. Terms confirm at least one AI tool and January 7 at 11:45 PM PT."
+      },
+      {
+        "url": "https://events.run.world/events/winterjam/",
+        "name": "events.run.world",
+        "notes": "RUN Winter Jam: $20,000 cash and January 11 at noon PT; creation through RUN Studio or rundot CLI with AI coding tools. India payouts remain to be confirmed."
+      },
+      {
+        "url": "https://cloud9.devpost.com/rules",
+        "name": "cloud9.devpost.com",
+        "notes": "Dedicated mini-game winners receive $6,000 and $2,000 cash; January 12 at 11 AM PT. JetBrains tools and AI-powered development guidance remain in the rules."
+      },
+      {
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "name": "www.meshy.ai",
+        "notes": "Dedicated $11,100 track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed."
+      },
+      {
+        "url": "https://twilio.devpost.com/rules",
+        "name": "twilio.devpost.com",
+        "notes": "Twilio voice AI hackathon remains open until January 25 at 5 PM PT, $30,000 cash and an AI-powered Twilio integration required; eligibility rules retain worldwide exceptions."
+      },
+      {
+        "url": "https://nexmuse.kr/awards",
+        "name": "nexmuse.kr",
+        "notes": "Official awards and updated timetable confirm ₩21 million across adult and student categories and January 31 at midnight KST; event remains focused on AI music and video; Indian payout unconfirmed."
+      },
+      {
+        "url": "https://bloom-aicontest.com/terms",
+        "name": "bloom-aicontest.com",
+        "notes": "Rules and official awards page reconfirm the February 8 entry deadline, generative AI film requirement and ¥1 million cash across seven awards."
+      },
+      {
+        "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+        "name": "adcawards.org",
+        "notes": "Organizer confirms March 5 final date and at least $34,000 listed cash across gold, silver, bronze and social impact awards. Required CapCut AI workflow and professional/18+ eligibility remain; availability and India eligibility require confirmation."
+      },
+      {
+        "url": "https://aif.runwayml.com/terms-film",
+        "name": "aif.runwayml.com",
+        "notes": "Official film terms confirm $100,000 cash: $50k, $25k, $10k, two $5k and five $1k awards. April 5 at 11:59:59 AM ET and AI-generated video requirement remain in force."
+      },
+      {
+        "url": "https://migoo.ai/campaign/agenthon",
+        "name": "migoo.ai",
+        "notes": "Indexed organizer page still shows December 31 close and AI-video cash awards. Earlier promotion described US-only entry; Indian eligibility remains explicitly uncertain until the organizer clarifies."
+      },
+      {
+        "url": "https://opengame.io/fest/1",
+        "name": "opengame.io",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://aif.runway.com/submit/gaming",
-        "name": "aif.runway.com",
+        "url": "https://opengame.io/rules",
+        "name": "opengame.io",
+        "notes": "Prior jam identifies OpenGame as Delaware-based Vesper Tech, Inc.; the new Fest will have its own rules."
+      },
+      {
+        "url": "https://lumosaistudio.com/en/competitions",
+        "name": "lumosaistudio.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://aif.runway.com/",
-        "name": "aif.runway.com",
-        "notes": "Festival overview and distinct disciplines"
-      },
-      {
-        "url": "https://aif.runway.com/terms",
-        "name": "aif.runway.com",
-        "notes": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI-generated assets, mechanics or narrative in an original game."
-      },
-      {
-        "url": "https://aif.runway.com/submit/advertising",
-        "name": "aif.runway.com",
+        "url": "https://paiffestival.com/",
+        "name": "paiffestival.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://aif.runway.com/submit/design",
-        "name": "aif.runway.com",
+        "url": "https://filmfreeway.com/PAIFF-PRAGUEINTERNATIONALFILMFESTIVAL",
+        "name": "filmfreeway.com",
+        "notes": "Official festival submission listing and fee/prize details"
+      },
+      {
+        "url": "https://paiffestival.com/pravidla-souteze.html",
+        "name": "paiffestival.com",
+        "notes": "$9,000 shared cash pool cash. 31 July 2027 (extended deadline; exact hour unconfirmed); early 28 Feb, standard 31 May, late 30 June. Seven dedicated categories accept projects made partly or wholly with AI and require meaningful AI involvement in the creative or production workflow."
+      },
+      {
+        "url": "https://create.studiojadu.com/quest5",
+        "name": "create.studiojadu.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://aif.runway.com/submit/fashion",
-        "name": "aif.runway.com",
-        "notes": "Organizer entry or announcement."
+        "url": "https://www.awn.com/news/jaduquest-5-puts-fans-studio-jadus-directors-chair",
+        "name": "www.awn.com",
+        "notes": "Industry coverage corroborates global creation challenge and $5,000 awards."
       },
       {
-        "url": "https://www.moddb.com/company/brigada-games/jobs/paid-modding-contest-gameplay-cosmetics-humor",
-        "name": "www.moddb.com",
-        "notes": "Organizer entry or announcement."
-      },
-      {
-        "url": "https://mods.quarantinezone.tech/docs/license",
-        "name": "mods.quarantinezone.tech",
-        "notes": "Creator Kit license, rights-cleared AI output"
-      },
-      {
-        "url": "https://www.moddb.com/company/modio/news/quarantine-zones-first-mod-contest-5000-usd-cash-prize",
-        "name": "www.moddb.com",
-        "notes": "mod.io co-organizer cash announcement"
-      },
-      {
-        "url": "https://mod.io/g/quarantine-zone/r/quarantine-zone-modding-contest-terms-conditions",
-        "name": "mod.io",
-        "notes": "$5,000 cash. 28 December 2026, 11:59 PM CET (29 December, 4:29 AM IST). The official Creator Kit EULA addresses AI output and requires rights to use it. The contest announcement requires originality and clear rights; specific AI coding-assistant limits were not published in the readable announcement."
-      },
-      {
-        "url": "https://www.farming-simulator.com/newsArticle.php?news_id=697",
-        "name": "www.farming-simulator.com",
-        "notes": "Official November submission update and rules reconfirm January 15 and scoped AI use. The live prize section still links the same four original graphics transcribed and visually checked on 2 December (€21,250 cash). The images could not be rendered again in the text reader; cash breakdown is carried forward from the prior visual check. India eligibility remains unconfirmed."
-      },
-      {
-        "url": "https://farming-simulator.com/newsArticle.php?news_id=694",
-        "name": "farming-simulator.com",
-        "notes": "Organizer rules, submission window and permitted AI assistance."
-      },
-      {
-        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-        "name": "www.ecb.europa.eu",
-        "notes": "ECB conversion rates, 27 November 2026"
-      },
-      {
-        "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b84386c0.jpg",
-        "name": "www.farming-simulator.com",
-        "notes": "Official Best Mod prize graphic"
-      },
-      {
-        "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b8435299.jpg",
-        "name": "www.farming-simulator.com",
-        "notes": "Official Best Map prize graphic"
-      },
-      {
-        "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b8433029.jpg",
-        "name": "www.farming-simulator.com",
-        "notes": "Official Best Crossplay prize graphic"
-      },
-      {
-        "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b8430e35.jpg",
-        "name": "www.farming-simulator.com",
-        "notes": "Official Volvo prize graphic"
-      },
-      {
-        "url": "https://flick.art/festival",
-        "name": "flick.art",
-        "notes": "Organizer entry or announcement."
-      },
-      {
-        "url": "https://www.teapawt.org/flickartHQ/status/2124963663287300505",
-        "name": "www.teapawt.org",
-        "notes": "Organizer announcement reproduced from @flickartHQ, prize tiers and extension"
-      },
-      {
-        "url": "https://aifilmcontests.com/topics/flick-ai-film-festival-2027",
-        "name": "aifilmcontests.com",
-        "notes": "Detailed published rules summary; cash breakdown, eligibility and closing time"
-      },
-      {
-        "url": "https://offmedian.com/kol/flickarthq",
-        "name": "offmedian.com",
-        "notes": "Organizer’s separate extension announcement, February 2027 premiere"
-      },
-      {
-        "url": "https://flick.art/festival/rules",
-        "name": "flick.art",
-        "notes": "$27,500 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Use AI creatively in production or post-production. Flick and other tools are accepted according to the reproduced rules; disclose tools and workflow."
-      },
-      {
-        "url": "https://www.topview.ai/activity/topview-happywan-challenge",
-        "name": "www.topview.ai",
-        "notes": "Organizer entry or announcement."
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=VRU3QxM1prs",
+        "url": "https://www.youtube.com/channel/UC6FRDkntTXTtFXhrhIOaZOA",
         "name": "www.youtube.com",
-        "notes": "Official TopviewAI launch video confirming cash and contest timeframe"
+        "notes": "Official Studio Jadu channel lists the $5,000 challenge announcement."
       },
       {
-        "url": "https://www.onlinevideocontests.com/post/topview-happywan-video-challenge-2027",
-        "name": "www.onlinevideocontests.com",
-        "notes": "Deadline and submission workflow"
+        "url": "https://chromaawards.com/prizes/behind-the-scenes-behind-the-scenes-film-tv-division",
+        "name": "chromaawards.com",
+        "notes": "Published individual category rules and cash tiers"
       },
       {
-        "url": "https://www.topview.ai/privacy-policy",
-        "name": "www.topview.ai",
-        "notes": "Official Singapore company registration"
+        "url": "https://chromaawards.com/terms",
+        "name": "chromaawards.com",
+        "notes": "$14,000 dedicated category cash cash. 8 January 2027, 1:15 PM IST (7 January, 11:45 PM PT). Official rules require an AI tool in the submitted creative work and documentation of the workflow."
       },
       {
-        "url": "https://teapawt.org/TopviewAIhq/status/2133817144475549992",
-        "name": "teapawt.org",
-        "notes": "Organizer announces partner showcase; mixed additional prize value excluded"
-      },
-      {
-        "url": "https://platform.uno/blog/uno-tank-5000-usd-in-prizes-and-topped-up-ai-credits-to-build-your-dream-app/",
-        "name": "platform.uno",
+        "url": "https://www.meshy.ai/z-axis-awards",
+        "name": "www.meshy.ai",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://machineage.devpost.com/",
-        "name": "machineage.devpost.com",
+        "url": "https://cloud9.devpost.com/",
+        "name": "cloud9.devpost.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://machineage.devpost.com/rules",
-        "name": "machineage.devpost.com",
-        "notes": "$10,000 cash. 31 March 2027 (closing hour unconfirmed). Use AI meaningfully in the project; existing models, APIs and open-source tools are permitted."
-      },
-      {
-        "url": "https://ultra-fast-buildathon.fireworks.ai/",
-        "name": "ultra-fast-buildathon.fireworks.ai",
+        "url": "https://cognizant-agenticweb.devpost.com/",
+        "name": "cognizant-agenticweb.devpost.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://ultra-fast-buildathon.fireworks.ai/prize",
-        "name": "ultra-fast-buildathon.fireworks.ai",
-        "notes": "Official $90,000 podium breakdown"
+        "url": "https://cognizant-agenticweb.devpost.com/rules",
+        "name": "cognizant-agenticweb.devpost.com",
+        "notes": "$10,000 cash. 11 January 2027, 8 AM PT (9:30 PM IST). Build an agentic website, agent discovery/trust component or another project using the open agentic web specification."
       },
       {
-        "url": "https://www.xitter.gq/sophiamyang/status/2131027609676832806",
-        "name": "www.xitter.gq",
-        "notes": "Fireworks employee launch post describes cash prize"
-      },
-      {
-        "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
-        "name": "ultra-fast-buildathon.fireworks.ai",
-        "notes": "$90,000 project awards cash. 21 December 2026, 10:29 AM IST (04:59 UTC, revised deadline). Connect your coding agent to Nexus and disclose meaningful use. Demo video must have a human speaker; AI voiceover is forbidden."
-      },
-      {
-        "url": "https://www.petfinder.my/AIFurGood",
-        "name": "www.petfinder.my",
+        "url": "https://nebiusaibuilderhackathon.devpost.com/",
+        "name": "nebiusaibuilderhackathon.devpost.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
+        "url": "https://nebiusaibuilderhackathon.devpost.com/rules",
+        "name": "nebiusaibuilderhackathon.devpost.com",
+        "notes": "$50,000 cash. 11 March 2027, noon PT (12 March, 1:30 AM IST). Build or update AI software with Nebius AI Cloud or directly call Nebius Token Factory for hosted model inference."
+      },
+      {
+        "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?tab=about",
+        "name": "builder.aws.com",
+        "notes": "Organizer entry or announcement."
+      },
+      {
+        "url": "https://www.startupgrantsindia.com/aws-amplify-your-ideas",
+        "name": "www.startupgrantsindia.com",
+        "notes": "Secondary summary reports India eligibility; verify against the full AWS rules."
+      },
+      {
+        "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?tab=rules",
+        "name": "builder.aws.com",
+        "notes": "$100,000 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Install and use the Amplify skill in the AWS Agent Toolkit to build your web app; give proof as part of the submission."
+      },
+      {
+        "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+        "name": "www.hackerearth.com",
+        "notes": "Organizer entry or announcement."
+      },
+      {
+        "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
         "name": "www.kaggle.com",
         "notes": "Organizer entry or announcement."
       },
       {
-        "url": "https://devgrantsdaily.com/items/2026-10-23-google-quantum-verifiable-circuit-compilation/",
-        "name": "devgrantsdaily.com",
-        "notes": "Corroborates registration and submission dates"
+        "url": "https://aicontest.info/contest/generalist-gaming-agent/",
+        "name": "aicontest.info",
+        "notes": "Independently reviewed cash tiers, entry gate and final cutoff."
       },
       {
-        "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+        "url": "https://www.agenthustles.com/h/build-an-ai-agent-that-plays-unfamiliar-games-for-kaggle-s-generalist-gaming-agent-competition-50-000-closes-1-mar/",
+        "name": "www.agenthustles.com",
+        "notes": "Second independent source confirming both deadline dates and prize split."
+      },
+      {
+        "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/rules",
         "name": "www.kaggle.com",
-        "notes": "Organizer entry or announcement."
+        "notes": "$50,000 cash. 1 March 2027, 11:59 PM UTC; accept rules by 22 February, 11:59 PM UTC. Competition is explicitly about building a generalist game-playing AI agent; offline inference and public external models are allowed under notebook rules."
       },
       {
-        "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents",
-        "name": "cloud.google.com",
-        "notes": "Google official announcement, benchmark and free sponsored models"
+        "url": "https://gc2026.jp.square-enix.com/",
+        "name": "gc2026.jp.square-enix.com",
+        "notes": "¥1 billion cash pool, AI allowed with disclosure, but participants must reside or be incorporated in Japan."
       },
       {
-        "url": "https://iitianvibes.com/blog/deadline-desk/google-kaggle-agent-harness-physical-engineering-last-exam-2027/",
-        "name": "iitianvibes.com",
-        "notes": "Reproduced competition deadline, eligibility and award schedule"
-      },
-      {
-        "url": "https://github.com/google-research/ple",
-        "name": "github.com",
-        "notes": "Official benchmark repository"
-      },
-      {
-        "url": "https://ple-bench.com/competition",
-        "name": "ple-bench.com",
-        "notes": "$400,000 cash. 5 January 2027, 11:59 PM UTC (6 January, 5:29 AM IST). Pair a supported model with an agent harness and benchmark work using the official PLE kit."
-      },
-      {
-        "url": "https://www.nfl.com/news/big-data-bowl-returns-powered-by-aws",
-        "name": "www.nfl.com",
-        "notes": "NFL official release and indexed Kaggle overview reconfirm $100,000 and January 6 deadline. Prior direct Kaggle staff clarification allows accessible, low-cost AI assistants; the specific discussion and full current rules did not render, so the prior policy evidence is retained with geographic uncertainty."
-      },
-      {
-        "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/overview/submission-requirements",
-        "name": "www.kaggle.com",
-        "notes": "Official indexed data and timeline"
-      },
-      {
-        "url": "https://www.sph.com.sg/media-centre/media-releases/sph-media-viu-singapore-and-offset-join-forces-to-connect-ai-creators-with-global-brands-and-regional-audiences-with-the-launch-of-genesis-exe/",
-        "name": "www.sph.com.sg",
-        "notes": "S$10,000 per round is officially announced for a worldwide AI animation call launching in January. Exact first-round application and submission dates are pending."
-      },
-      {
-        "url": "https://www.aetherforgeai.com/en/winter-festival/contest",
-        "name": "www.aetherforgeai.com",
-        "notes": "$40,000 is a maximum contingent on paid registrations; the current pool is blank and awards may be cancelled. No $5,000 minimum established."
-      },
-      {
-        "url": "https://checkpoint-1.devpost.com/",
-        "name": "checkpoint-1.devpost.com",
-        "notes": "The prize descriptions explicitly say no cash and list subscriptions, services, credits and domains despite the platform’s $18,221 cash header."
-      },
-      {
-        "url": "https://itch.io/jam/loadout-ai-game-competition",
-        "name": "itch.io",
-        "notes": "November 6 deadline passed. $5,000 prize is paid in USDC."
-      },
-      {
-        "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
-        "name": "itch.io",
-        "notes": "Top prize is a scholarship, not confirmed direct cash."
-      },
-      {
-        "url": "https://pwr.build/challenge/rules",
-        "name": "pwr.build",
-        "notes": "Official rules announce a $1,000 cash prize, now extended to March 31."
-      },
-      {
-        "url": "https://www.era.ca/games/competition/",
-        "name": "www.era.ca",
-        "notes": "Official page explicitly says all awards are in ERA store credit."
-      },
-      {
-        "url": "https://itch.io/jam/bezi-jam-16",
-        "name": "itch.io",
-        "notes": "$400 advertised prize pool."
-      },
-      {
-        "url": "https://itch.io/jam/slapjam-ai-5",
-        "name": "itch.io",
-        "notes": "$500 cash pool."
-      },
-      {
-        "url": "https://www.gameloft.com/event/48h-better-play-jam/contest-rules-en.pdf",
-        "name": "www.gameloft.com",
-        "notes": "Registration ended December 16; selected teams build December 25–27."
-      },
-      {
-        "url": "https://gaming.ctribefestival.com/gaming/pitch/pitch-quest/",
-        "name": "gaming.ctribefestival.com",
-        "notes": "Prize pool CAD $5,000 converts below USD $5,000; opens in January."
-      },
-      {
-        "url": "https://forum.playinzoi.com/t/topic/18535",
-        "name": "forum.playinzoi.com",
-        "notes": "Official notice specifies December 6 submission deadline."
+        "url": "https://aigame.news/en/events/holymolly-playable-jam-season-1",
+        "name": "aigame.news",
+        "notes": "Organizer Holymolly/Tripo is registered in Hong Kong; direct organizer is China-based. $50k headline also exceeds clearly itemized cash awards."
       },
       {
         "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
         "name": "itch.io",
-        "notes": "China-based organizer as previously identified."
+        "notes": "Tripo/Holymolly is registered in Hong Kong. User excludes Chinese-organized tournaments."
       },
       {
-        "url": "https://itch.io/jam/micro-jam-073",
+        "url": "https://learn.gamesforchange.org/student-challenge/competition",
+        "name": "learn.gamesforchange.org",
+        "notes": "International youth game design with AI assistance and $10,000 scholarship per winning age group. Scholarship is designated education support, not a cash prize or a documented game-production grant."
+      },
+      {
+        "url": "https://dailyarcade.com/challenge/rules",
+        "name": "dailyarcade.com",
+        "notes": "$2,500 USD per monthly round; each round is independently awarded and cannot be pooled."
+      },
+      {
+        "url": "https://itch.io/jam/slapjam-ai-5",
         "name": "itch.io",
-        "notes": "$350+ advertised pool."
+        "notes": "$500 cash in January round."
       },
       {
-        "url": "https://hub.machinecinema.ai/competitions",
-        "name": "hub.machinecinema.ai",
-        "notes": "The $6,000 campaign ended December 12."
+        "url": "https://forum.anna.partners/t/anna-game-jam-2026-build-games-reach-players-600-prize-pool/655",
+        "name": "forum.anna.partners",
+        "notes": "$600 prize pool."
       },
       {
-        "url": "https://punkcanverse.com/competitions/",
-        "name": "punkcanverse.com",
-        "notes": "Maximum cash $4,000, plus credits."
+        "url": "https://www.nexteca.tech/opportunities/u",
+        "name": "www.nexteca.tech",
+        "notes": "Top prize is PS5 Pro and GTA VI; no qualifying cash."
       },
       {
-        "url": "https://filmfreeway.com/omni-tokyo",
-        "name": "filmfreeway.com",
-        "notes": "JPY 500,000+ headline does not establish at least US$5,000 cash."
+        "url": "https://itch.io/jam/evomeme-break-time",
+        "name": "itch.io",
+        "notes": "EvoMeme credits and promotion only."
       },
       {
-        "url": "https://aiffnz.com/",
-        "name": "aiffnz.com",
-        "notes": "One NZ$5,000 cash grand prize; remaining awards are unquantified or noncash."
+        "url": "https://itch.io/jam/twists-and-revelations",
+        "name": "itch.io",
+        "notes": "Organizer disqualifies AI use; $4k headline also below minimum."
       },
       {
-        "url": "https://akool.com/aifilmchallenge",
-        "name": "akool.com",
-        "notes": "$115,000 displayed award figures; current page does not identify cash form and December 20 closing hour is unconfirmed."
+        "url": "https://opengame.io/jam/1",
+        "name": "opengame.io",
+        "notes": "December 18 deadline passed; new OpenGame Fest #1 is a separately announced January competition."
       },
       {
-        "url": "https://zopia.ai/creator-challenge",
-        "name": "zopia.ai",
-        "notes": "Official source confirms December 7 cutoff and five $100 cash awards."
-      },
-      {
-        "url": "https://www.flova.ai/en/activity/short-film-storytelling-challenge/",
-        "name": "www.flova.ai",
-        "notes": "The $10,000 conditional cash competition ended October 17."
-      },
-      {
-        "url": "https://worldaifilmfestival.com/wp-content/uploads/2026/11/Regolamento_WAIFF_Napoli_2027_IT-EN.pdf",
-        "name": "worldaifilmfestival.com",
-        "notes": "Rules describe selections, promotion and festival screening. No qualifying cash award was established."
-      },
-      {
-        "url": "https://www.suto.co.kr/contest/5759",
-        "name": "www.suto.co.kr",
-        "notes": "Korean domestic adult entrants; ₩3.5m cash and credits."
-      },
-      {
-        "url": "https://www.bifu.co/blog/bifu-ai-video-contest-season-1-wrap-up-season-2-launch",
-        "name": "www.bifu.co",
-        "notes": "Announced dollar-equivalent prizes are paid in USDT per previously reviewed detail; no verified fiat award."
-      },
-      {
-        "url": "https://go.pentera.io/hubfs/Pentera%202027%20Big%20Game%20Ad%20Challenge%20-%20Terms%20and%20Conditions.pdf",
-        "name": "go.pentera.io",
-        "notes": "Sponsor terms show noncash goods and promotion, while AdArena lists mixed estimated prize value; no $5,000 fiat pool proven."
+        "url": "https://bisff.org/down/BISFF2027_Submission_Rules_and_Regulations_%20Artificial_Intelligence%28AI%29_Competition%28261105%29.pdf",
+        "name": "bisff.org",
+        "notes": "Two ₩3 million awards total ₩6m, below US$5,000 at previous ECB reference rates."
       },
       {
         "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
         "name": "www.piclumen.com",
-        "notes": "$2,250 cash plus credits."
+        "notes": "$2,250 cash; Lumens excluded."
       },
       {
-        "url": "https://aistlabs.ai/challenges/ai-hustle",
-        "name": "aistlabs.ai",
-        "notes": "Reward pool consists of 90,000 AISTLabs credits."
+        "url": "https://akool.com/aifilmchallenge",
+        "name": "akool.com",
+        "notes": "December 20 entry deadline has passed."
       },
       {
-        "url": "https://arbiter-hacks-v1.devpost.com/rules",
-        "name": "arbiter-hacks-v1.devpost.com",
-        "notes": "Formal rules list prize tiers as TBD. The platform headline alone cannot establish the actual cash component."
+        "url": "https://app.emergent.sh/video-fest/rules",
+        "name": "app.emergent.sh",
+        "notes": "Date-only conservative cutoff has passed and the publicly readable rules still do not establish a precise later closing time."
+      },
+      {
+        "url": "https://huntr.com/challenges/59243bb1-d7ec-4d52-b6d9-16c2abce9a6b/v1/rules",
+        "name": "huntr.com",
+        "notes": "$15,000 prize pool, but explicit humans-only rule requires hand-typed attacks and bans automated tooling."
+      },
+      {
+        "url": "https://aigame.news/en/events",
+        "name": "aigame.news",
+        "notes": "Latest independent AI game calendar; followed to OpenGame and excluded small or restricted events."
       },
       {
         "url": "https://jams.shippedby.app/ai-game-jams/",
         "name": "jams.shippedby.app",
-        "notes": "AI game jam directory, followed to original event pages."
-      },
-      {
-        "url": "https://browsergaming.com/jams/",
-        "name": "browsergaming.com",
-        "notes": "Browser and AI game jam directory; live and upcoming windows checked."
+        "notes": "Current AI game jam and agent-build calendar."
       },
       {
         "url": "https://aifilmcontests.com/topics/ai-film-contests-with-cash-prizes-2027",
         "name": "aifilmcontests.com",
-        "notes": "AI filmmaking directory and cash-payments discovery."
+        "notes": "AI film festival discovery."
       },
       {
-        "url": "https://www.agenthustles.com/answers/ai-video-contests-with-cash-prizes/",
-        "name": "www.agenthustles.com",
-        "notes": "Independent video contest discovery, checked against organizers."
-      },
-      {
-        "url": "https://www.onlinevideocontests.com/",
-        "name": "www.onlinevideocontests.com",
-        "notes": "Video contest directory."
-      },
-      {
-        "url": "https://aicontest.info/kaggle/",
-        "name": "aicontest.info",
-        "notes": "Kaggle competition discovery and open registration leads."
-      },
-      {
-        "url": "https://monkeybuttai.com/challenges/",
-        "name": "monkeybuttai.com",
-        "notes": "AI creator and gaming challenges discovery."
-      },
-      {
-        "url": "https://itch.io/jams",
-        "name": "itch.io",
-        "notes": "Upcoming jam listings checked via searches."
-      },
-      {
-        "url": "https://crazygames.indiehero.io/",
-        "name": "crazygames.indiehero.io",
-        "notes": "Publisher jam platform reviewed for current challenge leads."
+        "url": "https://www.3dart.it/en/open-contests/",
+        "name": "www.3dart.it",
+        "notes": "Film, animation, 3D and gaming opportunity discovery."
       },
       {
         "url": "https://www.kaggle.com/competitions",
         "name": "www.kaggle.com",
-        "notes": "Kaggle organizer competition listings."
+        "notes": "Kaggle ML/agent competition discovery."
       },
       {
         "url": "https://devpost.com/hackathons",
         "name": "devpost.com",
-        "notes": "Devpost game and coding challenge listings."
+        "notes": "Current organizer-backed coding challenges."
+      },
+      {
+        "url": "https://www.startupgrantsindia.com/blog/startup-competitions-2026-12-20",
+        "name": "www.startupgrantsindia.com",
+        "notes": "Indian startup funding and hackathon discovery."
+      },
+      {
+        "url": "https://www.tripo3d.ai/zh/terms",
+        "name": "www.tripo3d.ai",
+        "notes": "Tripo identifies contracting entity Holymolly Ltd."
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?hl=en_US&id=holymolly.minecraft.vast.tripo",
+        "name": "play.google.com",
+        "notes": "HolyMolly developer address is Hong Kong."
       }
     ],
     "changes": [
       {
-        "id": "google-playground-year-end-2026",
-        "title": "Google Playground — Year-End Best Games Contest",
-        "url": "https://playground.google/end-of-year-best-contest",
-        "outcome": "New on the board",
-        "reason": "Up to $44,594 cash. 31 December 2026, 11:59 PM PT (1 January, 1:29 PM IST). Use Google Playground’s prompt-based game creation platform to create the game during the contest.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "id": "codegeist-2026",
+        "title": "Codegeist 2026",
+        "url": "https://codegeist2026.devpost.com/rules",
+        "outcome": "Reconfirmed",
+        "reason": "Registration and submission end December 22 at noon PT; published $120,000 competition and Forge/Rovo agent requirements still apply.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "runway-aif-2027-gaming",
-        "title": "Runway AI Festival 2027 — Gaming Track",
-        "url": "https://aif.runway.com/terms",
-        "outcome": "New on the board",
-        "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI-generated assets, mechanics or narrative in an original game.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "runway-aif-2027-advertising",
-        "title": "Runway AI Festival 2027 — Advertising Track",
-        "url": "https://aif.runway.com/terms",
-        "outcome": "New on the board",
-        "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI during production; speculative ads are not eligible.",
+        "id": "magnific-santa-auditions-2026",
+        "title": "Santa Auditions — Magnific × Kling",
+        "url": "https://www.magnific.com/santa-auditions/rules",
+        "outcome": "Reconfirmed",
+        "reason": "Official terms confirm $25,000, $15,000 and $10,000 cash, December 25 date without hour, mandatory Kling in Magnific and international eligibility.",
         "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "runway-aif-2027-design",
-        "title": "Runway AI Festival 2027 — Design Track",
-        "url": "https://aif.runway.com/terms",
-        "outcome": "New on the board",
-        "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Demonstrate AI use in the design process or final design.",
+        "id": "reelflix-ai-series-competition-2026",
+        "title": "ReelFlix AI Series Competition",
+        "url": "https://reelflix.app/competition",
+        "outcome": "Reconfirmed",
+        "reason": "FAQ confirms $100,000 in main cash awards plus five $1,000 awards, 20 episodes for runner-up awards and 40 for the top three; AI-generated visuals, worldwide, December 31 date only.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "next-sound-awards-2026",
+        "title": "NEXT SOUND Awards 2026",
+        "url": "https://nextsoundawards.com/competition-rules",
+        "outcome": "Reconfirmed",
+        "reason": "Ten $1,000 cash awards, extended deadline December 31 at 23:59 UTC, at least one AI tool required and disclosed.",
         "category": "other",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "runway-aif-2027-fashion",
-        "title": "Runway AI Festival 2027 — Fashion Track",
-        "url": "https://aif.runway.com/terms",
+        "id": "skyrim-modathon-2026",
+        "title": "Skyrim Modathon 2026 — AI Assistance Only",
+        "url": "https://help.nexusmods.com/article/178-skyrim-modathon-2026-terms-and-conditions",
+        "outcome": "Reconfirmed",
+        "reason": "Terms confirm December 31 deadline and £10,000 cash/cash-choice awards; section 3.6 permits AI-powered assistance but prohibits any generative-AI content or assets in submitted mods.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "cyberpunk-modathon-2026",
+        "title": "Cyberpunk Modathon 2026 — AI Assistance Only",
+        "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
+        "outcome": "Reconfirmed",
+        "reason": "Terms confirm December 31 deadline and £9,800 mod-specific portion of £10,000 overall pool. AI assistance is allowed, generated mod content/assets are forbidden; separate £200 photo award excluded.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "edenspark-game-jam-5-2026",
+        "title": "EdenSpark Game Jam #5 — Miracles",
+        "url": "https://itch.io/jam/edenspark-game-jam-5",
+        "outcome": "Reconfirmed",
+        "reason": "Official jam confirms $5,000 and January 4 submission close; Gaijin jam rules allow rights-cleared AI use with disclosure.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "sandbox-steal-a-game-jam-2026",
+        "title": "The Sandbox Studio — Steal a…",
+        "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
+        "outcome": "Reconfirmed",
+        "reason": "Organizer confirms January 4 deadline at 15:00 UTC, $10,000 cash excluding additional marketing and credit rewards, and Meshy/AI-assisted Studio workflow. Prize geography remains unclear.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "name-that-llm-2026",
+        "title": "Name That LLM",
+        "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description",
+        "outcome": "Reconfirmed",
+        "reason": "Indexed official Kaggle overview confirms ten $5,000 awards, entry gate January 6, submission January 13, and offline notebooks allowing accessible external data/models.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "chroma-arcade-party-season-2",
+        "title": "Chroma Awards Season 2 — Game Division",
+        "url": "https://chromaawards.com/prizes",
+        "outcome": "Reconfirmed",
+        "reason": "Five game genres list $3,500 each; $17,500 verified cash, other sponsor and travel awards excluded. Terms confirm at least one AI tool and January 7 at 11:45 PM PT.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "chroma-action-adventure-season-2",
+        "title": "Chroma Awards Season 2 — Film, Advertising & Music Video",
+        "url": "https://chromaawards.com/prizes",
+        "outcome": "Reconfirmed",
+        "reason": "Film, ad and music-video category awards rechecked against current official prize list; $88,000 cash across those categories, excluding special and travel awards. Terms confirm at least one AI tool and January 7 at 11:45 PM PT.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "run-winter-jam-2026-2027",
+        "title": "RUN Winter Jam",
+        "url": "https://events.run.world/events/winterjam/",
+        "outcome": "Reconfirmed",
+        "reason": "RUN Winter Jam: $20,000 cash and January 11 at noon PT; creation through RUN Studio or rundot CLI with AI coding tools. India payouts remain to be confirmed.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "cloud9-jetbrains-event-mini-game-2026",
+        "title": "Cloud9 × JetBrains: Sky’s The Limit — Event Mini Game",
+        "url": "https://cloud9.devpost.com/rules",
+        "outcome": "Reconfirmed",
+        "reason": "Dedicated mini-game winners receive $6,000 and $2,000 cash; January 12 at 11 AM PT. JetBrains tools and AI-powered development guidance remain in the rules.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "meshy-z-axis-awards-2027-gaming",
+        "title": "Meshy Z-Axis Awards — Gaming",
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "outcome": "Reconfirmed",
+        "reason": "Dedicated $11,100 track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "meshy-z-axis-awards-2027-film",
+        "title": "Meshy Z-Axis Awards — Film & Visuals",
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "outcome": "Reconfirmed",
+        "reason": "Dedicated $11,100 film track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "twilio-voice-ai-hackathon-2027",
+        "title": "Twilio Voice AI Hackathon",
+        "url": "https://twilio.devpost.com/rules",
+        "outcome": "Reconfirmed",
+        "reason": "Twilio voice AI hackathon remains open until January 25 at 5 PM PT, $30,000 cash and an AI-powered Twilio integration required; eligibility rules retain worldwide exceptions.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "nexmuse-ai-music-video-2027",
+        "title": "NEXMUSE AI Music Video Contest 2027",
+        "url": "https://nexmuse.kr/awards",
+        "outcome": "Reconfirmed",
+        "reason": "Official awards and updated timetable confirm ₩21 million across adult and student categories and January 31 at midnight KST; event remains focused on AI music and video; Indian payout unconfirmed.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "bloom-ai-video-contest-2027",
+        "title": "BLOOM Generative AI Video Contest",
+        "url": "https://bloom-aicontest.com/terms",
+        "outcome": "Reconfirmed",
+        "reason": "Rules and official awards page reconfirm the February 8 entry deadline, generative AI film requirement and ¥1 million cash across seven awards.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "adc-106-ai-filmmaking-capcut-2027",
+        "title": "ADC 106 AI Filmmaking — CapCut AI",
+        "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+        "outcome": "Reconfirmed",
+        "reason": "Organizer confirms March 5 final date and at least $34,000 listed cash across gold, silver, bronze and social impact awards. Required CapCut AI workflow and professional/18+ eligibility remain; availability and India eligibility require confirmation.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "runway-aif-2027-film",
+        "title": "Runway AI Festival 2027 — Film Track",
+        "url": "https://aif.runwayml.com/terms-film",
+        "outcome": "Reconfirmed",
+        "reason": "Official film terms confirm $100,000 cash: $50k, $25k, $10k, two $5k and five $1k awards. April 5 at 11:59:59 AM ET and AI-generated video requirement remain in force.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "migoo-video-challenge-2026",
+        "title": "Migoo Video Challenge",
+        "url": "https://migoo.ai/campaign/agenthon",
+        "outcome": "Eligibility unconfirmed",
+        "reason": "Indexed organizer page still shows December 31 close and AI-video cash awards. Earlier promotion described US-only entry; Indian eligibility remains explicitly uncertain until the organizer clarifies.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "opengame-fest-1-2027",
+        "title": "OpenGame Fest #1 — Two-Week Browser Game Challenge",
+        "url": "https://opengame.io/fest/1",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "$11,500 cash. 18 January 2027, 9 AM PT (10:30 PM IST); opens 4 January, 9 AM PT. The event links to OpenGame’s guide for building and shipping games with AI agents or terminal tools. Full theme and rules publish January 4.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "lumos-ai-short-film-competition-2027",
+        "title": "Lumos AI Studio — AI Short Film Competition",
+        "url": "https://lumosaistudio.com/en/competitions",
         "outcome": "New on the board",
-        "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI in the creation of the submitted fashion design or collection.",
+        "reason": "$25,000 cash. 31 March 2027, 11:59:59 PM Istanbul time (1 April, 2:29:59 AM IST). Organizer accepts films created with any AI tool on an equal basis; submit evidence of your AI workflow.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "prague-international-film-festival-2027",
+        "title": "Prague International Film Festival 2027 — AI Filmmaking",
+        "url": "https://paiffestival.com/pravidla-souteze.html",
+        "outcome": "New on the board",
+        "reason": "$9,000 shared cash pool cash. 31 July 2027 (extended deadline; exact hour unconfirmed); early 28 Feb, standard 31 May, late 30 June. Seven dedicated categories accept projects made partly or wholly with AI and require meaningful AI involvement in the creative or production workflow.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "studio-jadu-quest-5-2027",
+        "title": "Studio Jadu — JaduQuest 5: Sentinels",
+        "url": "https://create.studiojadu.com/quest5",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "$5,000 announced awards cash. 14 January 2027, 11:59 PM PT (15 January, 1:29 PM IST). Organizer invites creators to storyboard and animate a scene with the studio’s AI creation platform and approved characters/story materials.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "chroma-behind-the-scenes-season-2",
+        "title": "Chroma Awards Season 2 — Behind-the-Scenes Division",
+        "url": "https://chromaawards.com/terms",
+        "outcome": "New on the board",
+        "reason": "$14,000 dedicated category cash cash. 8 January 2027, 1:15 PM IST (7 January, 11:45 PM PT). Official rules require an AI tool in the submitted creative work and documentation of the workflow.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "meshy-z-axis-awards-2027-tabletop",
+        "title": "Meshy Z-Axis Awards 2027 — Tabletop Game Design",
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "$11,100 dedicated cash cash. 24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST). Official rules require AI to create or assist at least one key 3D model, texture, rig or animation; any tools are accepted.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "meshy-z-axis-awards-2027-other",
+        "title": "Meshy Z-Axis Awards 2027 — 3D Printing, XR and Robotics",
+        "url": "https://www.meshy.ai/z-axis-awards/official-rules",
+        "outcome": "New · India eligibility unconfirmed",
+        "reason": "$33,300 dedicated cash cash. 24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST). Official rules require AI to create or assist at least one key 3D model, texture, rig or animation; any tools are accepted.",
         "category": "other",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "quarantine-zone-modding-contest-2026",
-        "title": "Quarantine Zone: The Last Check — Modding Contest",
-        "url": "https://mod.io/g/quarantine-zone/r/quarantine-zone-modding-contest-terms-conditions",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "$5,000 cash. 28 December 2026, 11:59 PM CET (29 December, 4:29 AM IST). The official Creator Kit EULA addresses AI output and requires rights to use it. The contest announcement requires originality and clear rights; specific AI coding-assistant limits were not published in the readable announcement.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "farming-simulator-25-modding-contest-2026",
-        "title": "Farming Simulator 25 Modding Contest 2026–27",
-        "url": "https://www.farming-simulator.com/newsArticle.php?news_id=697",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "Official November submission update and rules reconfirm January 15 and scoped AI use. The live prize section still links the same four original graphics transcribed and visually checked on 2 December (€21,250 cash). The images could not be rendered again in the text reader; cash breakdown is carried forward from the prior visual check. India eligibility remains unconfirmed.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "flick-ai-film-festival-2027",
-        "title": "Flick AI Film Festival 2027",
-        "url": "https://flick.art/festival/rules",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "$27,500 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Use AI creatively in production or post-production. Flick and other tools are accepted according to the reproduced rules; disclose tools and workflow.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "topview-happywan-challenge-2027",
-        "title": "Topview HappyWan AI Video Challenge",
-        "url": "https://www.topview.ai/activity/topview-happywan-challenge",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "$20,000 cash. 10 January 2027 at 11:59:59 PM UTC (11 January, 5:29:59 AM IST). The announced requirement is a video at least 30 seconds long made using HappyWan on Topview.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "uno-tank-2027",
-        "title": "UNO TANK — Build Your Dream App",
-        "url": "https://platform.uno/blog/uno-tank-5000-usd-in-prizes-and-topped-up-ai-credits-to-build-your-dream-app/",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "$5,000 cash. 20 January 2027, 11:59 PM ET (21 January, 10:29 AM IST). Use Uno Platform Studio or its MCPs with an agent such as Codex, Cursor, Claude or GitHub Copilot.",
-        "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "machine-age-paramam-2027",
-        "title": "MACHINE AGE — Global AI Challenge",
-        "url": "https://machineage.devpost.com/rules",
+        "id": "cloud9-jetbrains-esports-tools-2026",
+        "title": "Cloud9 × JetBrains — Tactical Scouting and Draft Management Tracks",
+        "url": "https://cloud9.devpost.com/rules",
         "outcome": "New on the board",
-        "reason": "$10,000 cash. 31 March 2027 (closing hour unconfirmed). Use AI meaningfully in the project; existing models, APIs and open-source tools are permitted.",
+        "reason": "$16,000 dedicated cash cash. 12 January 2027, 11 AM PT (13 January, 12:30 AM IST). The hackathon encourages JetBrains Air with Junie, Codex and Claude; use at least one eligible JetBrains tool.",
         "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "fireworks-ultrafast-buildathon-2026",
-        "title": "Fireworks Ultra-fast Buildathon",
-        "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
+        "id": "cognizant-open-agentic-web-2027",
+        "title": "Cognizant Open Agentic Web Challenge",
+        "url": "https://cognizant-agenticweb.devpost.com/rules",
+        "outcome": "New on the board",
+        "reason": "$10,000 cash. 11 January 2027, 8 AM PT (9:30 PM IST). Build an agentic website, agent discovery/trust component or another project using the open agentic web specification.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "nebius-ai-builder-2027",
+        "title": "Nebius AI Builder Hackathon",
+        "url": "https://nebiusaibuilderhackathon.devpost.com/rules",
+        "outcome": "New on the board",
+        "reason": "$50,000 cash. 11 March 2027, noon PT (12 March, 1:30 AM IST). Build or update AI software with Nebius AI Cloud or directly call Nebius Token Factory for hosted model inference.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "aws-amplify-your-ideas-2027",
+        "title": "AWS Amplify Your Ideas Hackathon",
+        "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?tab=rules",
         "outcome": "New · India eligibility unconfirmed",
-        "reason": "$90,000 project awards cash. 21 December 2026, 10:29 AM IST (04:59 UTC, revised deadline). Connect your coding agent to Nexus and disclose meaningful use. Demo video must have a human speaker; AI voiceover is forbidden.",
+        "reason": "$100,000 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Install and use the Amplify skill in the AWS Agent Toolkit to build your web app; give proof as part of the submission.",
         "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "petfinder-ai-fur-good-2027",
-        "title": "PetFinder.my × Kaggle — AI Fur Good",
-        "url": "https://www.petfinder.my/AIFurGood",
+        "id": "yugabyte-contextcon-2027",
+        "title": "ContextCon: Remember Everything",
+        "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+        "outcome": "New on the board",
+        "reason": "$10,000 cash. 17 January 2027, 11:59 PM PT (18 January, 1:29 PM IST). Use Meko as the shared memory/context layer and show agents using and sharing prior context.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "generalist-gaming-agent-2027",
+        "title": "Kaggle — Generalist Gaming Agent",
+        "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/rules",
         "outcome": "New · India eligibility unconfirmed",
-        "reason": "$50,000 cash. 21 February 2027, 11:59 PM UTC (22 February, 5:29 AM IST) — entry and team merge. A functional fundraising system must use data science or machine learning; existing, external or synthetic data are permitted.",
+        "reason": "$50,000 cash. 1 March 2027, 11:59 PM UTC; accept rules by 22 February, 11:59 PM UTC. Competition is explicitly about building a generalist game-playing AI agent; offline inference and public external models are allowed under notebook rules.",
         "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "google-quantum-circuit-compilation-2027",
-        "title": "Google Quantum AI — Verifiable Quantum Circuit Compilation",
-        "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "$150,000 cash. 13 January 2027, 11:59 PM UTC (14 January, 5:29 AM IST) — entry deadline. Official overview specifically encourages AI coding agents, classical optimization and automated search using the verifier.",
-        "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "google-physical-engineering-last-exam-2027",
-        "title": "Google — Agent Harness on Physical-Engineering’s Last Exam",
-        "url": "https://ple-bench.com/competition",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "$400,000 cash. 5 January 2027, 11:59 PM UTC (6 January, 5:29 AM IST). Pair a supported model with an agent harness and benchmark work using the official PLE kit.",
-        "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "nfl-big-data-bowl-2027",
-        "title": "NFL Big Data Bowl 2027",
-        "url": "https://www.nfl.com/news/big-data-bowl-returns-powered-by-aws",
-        "outcome": "New · India eligibility unconfirmed",
-        "reason": "NFL official release and indexed Kaggle overview reconfirm $100,000 and January 6 deadline. Prior direct Kaggle staff clarification allows accessible, low-cost AI assistants; the specific discussion and full current rules did not render, so the prior policy evidence is retained with geographic uncertainty.",
-        "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "genesis-exe-2027",
-        "title": "Genesis.exe (SPH Media × Viu × OFFSET)",
-        "url": "https://www.sph.com.sg/media-centre/media-releases/sph-media-viu-singapore-and-offset-join-forces-to-connect-ai-creators-with-global-brands-and-regional-audiences-with-the-launch-of-genesis-exe/",
-        "outcome": "Upcoming — dates pending",
-        "reason": "S$10,000 per round is officially announced for a worldwide AI animation call launching in January. Exact first-round application and submission dates are pending.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "aetherai-winter-festival-2027",
-        "title": "AetherAI Winter Festival",
-        "url": "https://www.aetherforgeai.com/en/winter-festival/contest",
-        "outcome": "Cash pool not confirmed",
-        "reason": "$40,000 is a maximum contingent on paid registrations; the current pool is blank and awards may be cancelled. No $5,000 minimum established.",
+        "id": "square-enix-game-contest-2026",
+        "title": "Square Enix Game Contest 2026",
+        "url": "https://gc2026.jp.square-enix.com/",
+        "outcome": "India-resident entry excluded",
+        "reason": "¥1 billion cash pool, AI allowed with disclosure, but participants must reside or be incorporated in Japan.",
         "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "checkpoint-1-games-for-good",
-        "title": "Checkpoint 1 — Games for Good",
-        "url": "https://checkpoint-1.devpost.com/",
-        "outcome": "Noncash awards",
-        "reason": "The prize descriptions explicitly say no cash and list subscriptions, services, credits and domains despite the platform’s $18,221 cash header.",
+        "id": "holymolly-playable-jam-2026",
+        "title": "HolyMolly Playable Jam Season 1",
+        "url": "https://aigame.news/en/events/holymolly-playable-jam-season-1",
+        "outcome": "Excluded by preference",
+        "reason": "Organizer Holymolly/Tripo is registered in Hong Kong; direct organizer is China-based. $50k headline also exceeds clearly itemized cash awards.",
         "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "loadout-ai-game-competition",
-        "title": "Loadout AI Game Competition",
-        "url": "https://itch.io/jam/loadout-ai-game-competition",
-        "outcome": "Closed / crypto",
-        "reason": "November 6 deadline passed. $5,000 prize is paid in USDC.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "g4c-student-2027",
-        "title": "Games for Change Student Challenge",
-        "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
-        "outcome": "Prize format",
-        "reason": "Top prize is a scholarship, not confirmed direct cash.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "pwr-global-2027",
-        "title": "PWR Global Build Challenge",
-        "url": "https://pwr.build/challenge/rules",
-        "outcome": "Below $5,000 minimum",
-        "reason": "Official rules announce a $1,000 cash prize, now extended to March 31.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "era-game-design-2027",
-        "title": "ERA Global Game Design Challenge",
-        "url": "https://www.era.ca/games/competition/",
-        "outcome": "Noncash awards",
-        "reason": "Official page explicitly says all awards are in ERA store credit.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "bezi-jam-16",
-        "title": "Bezi Jam 16 — TAP TO PLAY",
-        "url": "https://itch.io/jam/bezi-jam-16",
-        "outcome": "Below $5,000 minimum",
-        "reason": "$400 advertised prize pool.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "slapjam-5",
-        "title": "Slapjam #5",
-        "url": "https://itch.io/jam/slapjam-ai-5",
-        "outcome": "Below $5,000 minimum",
-        "reason": "$500 cash pool.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "gameloft-48h-better-play",
-        "title": "Gameloft 48H Better Play Jam",
-        "url": "https://www.gameloft.com/event/48h-better-play-jam/contest-rules-en.pdf",
-        "outcome": "Registration closed",
-        "reason": "Registration ended December 16; selected teams build December 25–27.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "c-tribe-pitch-quest-2027",
-        "title": "C-Tribe Gaming Pitch Quest",
-        "url": "https://gaming.ctribefestival.com/gaming/pitch/pitch-quest/",
-        "outcome": "Below $5,000 usd minimum",
-        "reason": "Prize pool CAD $5,000 converts below USD $5,000; opens in January.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "inzoi-lua-sprint-2026",
-        "title": "inZOI Script Mod Starter Sprint",
-        "url": "https://forum.playinzoi.com/t/topic/18535",
-        "outcome": "Entry closed",
-        "reason": "Official notice specifies December 6 submission deadline.",
-        "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "tripo-chapter-zero",
+        "id": "tripothon-chapter-zero-2027",
         "title": "Tripothon Chapter Zero",
         "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
         "outcome": "Excluded by preference",
-        "reason": "China-based organizer as previously identified.",
+        "reason": "Tripo/Holymolly is registered in Hong Kong. User excludes Chinese-organized tournaments.",
         "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "micro-jam-073",
-        "title": "Micro Jam 073",
-        "url": "https://itch.io/jam/micro-jam-073",
-        "outcome": "Below $5,000 minimum",
-        "reason": "$350+ advertised pool.",
+        "id": "games-for-change-student-2027",
+        "title": "Games for Change Student Challenge",
+        "url": "https://learn.gamesforchange.org/student-challenge/competition",
+        "outcome": "Scholarship award",
+        "reason": "International youth game design with AI assistance and $10,000 scholarship per winning age group. Scholarship is designated education support, not a cash prize or a documented game-production grant.",
         "category": "game-development",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "capcut-machine-cinema-gingerbread",
-        "title": "CapCut × Machine Cinema Wanted: Gingerbread",
-        "url": "https://hub.machinecinema.ai/competitions",
+        "id": "daily-arcade-ai-game-challenge",
+        "title": "Daily Arcade AI Game Challenge",
+        "url": "https://dailyarcade.com/challenge/rules",
+        "outcome": "Below minimum",
+        "reason": "$2,500 USD per monthly round; each round is independently awarded and cannot be pooled.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "slapjam-5-2027",
+        "title": "Slapjam 5",
+        "url": "https://itch.io/jam/slapjam-ai-5",
+        "outcome": "Below minimum",
+        "reason": "$500 cash in January round.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "anna-game-jam-2026",
+        "title": "Anna Game Jam",
+        "url": "https://forum.anna.partners/t/anna-game-jam-2026-build-games-reach-players-600-prize-pool/655",
+        "outcome": "Below minimum",
+        "reason": "$600 prize pool.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "ultimate-ai-game-hackathon-2027",
+        "title": "Ultimate AI Game Hackathon",
+        "url": "https://www.nexteca.tech/opportunities/u",
+        "outcome": "Noncash",
+        "reason": "Top prize is PS5 Pro and GTA VI; no qualifying cash.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "evomeme-break-time-2027",
+        "title": "EvoMeme Break Time!",
+        "url": "https://itch.io/jam/evomeme-break-time",
+        "outcome": "Noncash",
+        "reason": "EvoMeme credits and promotion only.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "twists-and-revelations-2027",
+        "title": "Twists and Revelations",
+        "url": "https://itch.io/jam/twists-and-revelations",
+        "outcome": "Ai prohibited",
+        "reason": "Organizer disqualifies AI use; $4k headline also below minimum.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "opengame-browser-game-jam-2026",
+        "title": "OpenGame Game Jam #1",
+        "url": "https://opengame.io/jam/1",
         "outcome": "Entry closed",
-        "reason": "The $6,000 campaign ended December 12.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "reason": "December 18 deadline passed; new OpenGame Fest #1 is a separately announced January competition.",
+        "category": "game-development",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "cuddler-ai-short-film-awards",
-        "title": "Cuddler AI Short Film Awards",
-        "url": "https://punkcanverse.com/competitions/",
-        "outcome": "Below $5,000 minimum",
-        "reason": "Maximum cash $4,000, plus credits.",
+        "id": "busan-ai-film-competition-2027",
+        "title": "Busan International Short Film Festival — AI Competition",
+        "url": "https://bisff.org/down/BISFF2027_Submission_Rules_and_Regulations_%20Artificial_Intelligence%28AI%29_Competition%28261105%29.pdf",
+        "outcome": "Below minimum",
+        "reason": "Two ₩3 million awards total ₩6m, below US$5,000 at previous ECB reference rates.",
         "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "omni-tokyo-2027",
-        "title": "OMNI TOKYO AI Film Festival",
-        "url": "https://filmfreeway.com/omni-tokyo",
-        "outcome": "Below $5,000 minimum",
-        "reason": "JPY 500,000+ headline does not establish at least US$5,000 cash.",
+        "id": "piclumen-happywan-2027",
+        "title": "PicLumen HappyWan Challenge",
+        "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+        "outcome": "Below minimum",
+        "reason": "$2,250 cash; Lumens excluded.",
         "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "aiff-new-zealand-2027",
-        "title": "AI Film Festival New Zealand",
-        "url": "https://aiffnz.com/",
-        "outcome": "Below $5,000 usd minimum",
-        "reason": "One NZ$5,000 cash grand prize; remaining awards are unquantified or noncash.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
         "id": "akool-ai-film-challenge",
         "title": "AKOOL AI Film Challenge",
         "url": "https://akool.com/aifilmchallenge",
-        "outcome": "Exact cash and cutoff unconfirmed",
-        "reason": "$115,000 displayed award figures; current page does not identify cash form and December 20 closing hour is unconfirmed.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "zopia-vidu-challenge",
-        "title": "Zopia × Vidu 2nd Creation Challenge",
-        "url": "https://zopia.ai/creator-challenge",
         "outcome": "Entry closed",
-        "reason": "Official source confirms December 7 cutoff and five $100 cash awards.",
+        "reason": "December 20 entry deadline has passed.",
         "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
       },
       {
-        "id": "flova-ai-film-storytelling",
-        "title": "Flova AI Short Film Storytelling Challenge",
-        "url": "https://www.flova.ai/en/activity/short-film-storytelling-challenge/",
+        "id": "emergent-video-fest-2026",
+        "title": "Emergent AI Video Fest",
+        "url": "https://app.emergent.sh/video-fest/rules",
+        "outcome": "Exact deadline unconfirmed",
+        "reason": "Date-only conservative cutoff has passed and the publicly readable rules still do not establish a precise later closing time.",
+        "category": "video-generation",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "huntr-lockdown-2026",
+        "title": "huntr Lockdown",
+        "url": "https://huntr.com/challenges/59243bb1-d7ec-4d52-b6d9-16c2abce9a6b/v1/rules",
+        "outcome": "Ai assistance prohibited",
+        "reason": "$15,000 prize pool, but explicit humans-only rule requires hand-typed attacks and bans automated tooling.",
+        "category": "coding",
+        "checkedAt": "2026-12-22T14:41:16.008423+00:00"
+      },
+      {
+        "id": "jacio-ai-winter-magic-2026",
+        "title": "JACC AI Winter Magic 2026",
+        "url": "https://jacio.or.jp/aiwintermagic2026",
+        "category": "video-generation",
+        "deadline": "2026-12-20T14:59:00Z",
+        "deadlineIsConservativeCutoff": false,
+        "deadlineLabel": "20 December 2026, 11:59 PM Japan local time (8:29 PM IST)",
         "outcome": "Entry closed",
-        "reason": "The $10,000 conditional cash competition ended October 17.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        "reason": "The entry deadline passed after the previous website update."
       },
       {
-        "id": "napoli-waiff-2027",
-        "title": "Napoli World AI Film Festival",
-        "url": "https://worldaifilmfestival.com/wp-content/uploads/2026/11/Regolamento_WAIFF_Napoli_2027_IT-EN.pdf",
-        "outcome": "Cash unconfirmed",
-        "reason": "Rules describe selections, promotion and festival screening. No qualifying cash award was established.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "beyond-imagination-adobaro",
-        "title": "Beyond Your Imagination AI Short-Form",
-        "url": "https://www.suto.co.kr/contest/5759",
-        "outcome": "Restricted and below minimum",
-        "reason": "Korean domestic adult entrants; ₩3.5m cash and credits.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "bifu-ai-video-s2",
-        "title": "BiFu AI Video Season 2",
-        "url": "https://www.bifu.co/blog/bifu-ai-video-contest-season-1-wrap-up-season-2-launch",
-        "outcome": "Crypto award",
-        "reason": "Announced dollar-equivalent prizes are paid in USDT per previously reviewed detail; no verified fiat award.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "pentera-ai-video",
-        "title": "Pentera Big Game Ad Challenge",
-        "url": "https://go.pentera.io/hubfs/Pentera%202027%20Big%20Game%20Ad%20Challenge%20-%20Terms%20and%20Conditions.pdf",
-        "outcome": "Cash unconfirmed",
-        "reason": "Sponsor terms show noncash goods and promotion, while AdArena lists mixed estimated prize value; no $5,000 fiat pool proven.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "piclumen-happywan-2027",
-        "title": "PicLumen HappyWan Creator Challenge",
-        "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
-        "outcome": "Below minimum",
-        "reason": "$2,250 cash plus credits.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "aistlabs-ai-hustle",
-        "title": "AISTLabs AI Hustle Challenge",
-        "url": "https://aistlabs.ai/challenges/ai-hustle",
-        "outcome": "Noncash awards",
-        "reason": "Reward pool consists of 90,000 AISTLabs credits.",
-        "category": "video-generation",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "arbiter-hacks-v1",
-        "title": "Arbiter Hacks V1",
-        "url": "https://arbiter-hacks-v1.devpost.com/rules",
-        "outcome": "Cash unconfirmed",
-        "reason": "Formal rules list prize tiers as TBD. The platform headline alone cannot establish the actual cash component.",
+        "id": "fireworks-ultrafast-buildathon-2026",
+        "title": "Fireworks Ultra-fast Buildathon",
+        "url": "https://ultra-fast-buildathon.fireworks.ai/",
         "category": "coding",
-        "checkedAt": "2026-12-19T23:49:57.383182+00:00"
-      },
-      {
-        "id": "indian-pixels-ai-film-festival-2027",
-        "title": "Indian Pixels AI Film Festival 2026–27",
-        "url": "https://www.indianpixels.com/ai-film-festival",
-        "category": "video-generation",
-        "deadline": "2027-01-15T18:29:00Z",
+        "deadline": "2026-12-21T04:59:00Z",
         "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "15 January 2027, 11:59 PM IST",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "hack4hack-ai-build-challenge-2027",
-        "title": "AI Build Challenge 2027",
-        "url": "https://hack4hack.com/hackathons/ai-build-challenge-2027-kxtq",
-        "category": "coding",
-        "deadline": "2026-12-30T18:29:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "30 December 2026, 11:59 PM IST (registration and idea deck)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "ai-media-award-2027",
-        "title": "AI Media Award 2027 — international categories",
-        "url": "https://filmfreeway.com/AIMediaAward",
-        "category": "video-generation",
-        "deadline": "2027-09-04T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2027-09-05; confirm the exact closing time",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "lundinstudio-ai-film-festival-2027",
-        "title": "LundinStudio AI Film Festival 2027",
-        "url": "https://filmfreeway.com/AifilmFestival",
-        "category": "video-generation",
-        "deadline": "2027-01-21T12:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "21 January 2027, 11:59 PM AEDT (6:29 PM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "global-ai-music-video-awards-2027",
-        "title": "Global AI Music Video Awards 2027",
-        "url": "https://filmmakers.festhome.com/en/festival/global-ai-music-video-awards",
-        "category": "video-generation",
-        "deadline": "2027-04-29T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "30 April 2027; exact closing hour and timezone not published",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "bach-christmas-on-replay-2026",
-        "title": "BACH Monthly Challenge #02 — Christmas on Replay",
-        "url": "https://www.bach.art/campaign/challenge",
-        "category": "video-generation",
-        "deadline": "2026-12-29T04:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "28 December 2026, 11:59 PM Eastern (29 December, 10:29 AM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "interloop-ai-hackathon-2027",
-        "title": "Interloop AI Hackathon 2027",
-        "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
-        "category": "coding",
-        "deadline": "2027-01-09T18:30:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "10 January 2027, 12:00 AM IST (registration closes)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "youcam-muse-music-video-challenge-2026",
-        "title": "YouCam Muse AI Music Video Challenge",
-        "url": "https://youcammuse.ai/en/contest",
-        "category": "video-generation",
-        "deadline": "2027-01-18T04:00:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "18 January 2027, 9:30 AM IST (12:00 PM Taiwan time)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "ai-international-film-festival-dec-2026",
-        "title": "AI International Film Festival — December entry round",
-        "url": "https://filmfreeway.com/AIinternationalFilmFestival",
-        "category": "video-generation",
-        "deadline": "2026-12-20T10:00:00+00:00",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "21 December 2026, regular cutoff (exact time unconfirmed)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "playcanvas-minit-jam-2026",
-        "title": "PlayCanvas + Minit Jam",
-        "url": "https://forum.playcanvas.com/t/the-playcanvas-minit-jam-is-on/42983",
-        "category": "game-development",
-        "deadline": "2026-12-21T11:00:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "21 December 2026, 4:30 PM IST (11 AM UTC)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "cut-prize-ai-architecture-film-2027",
-        "title": "CUT Prize 2027 — AI Architecture Films",
-        "url": "https://cutprize.com/",
-        "category": "video-generation",
-        "deadline": "2027-03-30T22:00:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "Register by 31 March; submit by 16 April 2027. Hours unspecified; tracker uses start of each date in Spain.",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "cannes-film-awards-2027",
-        "title": "Cannes Film Awards 2027 — AI-eligible films",
-        "url": "https://filmfreeway.com/CannesFilmAwards",
-        "category": "video-generation",
-        "deadline": "2027-01-20T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2027-01-21; exact closing hour and timezone not published",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "metamorph-tapnow-winter-2026",
-        "title": "MetaMorph × TapNow — Winter 2026",
-        "url": "https://filmfreeway.com/MetaMorphxTapNow",
-        "category": "video-generation",
-        "deadline": "2026-12-29T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2026-12-30; confirm the exact closing time",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "cosmo-hacks-2026",
-        "title": "Cosmo Hacks 2026",
-        "url": "https://cosmohacks.devpost.com/",
-        "category": "coding",
-        "deadline": "2027-01-18T22:00:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "18 January 2027, 4 PM CST (19 January, 3:30 AM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "iaplay-madrid-2027",
-        "title": "IA Play International Film Festival — Madrid 2027",
-        "url": "https://filmmakers.festhome.com/f/10535",
-        "category": "video-generation",
-        "deadline": "2027-03-29T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2027-03-30; exact closing hour and timezone not published",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "prompty-awards-2026",
-        "title": "Prompty Awards 2026",
-        "url": "https://promptyawards.com/",
-        "category": "other",
-        "deadline": "2026-12-30T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2026-12-31; exact closing time and timezone not published",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "aitube-holiday-movie-2026",
-        "title": "AITube — A Holiday Movie",
-        "url": "https://aitube.app/prompt-battles/d2404597-2bf8-4d0d-af21-5e7fa3e2ed5a",
-        "category": "video-generation",
-        "deadline": "2027-01-03T00:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "3 January 2027 (UTC date; exact closing hour not published)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "hollywood-ai-short-film-awards-2027",
-        "title": "Hollywood AI Short Film Awards 2027",
-        "url": "https://filmfreeway.com/HollywoodAIShortFilmAwards",
-        "category": "video-generation",
-        "deadline": "2027-01-10T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2027-01-11; exact closing hour and timezone not published",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "bisff-busan-ai-short-film-2027",
-        "title": "Busan International Short Film Festival 2027 — AI Competition",
-        "url": "https://www.bisff.org/eng/page/?pid=recruitment01",
-        "category": "video-generation",
-        "deadline": "2027-01-10T15:00:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "11 January 2027; hour unpublished. Tracker closes at start of 11 January KST; submit by 10 January.",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "aitube-holiday-product-ad-2026",
-        "title": "AITube — Holiday Ad for a New Product",
-        "url": "https://aitube.app/prompt-battles/92dc1571-f793-4703-9ac4-c4fefaea217f",
-        "category": "video-generation",
-        "deadline": "2027-01-06T00:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "6 January 2027 (UTC date; exact closing hour not published)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "iaplay-panama-2027",
-        "title": "IA Play International Film Festival — Panama 2027",
-        "url": "https://filmfreeway.com/IAPlayInternationalFilmFestivalPANAMA",
-        "category": "video-generation",
-        "deadline": "2027-08-31T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "2027-09-01; exact closing hour and timezone not published",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "siadaff-seoul-ai-advertising-2027",
-        "title": "SIADAFF — Seoul International AI Advertising Video Festival",
-        "url": "https://filmfreeway.com/SeoulInternationalAdvertisingFilmFestival",
-        "category": "video-generation",
-        "deadline": "2027-01-07T14:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "7 January 2027, 11:59 PM KST (8:29 PM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "internet-archive-public-domain-film-2027",
-        "title": "Internet Archive Public Domain Film Contest 2027",
-        "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
-        "category": "video-generation",
-        "deadline": "2027-01-08T07:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "7 January 2027, 11:59 PM PST (8 January, 1:29 PM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "metamorph-tapnow-spring-2027",
-        "title": "MetaMorph × TapNow — Spring 2027",
-        "url": "https://filmfreeway.com/MetaMorphxTapNow",
-        "category": "video-generation",
-        "deadline": "2027-03-14T10:00:00Z",
-        "deadlineIsConservativeCutoff": true,
-        "deadlineLabel": "15 March 2027, exact time and zone unconfirmed",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "aion-digital-art-prize-2027",
-        "title": "2nd Aion Digital Art Prize 2026–2027",
-        "url": "https://www.aionlabo.com/en/blank-2",
-        "category": "video-generation",
-        "deadline": "2027-03-01T23:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "1 March 2027, 23:59 GMT (2 March, 5:29 AM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "rain-ai-film-festival-2027",
-        "title": "+RAIN Film Festival 2027 — International Competition",
-        "url": "https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027",
-        "category": "video-generation",
-        "deadline": "2027-02-15T22:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "15 February 2027, 11:59 PM GMT+1 (16 February 4:29 AM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "omni-tokyo-ai-film-festival-2027",
-        "title": "OMNI AI Film Festival Tokyo 2027",
-        "url": "https://www.omnitokyo.com/2027/",
-        "category": "video-generation",
-        "deadline": "2027-01-01T07:59:59Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "1 January 2027, 4:59:59 PM JST (1:29:59 PM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "story-league-ai-trailer-season-0-2027",
-        "title": "STORY LEAGUE Season 0 — AI Video Trailer",
-        "url": "https://storyleague.co.kr/",
-        "category": "video-generation",
-        "deadline": "2027-01-30T14:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "30 January 2027, 11:59 PM KST (8:29 PM IST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "soundboost-video-awards-2026",
-        "title": "SoundBoost Video Awards 2026",
-        "url": "https://mastering.soundboost.ai/awards/2026",
-        "category": "video-generation",
-        "deadline": "2027-01-16T04:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "15 January 2027, end of day US Eastern (16 January, 10:29 AM IST; minute-level conversion)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "genhacks-2026",
-        "title": "GenHacks",
-        "url": "https://genhacks-open.devpost.com/",
-        "category": "coding",
-        "deadline": "2026-12-26T22:00:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "27 December 2026, 3:30 AM IST (26 December, 5:00 PM Eastern)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
-      },
-      {
-        "id": "pollo-christmas-2026",
-        "title": "Pollo AI Christmas Video Challenge",
-        "url": "https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026",
-        "category": "video-generation",
-        "deadline": "2026-12-25T14:59:00Z",
-        "deadlineIsConservativeCutoff": false,
-        "deadlineLabel": "25 December 2026, 8:29 PM IST (11:59 PM JST)",
-        "outcome": "Below $5,000 minimum",
-        "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        "deadlineLabel": "21 December 2026, 10:29 AM IST (04:59 UTC, revised deadline)",
+        "outcome": "Entry closed",
+        "reason": "The entry deadline passed after the previous website update."
       }
     ],
     "videoResearch": {
-      "findings": 42,
-      "summary": "Expanded review across film-award directories, AI video platforms, social announcements and partner campaigns. Added Flick, Topview and Runway advertising, checked Genesis.exe as an announced January opportunity with dates pending, and applied the universal US$5,000 cash-pool minimum."
+      "findings": 18,
+      "summary": "Reverified prior AI film and video entries, added Lumos, PAIFF, JaduQuest and the separately funded Chroma behind-the-scenes division. Checked publisher rules and indexed promotional disclosures; marked conflicting or missing geography."
     }
   },
   "updateHistory": [
@@ -32780,6 +32440,1189 @@
       "videoResearch": {
         "findings": 10,
         "summary": "Cascade Greenlight extended to January. NEW: Dobogó AI Series Awards, Le Général AdArena, AIMMOVIE, AI International Film Festival and BACH. Checked cash-only awards, tool rules and deadlines; unresolved Indian eligibility remains clearly marked."
+      }
+    },
+    {
+      "checkedAt": "2026-12-19T23:49:57.517374+00:00",
+      "reviewDate": "2026-12-20",
+      "summary": "44 listed events: 11 coding, 12 game development, 3 other and 18 video competitions. 24 India-confirmed; 20 with Indian eligibility unconfirmed. 16 newly listed; 31 previous listings no longer on the board. 44 documented review findings across 84 source entries. Counts change as deadlines pass.",
+      "qualifiedCount": 24,
+      "listedCount": 44,
+      "eligibilityUnconfirmedCount": 20,
+      "newlyListedCount": 16,
+      "candidatesReviewed": 44,
+      "closedPreviousCount": 31,
+      "categoryCounts": {
+        "video-generation": 18,
+        "coding": 11,
+        "game-development": 12,
+        "other": 3
+      },
+      "method": "Targeted searches, directories and direct organizer rules, including linked guides and award agreements. AI permission, actual cash of at least US$5,000 across every category and open entry dates are checked separately. Indian eligibility is confirmed or explicitly labelled unconfirmed, as requested. Unresolved AI or cash evidence and known India exclusions remain off the board. Funding listings require a documented monetary fund size or award amount of US$5,000 or more. The public funding panel excludes unquantified offers; research data retains them.",
+      "sourceCoverage": [
+        {
+          "url": "https://playground.google/end-of-year-best-contest",
+          "name": "playground.google",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://aif.runway.com/submit/gaming",
+          "name": "aif.runway.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://aif.runway.com/",
+          "name": "aif.runway.com",
+          "notes": "Festival overview and distinct disciplines"
+        },
+        {
+          "url": "https://aif.runway.com/terms",
+          "name": "aif.runway.com",
+          "notes": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI-generated assets, mechanics or narrative in an original game."
+        },
+        {
+          "url": "https://aif.runway.com/submit/advertising",
+          "name": "aif.runway.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://aif.runway.com/submit/design",
+          "name": "aif.runway.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://aif.runway.com/submit/fashion",
+          "name": "aif.runway.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://www.moddb.com/company/brigada-games/jobs/paid-modding-contest-gameplay-cosmetics-humor",
+          "name": "www.moddb.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://mods.quarantinezone.tech/docs/license",
+          "name": "mods.quarantinezone.tech",
+          "notes": "Creator Kit license, rights-cleared AI output"
+        },
+        {
+          "url": "https://www.moddb.com/company/modio/news/quarantine-zones-first-mod-contest-5000-usd-cash-prize",
+          "name": "www.moddb.com",
+          "notes": "mod.io co-organizer cash announcement"
+        },
+        {
+          "url": "https://mod.io/g/quarantine-zone/r/quarantine-zone-modding-contest-terms-conditions",
+          "name": "mod.io",
+          "notes": "$5,000 cash. 28 December 2026, 11:59 PM CET (29 December, 4:29 AM IST). The official Creator Kit EULA addresses AI output and requires rights to use it. The contest announcement requires originality and clear rights; specific AI coding-assistant limits were not published in the readable announcement."
+        },
+        {
+          "url": "https://www.farming-simulator.com/newsArticle.php?news_id=697",
+          "name": "www.farming-simulator.com",
+          "notes": "Official November submission update and rules reconfirm January 15 and scoped AI use. The live prize section still links the same four original graphics transcribed and visually checked on 2 December (€21,250 cash). The images could not be rendered again in the text reader; cash breakdown is carried forward from the prior visual check. India eligibility remains unconfirmed."
+        },
+        {
+          "url": "https://farming-simulator.com/newsArticle.php?news_id=694",
+          "name": "farming-simulator.com",
+          "notes": "Organizer rules, submission window and permitted AI assistance."
+        },
+        {
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "name": "www.ecb.europa.eu",
+          "notes": "ECB conversion rates, 27 November 2026"
+        },
+        {
+          "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b84386c0.jpg",
+          "name": "www.farming-simulator.com",
+          "notes": "Official Best Mod prize graphic"
+        },
+        {
+          "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b8435299.jpg",
+          "name": "www.farming-simulator.com",
+          "notes": "Official Best Map prize graphic"
+        },
+        {
+          "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b8433029.jpg",
+          "name": "www.farming-simulator.com",
+          "notes": "Official Best Crossplay prize graphic"
+        },
+        {
+          "url": "https://www.farming-simulator.com/cms/uploads/news_6a699b8430e35.jpg",
+          "name": "www.farming-simulator.com",
+          "notes": "Official Volvo prize graphic"
+        },
+        {
+          "url": "https://flick.art/festival",
+          "name": "flick.art",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://www.teapawt.org/flickartHQ/status/2124963663287300505",
+          "name": "www.teapawt.org",
+          "notes": "Organizer announcement reproduced from @flickartHQ, prize tiers and extension"
+        },
+        {
+          "url": "https://aifilmcontests.com/topics/flick-ai-film-festival-2027",
+          "name": "aifilmcontests.com",
+          "notes": "Detailed published rules summary; cash breakdown, eligibility and closing time"
+        },
+        {
+          "url": "https://offmedian.com/kol/flickarthq",
+          "name": "offmedian.com",
+          "notes": "Organizer’s separate extension announcement, February 2027 premiere"
+        },
+        {
+          "url": "https://flick.art/festival/rules",
+          "name": "flick.art",
+          "notes": "$27,500 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Use AI creatively in production or post-production. Flick and other tools are accepted according to the reproduced rules; disclose tools and workflow."
+        },
+        {
+          "url": "https://www.topview.ai/activity/topview-happywan-challenge",
+          "name": "www.topview.ai",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VRU3QxM1prs",
+          "name": "www.youtube.com",
+          "notes": "Official TopviewAI launch video confirming cash and contest timeframe"
+        },
+        {
+          "url": "https://www.onlinevideocontests.com/post/topview-happywan-video-challenge-2027",
+          "name": "www.onlinevideocontests.com",
+          "notes": "Deadline and submission workflow"
+        },
+        {
+          "url": "https://www.topview.ai/privacy-policy",
+          "name": "www.topview.ai",
+          "notes": "Official Singapore company registration"
+        },
+        {
+          "url": "https://teapawt.org/TopviewAIhq/status/2133817144475549992",
+          "name": "teapawt.org",
+          "notes": "Organizer announces partner showcase; mixed additional prize value excluded"
+        },
+        {
+          "url": "https://platform.uno/blog/uno-tank-5000-usd-in-prizes-and-topped-up-ai-credits-to-build-your-dream-app/",
+          "name": "platform.uno",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://machineage.devpost.com/",
+          "name": "machineage.devpost.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://machineage.devpost.com/rules",
+          "name": "machineage.devpost.com",
+          "notes": "$10,000 cash. 31 March 2027 (closing hour unconfirmed). Use AI meaningfully in the project; existing models, APIs and open-source tools are permitted."
+        },
+        {
+          "url": "https://ultra-fast-buildathon.fireworks.ai/",
+          "name": "ultra-fast-buildathon.fireworks.ai",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://ultra-fast-buildathon.fireworks.ai/prize",
+          "name": "ultra-fast-buildathon.fireworks.ai",
+          "notes": "Official $90,000 podium breakdown"
+        },
+        {
+          "url": "https://www.xitter.gq/sophiamyang/status/2131027609676832806",
+          "name": "www.xitter.gq",
+          "notes": "Fireworks employee launch post describes cash prize"
+        },
+        {
+          "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
+          "name": "ultra-fast-buildathon.fireworks.ai",
+          "notes": "$90,000 project awards cash. 21 December 2026, 10:29 AM IST (04:59 UTC, revised deadline). Connect your coding agent to Nexus and disclose meaningful use. Demo video must have a human speaker; AI voiceover is forbidden."
+        },
+        {
+          "url": "https://www.petfinder.my/AIFurGood",
+          "name": "www.petfinder.my",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
+          "name": "www.kaggle.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://devgrantsdaily.com/items/2026-10-23-google-quantum-verifiable-circuit-compilation/",
+          "name": "devgrantsdaily.com",
+          "notes": "Corroborates registration and submission dates"
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+          "name": "www.kaggle.com",
+          "notes": "Organizer entry or announcement."
+        },
+        {
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents",
+          "name": "cloud.google.com",
+          "notes": "Google official announcement, benchmark and free sponsored models"
+        },
+        {
+          "url": "https://iitianvibes.com/blog/deadline-desk/google-kaggle-agent-harness-physical-engineering-last-exam-2027/",
+          "name": "iitianvibes.com",
+          "notes": "Reproduced competition deadline, eligibility and award schedule"
+        },
+        {
+          "url": "https://github.com/google-research/ple",
+          "name": "github.com",
+          "notes": "Official benchmark repository"
+        },
+        {
+          "url": "https://ple-bench.com/competition",
+          "name": "ple-bench.com",
+          "notes": "$400,000 cash. 5 January 2027, 11:59 PM UTC (6 January, 5:29 AM IST). Pair a supported model with an agent harness and benchmark work using the official PLE kit."
+        },
+        {
+          "url": "https://www.nfl.com/news/big-data-bowl-returns-powered-by-aws",
+          "name": "www.nfl.com",
+          "notes": "NFL official release and indexed Kaggle overview reconfirm $100,000 and January 6 deadline. Prior direct Kaggle staff clarification allows accessible, low-cost AI assistants; the specific discussion and full current rules did not render, so the prior policy evidence is retained with geographic uncertainty."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/overview/submission-requirements",
+          "name": "www.kaggle.com",
+          "notes": "Official indexed data and timeline"
+        },
+        {
+          "url": "https://www.sph.com.sg/media-centre/media-releases/sph-media-viu-singapore-and-offset-join-forces-to-connect-ai-creators-with-global-brands-and-regional-audiences-with-the-launch-of-genesis-exe/",
+          "name": "www.sph.com.sg",
+          "notes": "S$10,000 per round is officially announced for a worldwide AI animation call launching in January. Exact first-round application and submission dates are pending."
+        },
+        {
+          "url": "https://www.aetherforgeai.com/en/winter-festival/contest",
+          "name": "www.aetherforgeai.com",
+          "notes": "$40,000 is a maximum contingent on paid registrations; the current pool is blank and awards may be cancelled. No $5,000 minimum established."
+        },
+        {
+          "url": "https://checkpoint-1.devpost.com/",
+          "name": "checkpoint-1.devpost.com",
+          "notes": "The prize descriptions explicitly say no cash and list subscriptions, services, credits and domains despite the platform’s $18,221 cash header."
+        },
+        {
+          "url": "https://itch.io/jam/loadout-ai-game-competition",
+          "name": "itch.io",
+          "notes": "November 6 deadline passed. $5,000 prize is paid in USDC."
+        },
+        {
+          "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
+          "name": "itch.io",
+          "notes": "Top prize is a scholarship, not confirmed direct cash."
+        },
+        {
+          "url": "https://pwr.build/challenge/rules",
+          "name": "pwr.build",
+          "notes": "Official rules announce a $1,000 cash prize, now extended to March 31."
+        },
+        {
+          "url": "https://www.era.ca/games/competition/",
+          "name": "www.era.ca",
+          "notes": "Official page explicitly says all awards are in ERA store credit."
+        },
+        {
+          "url": "https://itch.io/jam/bezi-jam-16",
+          "name": "itch.io",
+          "notes": "$400 advertised prize pool."
+        },
+        {
+          "url": "https://itch.io/jam/slapjam-ai-5",
+          "name": "itch.io",
+          "notes": "$500 cash pool."
+        },
+        {
+          "url": "https://www.gameloft.com/event/48h-better-play-jam/contest-rules-en.pdf",
+          "name": "www.gameloft.com",
+          "notes": "Registration ended December 16; selected teams build December 25–27."
+        },
+        {
+          "url": "https://gaming.ctribefestival.com/gaming/pitch/pitch-quest/",
+          "name": "gaming.ctribefestival.com",
+          "notes": "Prize pool CAD $5,000 converts below USD $5,000; opens in January."
+        },
+        {
+          "url": "https://forum.playinzoi.com/t/topic/18535",
+          "name": "forum.playinzoi.com",
+          "notes": "Official notice specifies December 6 submission deadline."
+        },
+        {
+          "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+          "name": "itch.io",
+          "notes": "China-based organizer as previously identified."
+        },
+        {
+          "url": "https://itch.io/jam/micro-jam-073",
+          "name": "itch.io",
+          "notes": "$350+ advertised pool."
+        },
+        {
+          "url": "https://hub.machinecinema.ai/competitions",
+          "name": "hub.machinecinema.ai",
+          "notes": "The $6,000 campaign ended December 12."
+        },
+        {
+          "url": "https://punkcanverse.com/competitions/",
+          "name": "punkcanverse.com",
+          "notes": "Maximum cash $4,000, plus credits."
+        },
+        {
+          "url": "https://filmfreeway.com/omni-tokyo",
+          "name": "filmfreeway.com",
+          "notes": "JPY 500,000+ headline does not establish at least US$5,000 cash."
+        },
+        {
+          "url": "https://aiffnz.com/",
+          "name": "aiffnz.com",
+          "notes": "One NZ$5,000 cash grand prize; remaining awards are unquantified or noncash."
+        },
+        {
+          "url": "https://akool.com/aifilmchallenge",
+          "name": "akool.com",
+          "notes": "$115,000 displayed award figures; current page does not identify cash form and December 20 closing hour is unconfirmed."
+        },
+        {
+          "url": "https://zopia.ai/creator-challenge",
+          "name": "zopia.ai",
+          "notes": "Official source confirms December 7 cutoff and five $100 cash awards."
+        },
+        {
+          "url": "https://www.flova.ai/en/activity/short-film-storytelling-challenge/",
+          "name": "www.flova.ai",
+          "notes": "The $10,000 conditional cash competition ended October 17."
+        },
+        {
+          "url": "https://worldaifilmfestival.com/wp-content/uploads/2026/11/Regolamento_WAIFF_Napoli_2027_IT-EN.pdf",
+          "name": "worldaifilmfestival.com",
+          "notes": "Rules describe selections, promotion and festival screening. No qualifying cash award was established."
+        },
+        {
+          "url": "https://www.suto.co.kr/contest/5759",
+          "name": "www.suto.co.kr",
+          "notes": "Korean domestic adult entrants; ₩3.5m cash and credits."
+        },
+        {
+          "url": "https://www.bifu.co/blog/bifu-ai-video-contest-season-1-wrap-up-season-2-launch",
+          "name": "www.bifu.co",
+          "notes": "Announced dollar-equivalent prizes are paid in USDT per previously reviewed detail; no verified fiat award."
+        },
+        {
+          "url": "https://go.pentera.io/hubfs/Pentera%202027%20Big%20Game%20Ad%20Challenge%20-%20Terms%20and%20Conditions.pdf",
+          "name": "go.pentera.io",
+          "notes": "Sponsor terms show noncash goods and promotion, while AdArena lists mixed estimated prize value; no $5,000 fiat pool proven."
+        },
+        {
+          "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "name": "www.piclumen.com",
+          "notes": "$2,250 cash plus credits."
+        },
+        {
+          "url": "https://aistlabs.ai/challenges/ai-hustle",
+          "name": "aistlabs.ai",
+          "notes": "Reward pool consists of 90,000 AISTLabs credits."
+        },
+        {
+          "url": "https://arbiter-hacks-v1.devpost.com/rules",
+          "name": "arbiter-hacks-v1.devpost.com",
+          "notes": "Formal rules list prize tiers as TBD. The platform headline alone cannot establish the actual cash component."
+        },
+        {
+          "url": "https://jams.shippedby.app/ai-game-jams/",
+          "name": "jams.shippedby.app",
+          "notes": "AI game jam directory, followed to original event pages."
+        },
+        {
+          "url": "https://browsergaming.com/jams/",
+          "name": "browsergaming.com",
+          "notes": "Browser and AI game jam directory; live and upcoming windows checked."
+        },
+        {
+          "url": "https://aifilmcontests.com/topics/ai-film-contests-with-cash-prizes-2027",
+          "name": "aifilmcontests.com",
+          "notes": "AI filmmaking directory and cash-payments discovery."
+        },
+        {
+          "url": "https://www.agenthustles.com/answers/ai-video-contests-with-cash-prizes/",
+          "name": "www.agenthustles.com",
+          "notes": "Independent video contest discovery, checked against organizers."
+        },
+        {
+          "url": "https://www.onlinevideocontests.com/",
+          "name": "www.onlinevideocontests.com",
+          "notes": "Video contest directory."
+        },
+        {
+          "url": "https://aicontest.info/kaggle/",
+          "name": "aicontest.info",
+          "notes": "Kaggle competition discovery and open registration leads."
+        },
+        {
+          "url": "https://monkeybuttai.com/challenges/",
+          "name": "monkeybuttai.com",
+          "notes": "AI creator and gaming challenges discovery."
+        },
+        {
+          "url": "https://itch.io/jams",
+          "name": "itch.io",
+          "notes": "Upcoming jam listings checked via searches."
+        },
+        {
+          "url": "https://crazygames.indiehero.io/",
+          "name": "crazygames.indiehero.io",
+          "notes": "Publisher jam platform reviewed for current challenge leads."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions",
+          "name": "www.kaggle.com",
+          "notes": "Kaggle organizer competition listings."
+        },
+        {
+          "url": "https://devpost.com/hackathons",
+          "name": "devpost.com",
+          "notes": "Devpost game and coding challenge listings."
+        }
+      ],
+      "changes": [
+        {
+          "id": "google-playground-year-end-2026",
+          "title": "Google Playground — Year-End Best Games Contest",
+          "url": "https://playground.google/end-of-year-best-contest",
+          "outcome": "New on the board",
+          "reason": "Up to $44,594 cash. 31 December 2026, 11:59 PM PT (1 January, 1:29 PM IST). Use Google Playground’s prompt-based game creation platform to create the game during the contest.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "runway-aif-2027-gaming",
+          "title": "Runway AI Festival 2027 — Gaming Track",
+          "url": "https://aif.runway.com/terms",
+          "outcome": "New on the board",
+          "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI-generated assets, mechanics or narrative in an original game.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "runway-aif-2027-advertising",
+          "title": "Runway AI Festival 2027 — Advertising Track",
+          "url": "https://aif.runway.com/terms",
+          "outcome": "New on the board",
+          "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI during production; speculative ads are not eligible.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "runway-aif-2027-design",
+          "title": "Runway AI Festival 2027 — Design Track",
+          "url": "https://aif.runway.com/terms",
+          "outcome": "New on the board",
+          "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Demonstrate AI use in the design process or final design.",
+          "category": "other",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "runway-aif-2027-fashion",
+          "title": "Runway AI Festival 2027 — Fashion Track",
+          "url": "https://aif.runway.com/terms",
+          "outcome": "New on the board",
+          "reason": "$10,000 cash. 5 April 2027, 11:59:59 AM ET (9:29:59 PM IST). Use AI in the creation of the submitted fashion design or collection.",
+          "category": "other",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "quarantine-zone-modding-contest-2026",
+          "title": "Quarantine Zone: The Last Check — Modding Contest",
+          "url": "https://mod.io/g/quarantine-zone/r/quarantine-zone-modding-contest-terms-conditions",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$5,000 cash. 28 December 2026, 11:59 PM CET (29 December, 4:29 AM IST). The official Creator Kit EULA addresses AI output and requires rights to use it. The contest announcement requires originality and clear rights; specific AI coding-assistant limits were not published in the readable announcement.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "farming-simulator-25-modding-contest-2026",
+          "title": "Farming Simulator 25 Modding Contest 2026–27",
+          "url": "https://www.farming-simulator.com/newsArticle.php?news_id=697",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "Official November submission update and rules reconfirm January 15 and scoped AI use. The live prize section still links the same four original graphics transcribed and visually checked on 2 December (€21,250 cash). The images could not be rendered again in the text reader; cash breakdown is carried forward from the prior visual check. India eligibility remains unconfirmed.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "flick-ai-film-festival-2027",
+          "title": "Flick AI Film Festival 2027",
+          "url": "https://flick.art/festival/rules",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$27,500 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Use AI creatively in production or post-production. Flick and other tools are accepted according to the reproduced rules; disclose tools and workflow.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "topview-happywan-challenge-2027",
+          "title": "Topview HappyWan AI Video Challenge",
+          "url": "https://www.topview.ai/activity/topview-happywan-challenge",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$20,000 cash. 10 January 2027 at 11:59:59 PM UTC (11 January, 5:29:59 AM IST). The announced requirement is a video at least 30 seconds long made using HappyWan on Topview.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "uno-tank-2027",
+          "title": "UNO TANK — Build Your Dream App",
+          "url": "https://platform.uno/blog/uno-tank-5000-usd-in-prizes-and-topped-up-ai-credits-to-build-your-dream-app/",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$5,000 cash. 20 January 2027, 11:59 PM ET (21 January, 10:29 AM IST). Use Uno Platform Studio or its MCPs with an agent such as Codex, Cursor, Claude or GitHub Copilot.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "machine-age-paramam-2027",
+          "title": "MACHINE AGE — Global AI Challenge",
+          "url": "https://machineage.devpost.com/rules",
+          "outcome": "New on the board",
+          "reason": "$10,000 cash. 31 March 2027 (closing hour unconfirmed). Use AI meaningfully in the project; existing models, APIs and open-source tools are permitted.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "fireworks-ultrafast-buildathon-2026",
+          "title": "Fireworks Ultra-fast Buildathon",
+          "url": "https://ultra-fast-buildathon.fireworks.ai/rules",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$90,000 project awards cash. 21 December 2026, 10:29 AM IST (04:59 UTC, revised deadline). Connect your coding agent to Nexus and disclose meaningful use. Demo video must have a human speaker; AI voiceover is forbidden.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "petfinder-ai-fur-good-2027",
+          "title": "PetFinder.my × Kaggle — AI Fur Good",
+          "url": "https://www.petfinder.my/AIFurGood",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$50,000 cash. 21 February 2027, 11:59 PM UTC (22 February, 5:29 AM IST) — entry and team merge. A functional fundraising system must use data science or machine learning; existing, external or synthetic data are permitted.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "google-quantum-circuit-compilation-2027",
+          "title": "Google Quantum AI — Verifiable Quantum Circuit Compilation",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$150,000 cash. 13 January 2027, 11:59 PM UTC (14 January, 5:29 AM IST) — entry deadline. Official overview specifically encourages AI coding agents, classical optimization and automated search using the verifier.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "google-physical-engineering-last-exam-2027",
+          "title": "Google — Agent Harness on Physical-Engineering’s Last Exam",
+          "url": "https://ple-bench.com/competition",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "$400,000 cash. 5 January 2027, 11:59 PM UTC (6 January, 5:29 AM IST). Pair a supported model with an agent harness and benchmark work using the official PLE kit.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "nfl-big-data-bowl-2027",
+          "title": "NFL Big Data Bowl 2027",
+          "url": "https://www.nfl.com/news/big-data-bowl-returns-powered-by-aws",
+          "outcome": "New · India eligibility unconfirmed",
+          "reason": "NFL official release and indexed Kaggle overview reconfirm $100,000 and January 6 deadline. Prior direct Kaggle staff clarification allows accessible, low-cost AI assistants; the specific discussion and full current rules did not render, so the prior policy evidence is retained with geographic uncertainty.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "genesis-exe-2027",
+          "title": "Genesis.exe (SPH Media × Viu × OFFSET)",
+          "url": "https://www.sph.com.sg/media-centre/media-releases/sph-media-viu-singapore-and-offset-join-forces-to-connect-ai-creators-with-global-brands-and-regional-audiences-with-the-launch-of-genesis-exe/",
+          "outcome": "Upcoming — dates pending",
+          "reason": "S$10,000 per round is officially announced for a worldwide AI animation call launching in January. Exact first-round application and submission dates are pending.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "aetherai-winter-festival-2027",
+          "title": "AetherAI Winter Festival",
+          "url": "https://www.aetherforgeai.com/en/winter-festival/contest",
+          "outcome": "Cash pool not confirmed",
+          "reason": "$40,000 is a maximum contingent on paid registrations; the current pool is blank and awards may be cancelled. No $5,000 minimum established.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "checkpoint-1-games-for-good",
+          "title": "Checkpoint 1 — Games for Good",
+          "url": "https://checkpoint-1.devpost.com/",
+          "outcome": "Noncash awards",
+          "reason": "The prize descriptions explicitly say no cash and list subscriptions, services, credits and domains despite the platform’s $18,221 cash header.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "loadout-ai-game-competition",
+          "title": "Loadout AI Game Competition",
+          "url": "https://itch.io/jam/loadout-ai-game-competition",
+          "outcome": "Closed / crypto",
+          "reason": "November 6 deadline passed. $5,000 prize is paid in USDC.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "g4c-student-2027",
+          "title": "Games for Change Student Challenge",
+          "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
+          "outcome": "Prize format",
+          "reason": "Top prize is a scholarship, not confirmed direct cash.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "pwr-global-2027",
+          "title": "PWR Global Build Challenge",
+          "url": "https://pwr.build/challenge/rules",
+          "outcome": "Below $5,000 minimum",
+          "reason": "Official rules announce a $1,000 cash prize, now extended to March 31.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "era-game-design-2027",
+          "title": "ERA Global Game Design Challenge",
+          "url": "https://www.era.ca/games/competition/",
+          "outcome": "Noncash awards",
+          "reason": "Official page explicitly says all awards are in ERA store credit.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "bezi-jam-16",
+          "title": "Bezi Jam 16 — TAP TO PLAY",
+          "url": "https://itch.io/jam/bezi-jam-16",
+          "outcome": "Below $5,000 minimum",
+          "reason": "$400 advertised prize pool.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "slapjam-5",
+          "title": "Slapjam #5",
+          "url": "https://itch.io/jam/slapjam-ai-5",
+          "outcome": "Below $5,000 minimum",
+          "reason": "$500 cash pool.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "gameloft-48h-better-play",
+          "title": "Gameloft 48H Better Play Jam",
+          "url": "https://www.gameloft.com/event/48h-better-play-jam/contest-rules-en.pdf",
+          "outcome": "Registration closed",
+          "reason": "Registration ended December 16; selected teams build December 25–27.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "c-tribe-pitch-quest-2027",
+          "title": "C-Tribe Gaming Pitch Quest",
+          "url": "https://gaming.ctribefestival.com/gaming/pitch/pitch-quest/",
+          "outcome": "Below $5,000 usd minimum",
+          "reason": "Prize pool CAD $5,000 converts below USD $5,000; opens in January.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "inzoi-lua-sprint-2026",
+          "title": "inZOI Script Mod Starter Sprint",
+          "url": "https://forum.playinzoi.com/t/topic/18535",
+          "outcome": "Entry closed",
+          "reason": "Official notice specifies December 6 submission deadline.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "tripo-chapter-zero",
+          "title": "Tripothon Chapter Zero",
+          "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+          "outcome": "Excluded by preference",
+          "reason": "China-based organizer as previously identified.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "micro-jam-073",
+          "title": "Micro Jam 073",
+          "url": "https://itch.io/jam/micro-jam-073",
+          "outcome": "Below $5,000 minimum",
+          "reason": "$350+ advertised pool.",
+          "category": "game-development",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "capcut-machine-cinema-gingerbread",
+          "title": "CapCut × Machine Cinema Wanted: Gingerbread",
+          "url": "https://hub.machinecinema.ai/competitions",
+          "outcome": "Entry closed",
+          "reason": "The $6,000 campaign ended December 12.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "cuddler-ai-short-film-awards",
+          "title": "Cuddler AI Short Film Awards",
+          "url": "https://punkcanverse.com/competitions/",
+          "outcome": "Below $5,000 minimum",
+          "reason": "Maximum cash $4,000, plus credits.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "omni-tokyo-2027",
+          "title": "OMNI TOKYO AI Film Festival",
+          "url": "https://filmfreeway.com/omni-tokyo",
+          "outcome": "Below $5,000 minimum",
+          "reason": "JPY 500,000+ headline does not establish at least US$5,000 cash.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "aiff-new-zealand-2027",
+          "title": "AI Film Festival New Zealand",
+          "url": "https://aiffnz.com/",
+          "outcome": "Below $5,000 usd minimum",
+          "reason": "One NZ$5,000 cash grand prize; remaining awards are unquantified or noncash.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "akool-ai-film-challenge",
+          "title": "AKOOL AI Film Challenge",
+          "url": "https://akool.com/aifilmchallenge",
+          "outcome": "Exact cash and cutoff unconfirmed",
+          "reason": "$115,000 displayed award figures; current page does not identify cash form and December 20 closing hour is unconfirmed.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "zopia-vidu-challenge",
+          "title": "Zopia × Vidu 2nd Creation Challenge",
+          "url": "https://zopia.ai/creator-challenge",
+          "outcome": "Entry closed",
+          "reason": "Official source confirms December 7 cutoff and five $100 cash awards.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "flova-ai-film-storytelling",
+          "title": "Flova AI Short Film Storytelling Challenge",
+          "url": "https://www.flova.ai/en/activity/short-film-storytelling-challenge/",
+          "outcome": "Entry closed",
+          "reason": "The $10,000 conditional cash competition ended October 17.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "napoli-waiff-2027",
+          "title": "Napoli World AI Film Festival",
+          "url": "https://worldaifilmfestival.com/wp-content/uploads/2026/11/Regolamento_WAIFF_Napoli_2027_IT-EN.pdf",
+          "outcome": "Cash unconfirmed",
+          "reason": "Rules describe selections, promotion and festival screening. No qualifying cash award was established.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "beyond-imagination-adobaro",
+          "title": "Beyond Your Imagination AI Short-Form",
+          "url": "https://www.suto.co.kr/contest/5759",
+          "outcome": "Restricted and below minimum",
+          "reason": "Korean domestic adult entrants; ₩3.5m cash and credits.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "bifu-ai-video-s2",
+          "title": "BiFu AI Video Season 2",
+          "url": "https://www.bifu.co/blog/bifu-ai-video-contest-season-1-wrap-up-season-2-launch",
+          "outcome": "Crypto award",
+          "reason": "Announced dollar-equivalent prizes are paid in USDT per previously reviewed detail; no verified fiat award.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "pentera-ai-video",
+          "title": "Pentera Big Game Ad Challenge",
+          "url": "https://go.pentera.io/hubfs/Pentera%202027%20Big%20Game%20Ad%20Challenge%20-%20Terms%20and%20Conditions.pdf",
+          "outcome": "Cash unconfirmed",
+          "reason": "Sponsor terms show noncash goods and promotion, while AdArena lists mixed estimated prize value; no $5,000 fiat pool proven.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "piclumen-happywan-2027",
+          "title": "PicLumen HappyWan Creator Challenge",
+          "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "outcome": "Below minimum",
+          "reason": "$2,250 cash plus credits.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "aistlabs-ai-hustle",
+          "title": "AISTLabs AI Hustle Challenge",
+          "url": "https://aistlabs.ai/challenges/ai-hustle",
+          "outcome": "Noncash awards",
+          "reason": "Reward pool consists of 90,000 AISTLabs credits.",
+          "category": "video-generation",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "arbiter-hacks-v1",
+          "title": "Arbiter Hacks V1",
+          "url": "https://arbiter-hacks-v1.devpost.com/rules",
+          "outcome": "Cash unconfirmed",
+          "reason": "Formal rules list prize tiers as TBD. The platform headline alone cannot establish the actual cash component.",
+          "category": "coding",
+          "checkedAt": "2026-12-19T23:49:57.383182+00:00"
+        },
+        {
+          "id": "indian-pixels-ai-film-festival-2027",
+          "title": "Indian Pixels AI Film Festival 2026–27",
+          "url": "https://www.indianpixels.com/ai-film-festival",
+          "category": "video-generation",
+          "deadline": "2027-01-15T18:29:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "15 January 2027, 11:59 PM IST",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "hack4hack-ai-build-challenge-2027",
+          "title": "AI Build Challenge 2027",
+          "url": "https://hack4hack.com/hackathons/ai-build-challenge-2027-kxtq",
+          "category": "coding",
+          "deadline": "2026-12-30T18:29:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "30 December 2026, 11:59 PM IST (registration and idea deck)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "ai-media-award-2027",
+          "title": "AI Media Award 2027 — international categories",
+          "url": "https://filmfreeway.com/AIMediaAward",
+          "category": "video-generation",
+          "deadline": "2027-09-04T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2027-09-05; confirm the exact closing time",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "lundinstudio-ai-film-festival-2027",
+          "title": "LundinStudio AI Film Festival 2027",
+          "url": "https://filmfreeway.com/AifilmFestival",
+          "category": "video-generation",
+          "deadline": "2027-01-21T12:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "21 January 2027, 11:59 PM AEDT (6:29 PM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "global-ai-music-video-awards-2027",
+          "title": "Global AI Music Video Awards 2027",
+          "url": "https://filmmakers.festhome.com/en/festival/global-ai-music-video-awards",
+          "category": "video-generation",
+          "deadline": "2027-04-29T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "30 April 2027; exact closing hour and timezone not published",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "bach-christmas-on-replay-2026",
+          "title": "BACH Monthly Challenge #02 — Christmas on Replay",
+          "url": "https://www.bach.art/campaign/challenge",
+          "category": "video-generation",
+          "deadline": "2026-12-29T04:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "28 December 2026, 11:59 PM Eastern (29 December, 10:29 AM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "interloop-ai-hackathon-2027",
+          "title": "Interloop AI Hackathon 2027",
+          "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+          "category": "coding",
+          "deadline": "2027-01-09T18:30:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "10 January 2027, 12:00 AM IST (registration closes)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "youcam-muse-music-video-challenge-2026",
+          "title": "YouCam Muse AI Music Video Challenge",
+          "url": "https://youcammuse.ai/en/contest",
+          "category": "video-generation",
+          "deadline": "2027-01-18T04:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "18 January 2027, 9:30 AM IST (12:00 PM Taiwan time)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "ai-international-film-festival-dec-2026",
+          "title": "AI International Film Festival — December entry round",
+          "url": "https://filmfreeway.com/AIinternationalFilmFestival",
+          "category": "video-generation",
+          "deadline": "2026-12-20T10:00:00+00:00",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "21 December 2026, regular cutoff (exact time unconfirmed)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "playcanvas-minit-jam-2026",
+          "title": "PlayCanvas + Minit Jam",
+          "url": "https://forum.playcanvas.com/t/the-playcanvas-minit-jam-is-on/42983",
+          "category": "game-development",
+          "deadline": "2026-12-21T11:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "21 December 2026, 4:30 PM IST (11 AM UTC)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "cut-prize-ai-architecture-film-2027",
+          "title": "CUT Prize 2027 — AI Architecture Films",
+          "url": "https://cutprize.com/",
+          "category": "video-generation",
+          "deadline": "2027-03-30T22:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "Register by 31 March; submit by 16 April 2027. Hours unspecified; tracker uses start of each date in Spain.",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "cannes-film-awards-2027",
+          "title": "Cannes Film Awards 2027 — AI-eligible films",
+          "url": "https://filmfreeway.com/CannesFilmAwards",
+          "category": "video-generation",
+          "deadline": "2027-01-20T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2027-01-21; exact closing hour and timezone not published",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "metamorph-tapnow-winter-2026",
+          "title": "MetaMorph × TapNow — Winter 2026",
+          "url": "https://filmfreeway.com/MetaMorphxTapNow",
+          "category": "video-generation",
+          "deadline": "2026-12-29T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2026-12-30; confirm the exact closing time",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "cosmo-hacks-2026",
+          "title": "Cosmo Hacks 2026",
+          "url": "https://cosmohacks.devpost.com/",
+          "category": "coding",
+          "deadline": "2027-01-18T22:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "18 January 2027, 4 PM CST (19 January, 3:30 AM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "iaplay-madrid-2027",
+          "title": "IA Play International Film Festival — Madrid 2027",
+          "url": "https://filmmakers.festhome.com/f/10535",
+          "category": "video-generation",
+          "deadline": "2027-03-29T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2027-03-30; exact closing hour and timezone not published",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "prompty-awards-2026",
+          "title": "Prompty Awards 2026",
+          "url": "https://promptyawards.com/",
+          "category": "other",
+          "deadline": "2026-12-30T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2026-12-31; exact closing time and timezone not published",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "aitube-holiday-movie-2026",
+          "title": "AITube — A Holiday Movie",
+          "url": "https://aitube.app/prompt-battles/d2404597-2bf8-4d0d-af21-5e7fa3e2ed5a",
+          "category": "video-generation",
+          "deadline": "2027-01-03T00:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "3 January 2027 (UTC date; exact closing hour not published)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "hollywood-ai-short-film-awards-2027",
+          "title": "Hollywood AI Short Film Awards 2027",
+          "url": "https://filmfreeway.com/HollywoodAIShortFilmAwards",
+          "category": "video-generation",
+          "deadline": "2027-01-10T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2027-01-11; exact closing hour and timezone not published",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "bisff-busan-ai-short-film-2027",
+          "title": "Busan International Short Film Festival 2027 — AI Competition",
+          "url": "https://www.bisff.org/eng/page/?pid=recruitment01",
+          "category": "video-generation",
+          "deadline": "2027-01-10T15:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "11 January 2027; hour unpublished. Tracker closes at start of 11 January KST; submit by 10 January.",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "aitube-holiday-product-ad-2026",
+          "title": "AITube — Holiday Ad for a New Product",
+          "url": "https://aitube.app/prompt-battles/92dc1571-f793-4703-9ac4-c4fefaea217f",
+          "category": "video-generation",
+          "deadline": "2027-01-06T00:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "6 January 2027 (UTC date; exact closing hour not published)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "iaplay-panama-2027",
+          "title": "IA Play International Film Festival — Panama 2027",
+          "url": "https://filmfreeway.com/IAPlayInternationalFilmFestivalPANAMA",
+          "category": "video-generation",
+          "deadline": "2027-08-31T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "2027-09-01; exact closing hour and timezone not published",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "siadaff-seoul-ai-advertising-2027",
+          "title": "SIADAFF — Seoul International AI Advertising Video Festival",
+          "url": "https://filmfreeway.com/SeoulInternationalAdvertisingFilmFestival",
+          "category": "video-generation",
+          "deadline": "2027-01-07T14:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "7 January 2027, 11:59 PM KST (8:29 PM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "internet-archive-public-domain-film-2027",
+          "title": "Internet Archive Public Domain Film Contest 2027",
+          "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+          "category": "video-generation",
+          "deadline": "2027-01-08T07:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "7 January 2027, 11:59 PM PST (8 January, 1:29 PM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "metamorph-tapnow-spring-2027",
+          "title": "MetaMorph × TapNow — Spring 2027",
+          "url": "https://filmfreeway.com/MetaMorphxTapNow",
+          "category": "video-generation",
+          "deadline": "2027-03-14T10:00:00Z",
+          "deadlineIsConservativeCutoff": true,
+          "deadlineLabel": "15 March 2027, exact time and zone unconfirmed",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "aion-digital-art-prize-2027",
+          "title": "2nd Aion Digital Art Prize 2026–2027",
+          "url": "https://www.aionlabo.com/en/blank-2",
+          "category": "video-generation",
+          "deadline": "2027-03-01T23:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "1 March 2027, 23:59 GMT (2 March, 5:29 AM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "rain-ai-film-festival-2027",
+          "title": "+RAIN Film Festival 2027 — International Competition",
+          "url": "https://www.upf.edu/en/web/rainfilmfest/convocat%C3%B2ria-2027",
+          "category": "video-generation",
+          "deadline": "2027-02-15T22:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "15 February 2027, 11:59 PM GMT+1 (16 February 4:29 AM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "omni-tokyo-ai-film-festival-2027",
+          "title": "OMNI AI Film Festival Tokyo 2027",
+          "url": "https://www.omnitokyo.com/2027/",
+          "category": "video-generation",
+          "deadline": "2027-01-01T07:59:59Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "1 January 2027, 4:59:59 PM JST (1:29:59 PM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "story-league-ai-trailer-season-0-2027",
+          "title": "STORY LEAGUE Season 0 — AI Video Trailer",
+          "url": "https://storyleague.co.kr/",
+          "category": "video-generation",
+          "deadline": "2027-01-30T14:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "30 January 2027, 11:59 PM KST (8:29 PM IST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "soundboost-video-awards-2026",
+          "title": "SoundBoost Video Awards 2026",
+          "url": "https://mastering.soundboost.ai/awards/2026",
+          "category": "video-generation",
+          "deadline": "2027-01-16T04:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "15 January 2027, end of day US Eastern (16 January, 10:29 AM IST; minute-level conversion)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "genhacks-2026",
+          "title": "GenHacks",
+          "url": "https://genhacks-open.devpost.com/",
+          "category": "coding",
+          "deadline": "2026-12-26T22:00:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "27 December 2026, 3:30 AM IST (26 December, 5:00 PM Eastern)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        },
+        {
+          "id": "pollo-christmas-2026",
+          "title": "Pollo AI Christmas Video Challenge",
+          "url": "https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026",
+          "category": "video-generation",
+          "deadline": "2026-12-25T14:59:00Z",
+          "deadlineIsConservativeCutoff": false,
+          "deadlineLabel": "25 December 2026, 8:29 PM IST (11:59 PM JST)",
+          "outcome": "Below $5,000 minimum",
+          "reason": "The reviewed cash pool is below the new US$5,000 minimum."
+        }
+      ],
+      "videoResearch": {
+        "findings": 42,
+        "summary": "Expanded review across film-award directories, AI video platforms, social announcements and partner campaigns. Added Flick, Topview and Runway advertising, checked Genesis.exe as an announced January opportunity with dates pending, and applied the universal US$5,000 cash-pool minimum."
       }
     }
   ]
