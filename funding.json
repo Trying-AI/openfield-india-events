@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T14:41:54.596632+00:00",
+  "checkedAt": "2026-12-23T23:40:58.619306+00:00",
   "policy": "Funding is separate from cash-prize competitions. Unknown AI policy and India eligibility are labelled. Known geographic or AI exclusions are shown only in restricted research. No China-based tournaments are recommended. Funding amounts are not cash prize pools. Display funding only when a published monetary programme/fund size or award maximum is at least US$5,000. Negotiated or unquantified amounts are retained in the research data.",
   "opportunities": [
     {
@@ -929,8 +929,8 @@
       "id": "funding-players-beacon-january-2027",
       "title": "Players Beacon — January funding cycle",
       "url": "https://playersbeacon.com/indiemand/",
-      "bucket": "active",
-      "status": "open",
+      "bucket": "watch",
+      "status": "closed",
       "fundingType": "Membership-funded game development award",
       "amountSummary": "Variable funding; no fixed minimum confirmed",
       "amountText": "Cash funding allocated from membership revenue to the top-ranked featured project. Current January amount is unpublished.",
@@ -944,17 +944,19 @@
         "No application or feature fees. No equity, game ownership, publishing rights or revenue share taken.",
         "Selected games are featured for community rankings; the highest-ranked game receives the available award."
       ],
-      "notes": "January cycle advertises five featured spots. Award amount and India/AI eligibility require confirmation.",
+      "notes": "January entry closed. Watch for a future cycle with a qualifying published funding amount.",
       "sources": [
         {
           "url": "https://playersbeacon.com/indiemand/",
           "note": "Official January application window, funding model, free entry and project requirements."
         }
       ],
-      "reviewedAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshAttemptAt": "2026-12-19T23:01:53.698055+00:00",
+      "reviewedAt": "2026-12-23T23:40:58.619306+00:00",
+      "refreshAttemptAt": "2026-12-23T23:40:58.619306+00:00",
       "verificationLevel": "primary-page",
-      "excludedByPreference": false
+      "excludedByPreference": false,
+      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
+      "refreshNote": "The official program page still specifies December 22 for the January cycle; that deadline has passed. No guaranteed minimum membership-funded amount is published."
     }
   ]
 }
