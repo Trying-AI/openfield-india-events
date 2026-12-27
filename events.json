@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:11:14.530489+00:00",
+  "updatedAt": "2026-12-27T19:43:41.383213+00:00",
   "events": [
     {
       "id": "quarantine-zone-modding-contest-2026",
@@ -302,7 +302,7 @@
         "Any AI tool"
       ],
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "AI required",
@@ -323,17 +323,17 @@
         }
       },
       "cashPrize": {
-        "amount": 105000,
+        "amount": 100000,
         "currency": "USD",
-        "usdAmount": 105000,
-        "display": "$105,000",
-        "note": "USD 50,000 + 30,000 + 20,000, plus five discretionary USD 1,000 runner-up awards. Revenue share excluded.",
+        "usdAmount": 100000,
+        "display": "US$100,000 plus discretionary awards",
+        "note": "$50,000, $30,000 and $20,000 in main prizes for series with at least 40 episodes. Up to five discretionary $1,000 awards for eligible series of at least 20 episodes are separate.",
         "noteShort": "Main + discretionary runner-up awards"
       },
       "prizeEvidence": {
         "url": "https://reelflix.app/competition",
-        "kind": "summary",
-        "quote": "Rules itemize $105,000 and specify payment in US dollars."
+        "quote": "$50,000, $30,000 and $20,000 in main prizes for series with at least 40 episodes. Up to five discretionary $1,000 awards for eligible series of at least 20 episodes are separate.",
+        "kind": "summary"
       },
       "conditions": [
         "18+; up to three series; portrait 720p+, roughly 90 seconds per episode, English or subtitles.",
@@ -341,20 +341,21 @@
         "Awards may be reduced for insufficient qualifying entries. Confirm closing time."
       ],
       "research": {
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "reviewScope": "Organizer announcement and published evidence",
         "origin": "8 December 2026 IST video expansion",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
-        "reviewNotes": "FAQ confirms $100,000 in main cash awards plus five $1,000 awards, 20 episodes for runner-up awards and 40 for the top three; AI-generated visuals, worldwide, December 31 date only.",
+        "reviewNotes": "The official rules guarantee the three main prizes and give ReelFlix discretion over the five $1,000 runner-up awards. Ranked using $100,000. December 31 remains the advertised entry date.",
         "sourceNotes": [
           {
             "url": "https://reelflix.app/competition",
-            "summary": "FAQ confirms $100,000 in main cash awards plus five $1,000 awards, 20 episodes for runner-up awards and 40 for the top three; AI-generated visuals, worldwide, December 31 date only."
+            "summary": "The official rules guarantee the three main prizes and give ReelFlix discretion over the five $1,000 runner-up awards. Ranked using $100,000. December 31 remains the advertised entry date."
           }
-        ]
+        ],
+        "cashText": "$50,000, $30,000 and $20,000 in main prizes for series with at least 40 episodes. Up to five discretionary $1,000 awards for eligible series of at least 20 episodes are separate."
       },
       "extraSources": [
         {
@@ -473,7 +474,7 @@
         "AI-assisted production",
         "Global"
       ],
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "conditions": [
         "First standalone single is free; one LP pass costs USD 10 and an unlimited pass costs USD 20.",
         "Submit MP3 music and hold relevant rights. Groups use one authorized account holder.",
@@ -490,7 +491,7 @@
         }
       ],
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "qualified",
         "origin": "6 December 2026 IST targeted primary-source refresh",
         "deadlineText": "1 January 2027, 5:29 AM IST (31 December 2026, 23:59 UTC)",
@@ -498,13 +499,13 @@
         "sourceNotes": [
           {
             "url": "https://nextsoundawards.com/competition-rules",
-            "summary": "Ten $1,000 cash awards, extended deadline December 31 at 23:59 UTC, at least one AI tool required and disclosed."
+            "summary": "Official rules reconfirm December 31 at 23:59 UTC, a $10,000 cash pool distributed across eligible categories, and the required use of an AI tool."
           }
         ],
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "Ten $1,000 cash awards, extended deadline December 31 at 23:59 UTC, at least one AI tool required and disclosed.",
+        "reviewNotes": "Official rules reconfirm December 31 at 23:59 UTC, a $10,000 cash pool distributed across eligible categories, and the required use of an AI tool.",
         "refreshSources": [
           {
             "url": "https://nextsoundawards.com/"
@@ -513,7 +514,7 @@
             "url": "https://nextsoundawards.com/competition-rules"
           }
         ],
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete"
       },
       "summary": "Enter original or appropriately licensed music made with at least one AI tool, across four musical categories and overall awards.",
@@ -569,7 +570,7 @@
       "teamSize": "Individual or collaboration; all contributors 18+",
       "entryFee": "No contest fee stated; Nexus account and Skyrim Special Edition access needed",
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "researchLead": false,
       "reviewReason": "Official rules rechecked for international adult entry, narrow AI assistance permission, £10,000 cash/cash-choice and December 31 deadline. Prior November 27 FX date preserved.",
       "aiPolicy": {
@@ -626,14 +627,14 @@
         }
       ],
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "qualified",
         "origin": "6 December 2026 IST official game-listing refresh",
         "deadlineText": "31December2026 23:59UTC",
         "sourceNotes": [
           {
             "url": "https://help.nexusmods.com/article/178-skyrim-modathon-2026-terms-and-conditions",
-            "summary": "Terms confirm December 31 deadline and £10,000 cash/cash-choice awards; section 3.6 permits AI-powered assistance but prohibits any generative-AI content or assets in submitted mods."
+            "summary": "Official terms confirm December 31 UTC and £10,000 in cash or cash-choice awards. AI assistance is permitted; generative outputs may not appear in the entry."
           }
         ],
         "refreshAttemptAt": "2026-12-06T01:14:09Z",
@@ -643,14 +644,14 @@
             "url": "https://help.nexusmods.com/article/178-skyrim-modathon-2026-terms-and-conditions"
           }
         ],
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "reviewNotes": "Terms confirm December 31 deadline and £10,000 cash/cash-choice awards; section 3.6 permits AI-powered assistance but prohibits any generative-AI content or assets in submitted mods.",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "reviewNotes": "Official terms confirm December 31 UTC and £10,000 in cash or cash-choice awards. AI assistance is permitted; generative outputs may not appear in the entry.",
         "reviewScope": "Organizer announcement and published evidence",
         "sheetRow": 83,
         "refreshStatus": "complete",
         "previousVerifiedAt": "2026-12-01T21:36:55Z",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00"
       },
       "tags": [
         "Game modding",
@@ -677,7 +678,7 @@
       "teamSize": "Solo or teams; all 18+",
       "entryFee": "Free; game/software access needed",
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "AI assistance only; generated entry content banned",
@@ -732,12 +733,12 @@
             "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions"
           }
         ],
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "origin": "6 December 2026 IST official game-listing refresh",
         "status": "qualified",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "reviewNotes": "Terms confirm December 31 deadline and £9,800 mod-specific portion of £10,000 overall pool. AI assistance is allowed, generated mod content/assets are forbidden; separate £200 photo award excluded.",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "reviewNotes": "Official terms confirm December 31 UTC and distinct cash or cash-choice mod and screenshot awards. AI assistance is permitted; generative outputs may not appear in the entry.",
         "reviewScope": "Organizer announcement and published evidence",
         "sheetRow": 82,
         "refreshStatus": "complete",
@@ -745,10 +746,10 @@
         "sourceNotes": [
           {
             "url": "https://help.nexusmods.com/article/179-cyberpunk-modathon-2026-terms-and-conditions",
-            "summary": "Terms confirm December 31 deadline and £9,800 mod-specific portion of £10,000 overall pool. AI assistance is allowed, generated mod content/assets are forbidden; separate £200 photo award excluded."
+            "summary": "Official terms confirm December 31 UTC and distinct cash or cash-choice mod and screenshot awards. AI assistance is permitted; generative outputs may not appear in the entry."
           }
         ],
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00"
       },
       "reviewReason": "Official rules rechecked for international adult entry, narrow AI assistance permission, £9,800 mod cash excluding £200 screenshots, and December 31 deadline. Ninety-day winning-mod availability remains required. Prior November 27 FX date preserved."
     },
@@ -976,7 +977,7 @@
       "entryFee": "No jam fee stated",
       "verificationStatus": "pending",
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "researchLead": false,
       "reviewReason": "Current official jam page rechecked: $10,000 cash, January 4 cutoff and Meshy-generated assets explicitly eligible alongside main prizes. India payout eligibility remains unknown. Cash '$' is interpreted as USD from page context; caveat retained and noncash $10,000 excluded.",
       "aiPolicy": {
@@ -1015,7 +1016,8 @@
       "conditions": [
         "Create and publish through The Sandbox Studio using original or approved IP.",
         "Submit before cutoff; no updates afterward. Each game wins at most one cash prize.",
-        "Check cash denomination and India payout eligibility with the organizer."
+        "Check cash denomination and India payout eligibility with the organizer.",
+        "The current jam timeline gives January 21 for winner announcements. The rules text still shows January 14; watch the organizer channel for the result."
       ],
       "extraSources": [
         {
@@ -1024,8 +1026,8 @@
         }
       ],
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "eligibility-unconfirmed",
         "origin": "6 December 2026 IST official game-listing refresh",
         "sheetRow": 52,
@@ -1034,22 +1036,22 @@
         "sourceNotes": [
           {
             "url": "https://itch.io/jam/thesandbox-steal-a-game-jam",
-            "summary": "Organizer confirms January 4 deadline at 15:00 UTC, $10,000 cash excluding additional marketing and credit rewards, and Meshy/AI-assisted Studio workflow. Prize geography remains unclear."
+            "summary": "The official submission date remains January 4 at 15:00 UTC. The live timeline has January 21 for winners. Cash subtotal remains $10,000, with currency inferred from organizer context."
           }
         ],
         "refreshNote": "Current official jam page rechecked: $10,000 cash, January 4 cutoff and Meshy-generated assets explicitly eligible alongside main prizes. India payout eligibility remains unknown. Cash '$' is interpreted as USD from page context; caveat retained and noncash $10,000 excluded.",
         "refreshStatus": "complete",
         "previousVerifiedAt": "2026-12-01T21:36:55Z",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshAttemptAt": "2026-12-06T01:14:09Z",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "Organizer confirms January 4 deadline at 15:00 UTC, $10,000 cash excluding additional marketing and credit rewards, and Meshy/AI-assisted Studio workflow. Prize geography remains unclear.",
+        "reviewNotes": "The official submission date remains January 4 at 15:00 UTC. The live timeline has January 21 for winners. Cash subtotal remains $10,000, with currency inferred from organizer context.",
         "refreshSources": [
           {
             "url": "https://itch.io/jam/thesandbox-steal-a-game-jam"
           }
         ],
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00"
       },
       "tags": [
         "The Sandbox",
@@ -2008,7 +2010,7 @@
         "Browser games"
       ],
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "At least one AI tool required",
@@ -2053,7 +2055,7 @@
       "mode": "online",
       "location": "Online · India eligible",
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "qualified",
         "origin": "6 December 2026 IST official game-listing refresh",
         "deadlineText": "8 January 2027, 1:15 PM IST",
@@ -2061,8 +2063,8 @@
         "cashText": "Five separate game-genre cash pools, each $2,000 first + $1,000 second + $500 third. Counted once for the entire Game Division. Excludes the $20,500 mixed-value headline, Meshy Game of the Year trip, subscriptions, internships and unspecified additional benefits.",
         "sourceNotes": [
           {
-            "url": "https://chromaawards.com/prizes",
-            "summary": "Five game genres list $3,500 each; $17,500 verified cash, other sponsor and travel awards excluded. Terms confirm at least one AI tool and January 7 at 11:45 PM PT."
+            "url": "https://chromaawards.com/terms",
+            "summary": "Organizer rules reconfirm the track cash schedule and January 7 at 11:45 PM Pacific. Partner credits are separate."
           }
         ],
         "refreshAttemptAt": "2026-12-06T01:14:09Z",
@@ -2087,14 +2089,14 @@
             "url": "https://chromaawards.com/prizes/game-puzzle-strategy"
           }
         ],
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "reviewNotes": "Five game genres list $3,500 each; $17,500 verified cash, other sponsor and travel awards excluded. Terms confirm at least one AI tool and January 7 at 11:45 PM PT.",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "reviewNotes": "Organizer rules reconfirm the track cash schedule and January 7 at 11:45 PM Pacific. Partner credits are separate.",
         "reviewScope": "Organizer announcement and published evidence",
         "sheetRow": 47,
         "refreshStatus": "complete",
         "previousVerifiedAt": "2026-12-01T21:36:55Z",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00"
       },
       "rulesUrl": "https://chromaawards.com/terms",
       "extraSources": [
@@ -2148,7 +2150,7 @@
         "Micro-drama"
       ],
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "At least one AI tool required",
@@ -2192,12 +2194,12 @@
       "mode": "online",
       "location": "Online · India eligible",
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "qualified",
         "origin": "8 December 2026 IST complete Chroma video-category verification",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
         "deadlineText": "7 January 2027, 11:45 PM Pacific = 8 January 2027, 1:15 PM IST.",
@@ -2427,11 +2429,11 @@
         ],
         "sourceNotes": [
           {
-            "url": "https://chromaawards.com/prizes",
-            "summary": "Film, ad and music-video category awards rechecked against current official prize list; $88,000 cash across those categories, excluding special and travel awards. Terms confirm at least one AI tool and January 7 at 11:45 PM PT."
+            "url": "https://chromaawards.com/terms",
+            "summary": "Organizer rules reconfirm the track cash schedule and January 7 at 11:45 PM Pacific. Partner credits are separate."
           }
         ],
-        "reviewNotes": "Film, ad and music-video category awards rechecked against current official prize list; $88,000 cash across those categories, excluding special and travel awards. Terms confirm at least one AI tool and January 7 at 11:45 PM PT."
+        "reviewNotes": "Organizer rules reconfirm the track cash schedule and January 7 at 11:45 PM Pacific. Partner credits are separate."
       },
       "reviewReason": "All 23 video-category cash schedules and the governing terms verified on 8 December 2026 IST; merged into one video listing."
     },
@@ -2511,22 +2513,118 @@
         "status": "qualified",
         "cashText": "Four behind-the-scenes categories each award $2,000 + $1,000 + $500 in cash. Separate named CapCut award and any travel/tools prizes are excluded.",
         "deadlineText": "8 January 2027, 1:15 PM IST (7 January, 11:45 PM PT)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$14,000 dedicated category cash cash. 8 January 2027, 1:15 PM IST (7 January, 11:45 PM PT). Official rules require an AI tool in the submitted creative work and documentation of the workflow.",
+        "reviewNotes": "Organizer rules reconfirm the track cash schedule and January 7 at 11:45 PM Pacific. Partner credits are separate.",
         "sourceNotes": [
           {
             "url": "https://chromaawards.com/terms",
-            "summary": "$14,000 dedicated category cash cash. 8 January 2027, 1:15 PM IST (7 January, 11:45 PM PT). Official rules require an AI tool in the submitted creative work and documentation of the workflow."
+            "summary": "Organizer rules reconfirm the track cash schedule and January 7 at 11:45 PM Pacific. Partner credits are separate."
           }
         ]
       },
       "organizerCountry": "US",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
+    },
+    {
+      "id": "deepx-npu-physical-ai-challenge-2027",
+      "title": "DEEPX NPU Physical AI Challenge 2027",
+      "organizer": "DEEPX / Korea AI Semiconductor Fabless Industry Association / Seoul National University",
+      "category": "coding",
+      "url": "https://challenge.deepx.ai/2027/en/",
+      "rulesUrl": "https://challenge.deepx.ai/2027/en/about/",
+      "summary": "Propose and build an on-device AI application for a DEEPX NPU and Raspberry Pi. Choose computer vision or a language or vision-language model.",
+      "startsAt": null,
+      "deadline": null,
+      "registrationDeadline": "2027-01-08T09:00:00Z",
+      "deadlineLabel": "Apply by 8 January 2027, 6 PM KST (2:30 PM IST)",
+      "deadlineEvidence": {
+        "url": "https://challenge.deepx.ai/2027/en/about/",
+        "quote": "Apply by 8 January 2027, 6 PM KST (2:30 PM IST)",
+        "kind": "summary"
+      },
+      "mode": "hybrid",
+      "format": "Hybrid",
+      "location": "Online application and build; top-eight final in South Korea",
+      "teamSize": "Solo or up to five",
+      "entryFee": "No application fee stated.",
+      "tags": [
+        "Physical AI",
+        "University",
+        "Edge AI"
+      ],
+      "conditions": [
+        "Apply online with a project proposal. Sign the required forms and give delivery details for the kit.",
+        "50 or more teams are selected to build. The top eight pitch and demonstrate on site in South Korea on March 18. Confirm travel arrangements if selected.",
+        "The rules do not list India-specific tax or cash transfer procedures."
+      ],
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "On-device AI required",
+        "detail": "Build a working AI application and document on-device model performance. The official tracks cover vision, language and vision-language models.",
+        "evidence": {
+          "url": "https://challenge.deepx.ai/2027/en/about/",
+          "quote": "Build a working AI application and document on-device model performance. The official tracks cover vision, language and vision-language models.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "The English organizer guide explicitly accepts students from universities worldwide, including students on leave and students about to graduate.",
+        "evidence": {
+          "url": "https://challenge.deepx.ai/2027/en/about/",
+          "quote": "The English organizer guide explicitly accepts students from universities worldwide, including students on leave and students about to graduate.",
+          "kind": "summary"
+        }
+      },
+      "verificationStatus": "verified",
+      "cashPrize": {
+        "amount": 40000000,
+        "currency": "KRW",
+        "usdAmount": 29968.06,
+        "display": "₩40,000,000",
+        "note": "Cash: ₩10 million grand prize, two ₩5 million excellence prizes, five ₩2 million merit prizes and ten ₩1 million encouragement prizes. Development kits are separate.",
+        "confirmedFiat": true,
+        "conversionDate": "2026-12-24T00:00:00Z",
+        "conversionRate": 0.0007492014122394081,
+        "conversionSource": "https://www.banque-france.fr/index.php/en/statistics/rates-and-prices/exchange-rates-daily-parities-2026-12-24"
+      },
+      "prizeEvidence": {
+        "url": "https://challenge.deepx.ai/2027/en/about/",
+        "quote": "Cash: ₩10 million grand prize, two ₩5 million excellence prizes, five ₩2 million merit prizes and ten ₩1 million encouragement prizes. Development kits are separate.",
+        "kind": "summary"
+      },
+      "extraSources": [
+        {
+          "url": "https://newsroom.deepx.ai/ko/news/deepx-npu-physical-ai-challenge-2027",
+          "label": "Organizer news release with cash total and application timetable."
+        }
+      ],
+      "research": {
+        "origin": "28 December expanded organizer review",
+        "status": "qualified",
+        "cashText": "Cash: ₩10 million grand prize, two ₩5 million excellence prizes, five ₩2 million merit prizes and ten ₩1 million encouragement prizes. Development kits are separate.",
+        "deadlineText": "Apply by 8 January 2027, 6 PM KST (2:30 PM IST)",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
+        "refreshStatus": "complete",
+        "reviewScope": "Organizer announcement and published evidence",
+        "reviewNotes": "₩40,000,000 cash. Apply by 8 January 2027, 6 PM KST (2:30 PM IST). Build a working AI application and document on-device model performance. The official tracks cover vision, language and vision-language models.",
+        "sourceNotes": [
+          {
+            "url": "https://challenge.deepx.ai/2027/en/about/",
+            "summary": "₩40,000,000 cash. Apply by 8 January 2027, 6 PM KST (2:30 PM IST). Build a working AI application and document on-device model performance. The official tracks cover vision, language and vision-language models."
+          }
+        ]
+      },
+      "organizerCountry": "KR",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "aimmovie-ai-film-awards-2027",
@@ -2743,8 +2841,7 @@
       "conditions": [
         "Topview is Singapore-incorporated. The expanded partner showcase includes Alibaba Cloud; this listing counts the Singapore-hosted Topview cash challenge only.",
         "Follow the official campaign requirements, social tags, watermark and submission project link. Check geographic access and payout.",
-        "The official launch independently confirms cash, AI tool and dates. The dynamic entry page did not expose the complete rules; published source summary gives exact closing time.",
-        "A newer directory reports January 12; Topview’s readable announcement says January 10. Treat January 10 as the cutoff unless the official entry page confirms the extension."
+        "The official launch independently confirms cash, AI tool and dates. The dynamic entry page did not expose the complete rules; published source summary gives exact closing time."
       ],
       "aiPolicy": {
         "status": "conditional",
@@ -2793,7 +2890,7 @@
         },
         {
           "url": "https://aicontest.info/contest/topview-happywan-challenge/",
-          "label": "Secondary listing reports a later cutoff; organizer confirmation needed."
+          "label": "Current directory corroborates the January 10 deadline in the organizer launch."
         }
       ],
       "research": {
@@ -2801,23 +2898,23 @@
         "status": "eligibility-unconfirmed",
         "cashText": "Topview’s official launch video confirms a $20,000 cash pool separate from 200,000 platform credits. A subsequent partner promotion advertises additional mixed-value prizes that are not included here.",
         "deadlineText": "10 January 2027 at 11:59:59 PM UTC (11 January, 5:29:59 AM IST)",
-        "lastReviewedAt": "2026-12-25T23:11:14.131355+00:00",
-        "checkedAt": "2026-12-25T23:11:14.131355+00:00",
-        "snapshotAt": "2026-12-25T23:11:14.131355+00:00",
-        "lastAttemptAt": "2026-12-25T23:11:14.131355+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "Topview’s launch announcement confirms $20,000 cash and January 10. A current directory reports January 12, but the organizer’s publicly readable announcement does not confirm that change. The board keeps the earlier cutoff.",
+        "reviewNotes": "Topview’s readable launch and the current directory both give January 10. $20,000 cash, separate from platform credits.",
         "sourceNotes": [
           {
             "url": "https://www.xitter.cf/TopviewAIhq/status/2130667838012813661",
-            "summary": "Topview’s launch announcement confirms $20,000 cash and January 10. A current directory reports January 12, but the organizer’s publicly readable announcement does not confirm that change. The board keeps the earlier cutoff."
+            "summary": "Topview’s readable launch and the current directory both give January 10. $20,000 cash, separate from platform credits."
           }
         ]
       },
       "organizerCountry": "SG",
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-25T23:11:14.131355+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "vivid-replay-2-5-2027",
@@ -3079,22 +3176,22 @@
         "status": "qualified",
         "cashText": "$5,000 first, $3,000 second, $2,000 third in cash; credits and employee prize excluded.",
         "deadlineText": "11 January 2027, 8 AM PT (9:30 PM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$10,000 cash. 11 January 2027, 8 AM PT (9:30 PM IST). Build an agentic website, agent discovery/trust component or another project using the open agentic web specification.",
+        "reviewNotes": "Published rules reconfirm January 11 at 8 AM Pacific, the AI agent submission requirement and $10,000 cash.",
         "sourceNotes": [
           {
             "url": "https://cognizant-agenticweb.devpost.com/rules",
-            "summary": "$10,000 cash. 11 January 2027, 8 AM PT (9:30 PM IST). Build an agentic website, agent discovery/trust component or another project using the open agentic web specification."
+            "summary": "Published rules reconfirm January 11 at 8 AM Pacific, the AI agent submission requirement and $10,000 cash."
           }
         ]
       },
       "organizerCountry": "US",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "category": "game-development",
@@ -3223,7 +3320,7 @@
         "Cloud9"
       ],
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "allowed",
         "label": "AI coding agents encouraged",
@@ -3270,17 +3367,17 @@
         }
       ],
       "research": {
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "Dedicated mini-game winners receive $6,000 and $2,000 cash; January 12 at 11 AM PT. JetBrains tools and AI-powered development guidance remain in the rules.",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "reviewNotes": "Current rules reconfirm January 12 at 11 AM Pacific and $8,000 in cash awards for the two mini-game winners. Use the JetBrains toolkit.",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "origin": "6 December 2026 IST official game-listing refresh",
         "status": "qualified",
         "sourceNotes": [
           {
             "url": "https://cloud9.devpost.com/rules",
-            "summary": "Dedicated mini-game winners receive $6,000 and $2,000 cash; January 12 at 11 AM PT. JetBrains tools and AI-powered development guidance remain in the rules."
+            "summary": "Current rules reconfirm January 12 at 11 AM Pacific and $8,000 in cash awards for the two mini-game winners. Use the JetBrains toolkit."
           }
         ],
         "deadlineText": "13 January 2027, 12:30 AM IST (12 January, 11:00 AM Pacific)",
@@ -3297,7 +3394,7 @@
         "sheetRow": 67,
         "refreshStatus": "complete",
         "previousVerifiedAt": "2026-12-01T21:36:55Z",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00"
       },
       "reviewReason": "Official overview and rules rechecked: $6,000 winner plus $2,000 runner-up dedicated to the game category. AI coding tools explicitly encouraged; India is outside country exclusions. January 12 Pacific cutoff."
     },
@@ -3372,22 +3469,22 @@
         "status": "qualified",
         "cashText": "Each of the two software tracks awards $6,000 first place and $2,000 runner-up. Mini-game track and shared bonus are excluded.",
         "deadlineText": "12 January 2027, 11 AM PT (13 January, 12:30 AM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$16,000 dedicated cash cash. 12 January 2027, 11 AM PT (13 January, 12:30 AM IST). The hackathon encourages JetBrains Air with Junie, Codex and Claude; use at least one eligible JetBrains tool.",
+        "reviewNotes": "Current rules reconfirm January 12 at 11 AM Pacific and the cash prizes in the esports tools tracks. The mini-game track is documented separately.",
         "sourceNotes": [
           {
             "url": "https://cloud9.devpost.com/rules",
-            "summary": "$16,000 dedicated cash cash. 12 January 2027, 11 AM PT (13 January, 12:30 AM IST). The hackathon encourages JetBrains Air with Junie, Codex and Claude; use at least one eligible JetBrains tool."
+            "summary": "Current rules reconfirm January 12 at 11 AM Pacific and the cash prizes in the esports tools tracks. The mini-game track is documented separately."
           }
         ]
       },
       "organizerCountry": "US",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "google-quantum-circuit-compilation-2027",
@@ -3504,9 +3601,9 @@
         "Storytelling"
       ],
       "conditions": [
-        "Use the provided Sentinels story kit and the platform workflow; read the current rules in the entry interface.",
-        "Animation World Network reports worldwide participation, but the public rules FAQ does not establish Indian prize payment.",
-        "The headline award has increased to $7,500; additional award composition has not been verified."
+        "Use the organizer’s Sentinels story kit and read the two-stage rules in the entry interface. Complete both levels to qualify for the $5,000 Level 2 pool.",
+        "Animation World Network reports worldwide participation. Indian prize payment remains unconfirmed.",
+        "The organizer publishes a separate Level 1 review. Check current access to Level 1 if you have not already completed it."
       ],
       "aiPolicy": {
         "status": "conditional",
@@ -3527,13 +3624,13 @@
         "amount": 5000,
         "currency": "USD",
         "usdAmount": 5000,
-        "display": "$5,000 announced awards",
-        "note": "Organizer’s launch video describes $3,000 first, $1,500 second and $500 third; the live event page advertises $7,500 overall without a readable allocation, so only the launch-video cash awards are counted.",
+        "display": "$5,000 Level 2 cash pool",
+        "note": "The organizer labels Level 2 as $5,000, and its launch gives $3,000, $1,500 and $500. The separately reviewed Level 1 accounts for the other $2,500 in the headline.",
         "confirmedFiat": true
       },
       "prizeEvidence": {
-        "url": "https://gridvids.com/jadu/5-000-anime-challenge-create-in-the-world-of-sentinels-jaduquest-5-challenge-anime",
-        "quote": "Organizer’s launch video describes $3,000 first, $1,500 second and $500 third; the live event page advertises $7,500 overall without a readable allocation, so only the launch-video cash awards are counted.",
+        "url": "https://create.studiojadu.com/quest5",
+        "quote": "The organizer labels Level 2 as $5,000, and its launch gives $3,000, $1,500 and $500. The separately reviewed Level 1 accounts for the other $2,500 in the headline.",
         "kind": "summary"
       },
       "extraSources": [
@@ -3549,24 +3646,24 @@
       "research": {
         "origin": "22 December expanded organizer review",
         "status": "eligibility-unconfirmed",
-        "cashText": "Organizer’s launch video describes $3,000 first, $1,500 second and $500 third; the live event page advertises $7,500 overall without a readable allocation, so only the launch-video cash awards are counted.",
+        "cashText": "The organizer labels Level 2 as $5,000, and its launch gives $3,000, $1,500 and $500. The separately reviewed Level 1 accounts for the other $2,500 in the headline.",
         "deadlineText": "14 January 2027, 11:59 PM PT (15 January, 1:29 PM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$5,000 announced awards cash. 14 January 2027, 11:59 PM PT (15 January, 1:29 PM IST). Organizer invites creators to storyboard and animate a scene with the studio’s AI creation platform and approved characters/story materials.",
+        "reviewNotes": "The organizer separates the $5,000 Level 2 pool from the $2,500 Level 1 pool and displays January 14. Eligibility and access for new Level 1 entrants remain to be checked.",
         "sourceNotes": [
           {
             "url": "https://create.studiojadu.com/quest5",
-            "summary": "$5,000 announced awards cash. 14 January 2027, 11:59 PM PT (15 January, 1:29 PM IST). Organizer invites creators to storyboard and animate a scene with the studio’s AI creation platform and approved characters/story materials."
+            "summary": "The organizer separates the $5,000 Level 2 pool from the $2,500 Level 1 pool and displays January 14. Eligibility and access for new Level 1 entrants remain to be checked."
           }
         ]
       },
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "ai-for-human-impact-2027",
@@ -3969,23 +4066,23 @@
         "status": "eligibility-unconfirmed",
         "cashText": "Five $15,000 category champions and five $5,000 category runner-ups; $50,000 AWS credits and swag excluded.",
         "deadlineText": "15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$100,000 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Install and use the Amplify skill in the AWS Agent Toolkit to build your web app; give proof as part of the submission.",
+        "reviewNotes": "Organizer reconfirms January 15, an AWS Amplify app, and $100,000 cash before credits. The public page does not establish India eligibility.",
         "sourceNotes": [
           {
             "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?tab=rules",
-            "summary": "$100,000 cash. 15 January 2027, 11:59 PM PT (16 January, 1:29 PM IST). Install and use the Amplify skill in the AWS Agent Toolkit to build your web app; give proof as part of the submission."
+            "summary": "Organizer reconfirms January 15, an AWS Amplify app, and $100,000 cash before credits. The public page does not establish India eligibility."
           }
         ]
       },
       "organizerCountry": "US",
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "yugabyte-contextcon-2027",
@@ -4359,7 +4456,7 @@
       "entryFee": "Free entry",
       "verificationStatus": "pending",
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "researchLead": false,
       "registrationDeadline": null,
       "location": "Online · India eligibility unconfirmed",
@@ -4421,7 +4518,7 @@
         }
       ],
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "eligibility-unconfirmed",
         "origin": "6 December 2026 IST official game-listing refresh",
         "deadlineText": "January 24, 2027 23:59 UTC",
@@ -4429,14 +4526,14 @@
         "sourceNotes": [
           {
             "url": "https://www.meshy.ai/z-axis-awards/official-rules",
-            "summary": "Dedicated $11,100 track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed."
+            "summary": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate."
           }
         ],
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshAttemptAt": "2026-12-06T01:14:09Z",
         "refreshNote": "Official rules rechecked: Gaming track $11,100 cash, meaningful AI-assisted 3D required, worldwide adult entry and January 24 UTC deadline. India entry-form/payment availability remains unconfirmed. Travel and other tracks excluded.",
-        "reviewNotes": "Dedicated $11,100 track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed.",
+        "reviewNotes": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate.",
         "refreshSources": [
           {
             "url": "https://www.meshy.ai/z-axis-awards/official-rules"
@@ -4446,7 +4543,7 @@
         "sheetRow": 48,
         "refreshStatus": "complete",
         "previousVerifiedAt": "2026-12-01T21:36:55Z",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00"
       },
       "tags": [
         "3D games",
@@ -4462,7 +4559,7 @@
       "entryFee": "Free entry",
       "verificationStatus": "pending",
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "registrationDeadline": null,
       "location": "Online · India eligibility unconfirmed",
       "id": "meshy-z-axis-awards-2027-film",
@@ -4523,9 +4620,9 @@
         }
       ],
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "eligibility-unconfirmed",
         "origin": "8 December 2026 IST late video-platform research",
         "reviewScope": "Organizer announcement and published evidence",
@@ -4534,12 +4631,12 @@
         "sourceNotes": [
           {
             "url": "https://www.meshy.ai/z-axis-awards/official-rules",
-            "summary": "Dedicated $11,100 film track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed."
+            "summary": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate."
           }
         ],
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
-        "reviewNotes": "Dedicated $11,100 film track cash, January 24 at 23:59 UTC; at least one key 3D asset must use AI; any tool accepted. India payment eligibility remains unconfirmed."
+        "reviewNotes": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate."
       },
       "tags": [
         "AI-assisted 3D",
@@ -4614,22 +4711,22 @@
         "status": "eligibility-unconfirmed",
         "cashText": "One dedicated track: $5,000 + $3,000 + $1,000 + seven $300 cash finalist awards.",
         "deadlineText": "24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$11,100 dedicated cash cash. 24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST). Official rules require AI to create or assist at least one key 3D model, texture, rig or animation; any tools are accepted.",
+        "reviewNotes": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate.",
         "sourceNotes": [
           {
             "url": "https://www.meshy.ai/z-axis-awards/official-rules",
-            "summary": "$11,100 dedicated cash cash. 24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST). Official rules require AI to create or assist at least one key 3D model, texture, rig or animation; any tools are accepted."
+            "summary": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate."
           }
         ]
       },
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "meshy-z-axis-awards-2027-other",
@@ -4697,22 +4794,22 @@
         "status": "eligibility-unconfirmed",
         "cashText": "Three distinct track pools of $11,100 each: $5,000 + $3,000 + $1,000 + seven $300 finalists in each track. Other categories and tool/travel awards excluded.",
         "deadlineText": "24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$33,300 dedicated cash cash. 24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST). Official rules require AI to create or assist at least one key 3D model, texture, rig or animation; any tools are accepted.",
+        "reviewNotes": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate.",
         "sourceNotes": [
           {
             "url": "https://www.meshy.ai/z-axis-awards/official-rules",
-            "summary": "$33,300 dedicated cash cash. 24 January 2027, 11:59 PM UTC (25 January, 5:29 AM IST). Official rules require AI to create or assist at least one key 3D model, texture, rig or animation; any tools are accepted."
+            "summary": "Organizer reconfirms January 24 at 23:59 UTC and the cash schedule by category. Credits and partner subscriptions are separate."
           }
         ]
       },
       "listingStatus": "eligibility-unconfirmed",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "twilio-voice-ai-hackathon-2027",
@@ -4737,7 +4834,7 @@
         "Voice NPC"
       ],
       "verificationStatus": "verified",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "AI models required · coding assistants unconfirmed",
@@ -4780,21 +4877,21 @@
       "research": {
         "status": "qualified",
         "origin": "8 December 2026 IST user-link investigation; discovery through an indexed jei post quoted by _JayCT, exact supplied-post association unconfirmed",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
         "sourceNotes": [
           {
             "url": "https://twilio.devpost.com/rules",
-            "summary": "Twilio voice AI hackathon remains open until January 25 at 5 PM PT, $30,000 cash and an AI-powered Twilio integration required; eligibility rules retain worldwide exceptions."
+            "summary": "Published rules reconfirm January 25 at 5 PM Pacific and $30,000 in cash prizes for Voice AI agents."
           }
         ],
         "deadlineText": "January 25 2027, 17:00 Pacific.",
         "cashText": "USD 30,000 actual cash.",
-        "reviewNotes": "Twilio voice AI hackathon remains open until January 25 at 5 PM PT, $30,000 cash and an AI-powered Twilio integration required; eligibility rules retain worldwide exceptions."
+        "reviewNotes": "Published rules reconfirm January 25 at 5 PM Pacific and $30,000 in cash prizes for Voice AI agents."
       }
     },
     {
@@ -4819,7 +4916,7 @@
         "Eligibility unconfirmed"
       ],
       "verificationStatus": "pending",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "AI allowed with conditions",
@@ -4863,7 +4960,7 @@
         "Audience metrics are counted through 5 February KST. Entry closes 31 January KST."
       ],
       "research": {
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
         "status": "eligibility_unconfirmed",
         "origin": "8 December 2026 IST video-category primary-source review",
         "deadlineText": "31 January 2027, midnight KST at the end of the day (8:30 PM IST)",
@@ -4871,13 +4968,13 @@
         "sourceNotes": [
           {
             "url": "https://nexmuse.kr/awards",
-            "summary": "Official awards and updated timetable confirm ₩21 million across adult and student categories and January 31 at midnight KST; event remains focused on AI music and video; Indian payout unconfirmed."
+            "summary": "Current organizer page reconfirms ₩21 million across 32 award winners and track-specific AI film or video rules."
           }
         ],
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "Official awards and updated timetable confirm ₩21 million across adult and student categories and January 31 at midnight KST; event remains focused on AI music and video; Indian payout unconfirmed.",
+        "reviewNotes": "Current organizer page reconfirms ₩21 million across 32 award winners and track-specific AI film or video rules.",
         "refreshSources": [
           {
             "url": "https://nexmuse.kr/about"
@@ -4889,7 +4986,7 @@
             "url": "https://nexmuse.vercel.app/rules"
           }
         ],
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete"
       },
       "extraSources": [
@@ -5851,7 +5948,7 @@
         "Video generation"
       ],
       "verificationStatus": "pending",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00",
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00",
       "aiPolicy": {
         "status": "conditional",
         "label": "AI-generated video allowed",
@@ -5872,17 +5969,17 @@
         }
       },
       "cashPrize": {
-        "amount": 34000,
+        "amount": 36000,
         "currency": "USD",
-        "usdAmount": 34000,
-        "display": "US$34,000 cash",
+        "usdAmount": 36000,
+        "display": "US$36,000 cash",
         "confirmedFiat": true,
-        "note": "8,000 +3×4,000 +6×2,000 +2,000 social award. The explanatory additional 2,000 is not counted twice."
+        "note": "$8,000 Gold, three $4,000 Silver prizes, six $2,000 Bronze prizes, $2,000 Social Impact and a separate $2,000 social performance award for one Gold, Silver or Bronze winner."
       },
       "prizeEvidence": {
         "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
-        "kind": "summary",
-        "quote": "US$34,000 cash"
+        "quote": "$8,000 Gold, three $4,000 Silver prizes, six $2,000 Bronze prizes, $2,000 Social Impact and a separate $2,000 social performance award for one Gold, Silver or Bronze winner.",
+        "kind": "summary"
       },
       "conditions": [
         "Film≥1 minute; public social link with required hashtags; concept and workflow statements.",
@@ -5897,22 +5994,23 @@
         }
       ],
       "research": {
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
         "origin": "8 December 2026 AI video festival discovery",
         "status": "eligibility-unconfirmed",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "Organizer confirms March 5 final date and at least $34,000 listed cash across gold, silver, bronze and social impact awards. Required CapCut AI workflow and professional/18+ eligibility remain; availability and India eligibility require confirmation.",
+        "reviewNotes": "The official schedule separates the $2,000 Social Impact Award from the $2,000 award for the medal-winning film with the strongest social performance. The itemized cash pool is $36,000.",
         "sourceNotes": [
           {
             "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
-            "summary": "Organizer confirms March 5 final date and at least $34,000 listed cash across gold, silver, bronze and social impact awards. Required CapCut AI workflow and professional/18+ eligibility remain; availability and India eligibility require confirmation."
+            "summary": "The official schedule separates the $2,000 Social Impact Award from the $2,000 award for the medal-winning film with the strongest social performance. The itemized cash pool is $36,000."
           }
         ],
         "deadlineText": "5 March 2027; special page says GMT−5, generic deadline says 11:59 PM PT. Conservative tracker cutoff at start of 5 March GMT−5.",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
-        "refreshStatus": "complete"
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
+        "refreshStatus": "complete",
+        "cashText": "$8,000 Gold, three $4,000 Silver prizes, six $2,000 Bronze prizes, $2,000 Social Impact and a separate $2,000 social performance award for one Gold, Silver or Bronze winner."
       },
       "listingStatus": "eligibility-unconfirmed"
     },
@@ -5987,22 +6085,22 @@
         "status": "qualified",
         "cashText": "$20,000 grand, $15,000 second, $10,000 third and $5,000 Best Use of NVIDIA awards in cash. Other partner credits excluded.",
         "deadlineText": "11 March 2027, noon PT (12 March, 1:30 AM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$50,000 cash. 11 March 2027, noon PT (12 March, 1:30 AM IST). Build or update AI software with Nebius AI Cloud or directly call Nebius Token Factory for hosted model inference.",
+        "reviewNotes": "Published rules confirm India on the eligible country list, March 11 submissions and cash awards totaling $50,000.",
         "sourceNotes": [
           {
             "url": "https://nebiusaibuilderhackathon.devpost.com/rules",
-            "summary": "$50,000 cash. 11 March 2027, noon PT (12 March, 1:30 AM IST). Build or update AI software with Nebius AI Cloud or directly call Nebius Token Factory for hosted model inference."
+            "summary": "Published rules confirm India on the eligible country list, March 11 submissions and cash awards totaling $50,000."
           }
         ]
       },
       "organizerCountry": "NL",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "machine-age-paramam-2027",
@@ -6164,22 +6262,22 @@
         "status": "qualified",
         "cashText": "One skill-based grand prize of $25,000 USD paid by international bank wire after verification.",
         "deadlineText": "31 March 2027, 11:59:59 PM Istanbul time (1 April, 2:29:59 AM IST)",
-        "lastReviewedAt": "2026-12-22T14:41:16.008423+00:00",
-        "checkedAt": "2026-12-22T14:41:16.008423+00:00",
-        "snapshotAt": "2026-12-22T14:41:16.008423+00:00",
-        "lastAttemptAt": "2026-12-22T14:41:16.008423+00:00",
+        "lastReviewedAt": "2026-12-27T19:43:41.291526+00:00",
+        "checkedAt": "2026-12-27T19:43:41.291526+00:00",
+        "snapshotAt": "2026-12-27T19:43:41.291526+00:00",
+        "lastAttemptAt": "2026-12-27T19:43:41.291526+00:00",
         "refreshStatus": "complete",
         "reviewScope": "Organizer announcement and published evidence",
-        "reviewNotes": "$25,000 cash. 31 March 2027, 11:59:59 PM Istanbul time (1 April, 2:29:59 AM IST). Organizer accepts films created with any AI tool on an equal basis; submit evidence of your AI workflow.",
+        "reviewNotes": "Organizer reconfirms US$25,000 cash and March 31 submissions for original AI short films.",
         "sourceNotes": [
           {
             "url": "https://lumosaistudio.com/en/competitions",
-            "summary": "$25,000 cash. 31 March 2027, 11:59:59 PM Istanbul time (1 April, 2:29:59 AM IST). Organizer accepts films created with any AI tool on an equal basis; submit evidence of your AI workflow."
+            "summary": "Organizer reconfirms US$25,000 cash and March 31 submissions for original AI short films."
           }
         ]
       },
       "organizerCountry": "AZ",
-      "verifiedAt": "2026-12-22T14:41:16.008423+00:00"
+      "verifiedAt": "2026-12-27T19:43:41.291526+00:00"
     },
     {
       "id": "runway-aif-2027-film",
@@ -9955,23 +10053,79 @@
       "url": "https://converge-challenge.github.io/",
       "access": "Direct official event/rule review",
       "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "challenge.deepx.ai",
+      "name": "challenge.deepx.ai",
+      "url": "https://challenge.deepx.ai/2027/en/about/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "itfs.de",
+      "name": "itfs.de",
+      "url": "https://itfs.de/wp-content/uploads/2026/11/ITFS27_Regulations-Trickstar-Business-Award.pdf",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.jestr.gg",
+      "name": "www.jestr.gg",
+      "url": "https://www.jestr.gg/jest-fest",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.bifff.net",
+      "name": "www.bifff.net",
+      "url": "https://www.bifff.net/event/pixhell-contest/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "gdconf.com",
+      "name": "gdconf.com",
+      "url": "https://gdconf.com/gdc-pitch/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "callin.io",
+      "name": "callin.io",
+      "url": "https://callin.io/hackathon",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "www.zivox.co.in",
+      "name": "www.zivox.co.in",
+      "url": "https://www.zivox.co.in/challenge/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "work.crowdplat.com",
+      "name": "work.crowdplat.com",
+      "url": "https://work.crowdplat.com/challenge/bps-digital-twin-challenge",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
     }
   ],
   "refresh": {
     "mode": "manual",
-    "lastAttemptAt": "2026-12-25T23:11:14.530489+00:00",
-    "lastCompletedAt": "2026-12-25T23:11:14.530489+00:00",
-    "eventsChecked": 40,
+    "lastAttemptAt": "2026-12-27T19:43:41.383213+00:00",
+    "lastCompletedAt": "2026-12-27T19:43:41.383213+00:00",
+    "eventsChecked": 39,
     "sourceStatuses": [],
     "policy": "Targeted searches and direct official-source review. Automatic source rescanning is not enabled; individual evidence dates are preserved.",
     "discovery": {
       "status": "manual",
-      "lastAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "lastAttemptAt": "2026-12-27T19:43:41.383213+00:00",
       "message": "Individual organizer sites and event directories are considered. Search leads require official-rule verification."
     },
     "publication": {
-      "builtAt": "2026-12-25T23:11:21Z",
-      "published": 70,
+      "builtAt": "2026-12-27T19:43:51Z",
+      "published": 71,
       "excluded": 140,
       "exclusionReasons": {
         "ai_not_confirmed": 17,
@@ -9983,17 +10137,17 @@
         "missing_eligibility_evidence": 18,
         "missing_prize_evidence": 17,
         "not_verified": 27,
-        "registration_closed_or_unknown": 107,
-        "verification_stale_or_unknown": 130
+        "registration_closed_or_unknown": 108,
+        "verification_stale_or_unknown": 137
       },
       "maxVerificationAgeDays": 7
     }
   },
-  "researchUpdatedAt": "2026-12-25T23:11:14.530489+00:00",
+  "researchUpdatedAt": "2026-12-27T19:43:41.383213+00:00",
   "researchSnapshot": "research-coverage.json",
   "publicationPolicy": {
     "allowUnconfirmedIndianEligibility": true,
-    "policyUpdatedAt": "2026-12-25T23:11:14.530489+00:00",
+    "policyUpdatedAt": "2026-12-27T19:43:41.383213+00:00",
     "note": "User requested inclusion of AI-and-cash-reviewed events even when Indian eligibility is uncertain. Such listings carry an explicit eligibility-unconfirmed marker; known India exclusions still fail.",
     "excludedOrganizerCountries": [
       "CN"
@@ -10757,8 +10911,8 @@
       "deadline": "2026-12-26T22:00:00Z",
       "deadlineIsConservativeCutoff": false,
       "deadlineLabel": "27 December 2026, 3:30 AM IST (26 December, 5:00 PM Eastern)",
-      "outcome": "Needs a fresh check",
-      "reason": "The last complete evidence review is over seven days old; this is not a claim that the event has closed."
+      "outcome": "Entry closed",
+      "reason": "The entry deadline has passed."
     },
     {
       "id": "google-mumbai-data-challenge-2026",
@@ -11582,8 +11736,8 @@
       "deadline": "2026-12-29T04:59:00Z",
       "deadlineIsConservativeCutoff": false,
       "deadlineLabel": "28 December 2026, 11:59 PM Eastern (29 December, 10:29 AM IST)",
-      "outcome": "Below $5,000 minimum",
-      "reason": "All competition categories require at least US$5,000 in total cash prizes. This event's reviewed cash pool is below that minimum."
+      "outcome": "Needs a fresh check",
+      "reason": "The last complete evidence review is over seven days old; this is not a claim that the event has closed."
     },
     {
       "id": "playcanvas-minit-jam-2026",
@@ -11604,8 +11758,8 @@
       "deadline": "2026-12-30T18:29:00Z",
       "deadlineIsConservativeCutoff": false,
       "deadlineLabel": "30 December 2026, 11:59 PM IST (registration and idea deck)",
-      "outcome": "Below $5,000 minimum",
-      "reason": "All competition categories require at least US$5,000 in total cash prizes. This event's reviewed cash pool is below that minimum."
+      "outcome": "Needs a fresh check",
+      "reason": "The last complete evidence review is over seven days old; this is not a claim that the event has closed."
     },
     {
       "id": "cosmo-hacks-2026",
@@ -11615,8 +11769,8 @@
       "deadline": "2027-01-18T22:00:00Z",
       "deadlineIsConservativeCutoff": false,
       "deadlineLabel": "18 January 2027, 4 PM CST (19 January, 3:30 AM IST)",
-      "outcome": "Below $5,000 minimum",
-      "reason": "All competition categories require at least US$5,000 in total cash prizes. This event's reviewed cash pool is below that minimum."
+      "outcome": "Needs a fresh check",
+      "reason": "The last complete evidence review is over seven days old; this is not a claim that the event has closed."
     },
     {
       "id": "interloop-ai-hackathon-2027",
@@ -11626,8 +11780,8 @@
       "deadline": "2027-01-09T18:30:00Z",
       "deadlineIsConservativeCutoff": false,
       "deadlineLabel": "10 January 2027, 12:00 AM IST (registration closes)",
-      "outcome": "Below $5,000 minimum",
-      "reason": "All competition categories require at least US$5,000 in total cash prizes. This event's reviewed cash pool is below that minimum."
+      "outcome": "Needs a fresh check",
+      "reason": "The last complete evidence review is over seven days old; this is not a claim that the event has closed."
     },
     {
       "id": "fireworks-ultrafast-buildathon-2026",
@@ -11644,9 +11798,9 @@
   "coverage": {
     "categories": {
       "coding": {
-        "eligible": 13,
+        "eligible": 14,
         "eligibilityUnconfirmed": 9,
-        "listed": 22,
+        "listed": 23,
         "underReview": 1
       },
       "game-development": {
@@ -11668,9 +11822,9 @@
         "underReview": 11
       }
     },
-    "eligible": 43,
+    "eligible": 44,
     "eligibilityUnconfirmed": 27,
-    "listed": 70,
+    "listed": 71,
     "underReview": 12
   }
 }
