@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:18:01.727805+00:00",
+  "updatedAt": "2026-12-31T23:13:42.771502+00:00",
   "events": [
     {
       "id": "next-sound-awards-2026",
@@ -3405,6 +3405,107 @@
       "verifiedAt": "2026-12-25T23:11:14.131355+00:00"
     },
     {
+      "id": "alibaba-cloud-ai-action-film-awards-2027",
+      "title": "Alibaba Cloud AI Action Film Awards",
+      "organizer": "Alibaba Cloud / HappyWan",
+      "category": "video-generation",
+      "url": "https://app.tapnow.ai/event/87",
+      "rulesUrl": "https://app.tapnow.ai/event/87",
+      "summary": "Create an original short or longer AI film with HappyWan as the primary video model. TapNow is an authorized English worldwide entry portal for the shared Alibaba competition.",
+      "startsAt": null,
+      "deadline": "2027-01-14T15:59:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "14 January 2027, 11:59 PM Beijing time (9:29 PM IST)",
+      "deadlineEvidence": {
+        "url": "https://app.tapnow.ai/event/87",
+        "quote": "14 January 2027, 11:59 PM Beijing time (9:29 PM IST)",
+        "kind": "summary"
+      },
+      "mode": "online",
+      "format": "Online",
+      "location": "Online",
+      "teamSize": "Solo or team",
+      "entryFee": "Free entry; platform generation credits may apply.",
+      "tags": [
+        "AI film",
+        "HappyWan",
+        "Short and long films"
+      ],
+      "conditions": [
+        "Select a theme. Short films run 3 to under 15 minutes; longer films run at least 15 minutes. Use original, rights-cleared material created within the rules.",
+        "Submit via one official partner only. The English TapNow portal submits into the same shared Alibaba pool.",
+        "Chinese dialogue needs English subtitles; other spoken languages need both English and Simplified Chinese subtitles. Include the required AI and workflow disclosure.",
+        "The Topview HappyWan challenge has a separate USD cash prize pool and its own rules."
+      ],
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "HappyWan required",
+        "detail": "Use HappyWan for at least 75% of AI-generated footage in the short track and 55% in the longer track. The rest of the workflow may include other AI and traditional techniques.",
+        "evidence": {
+          "url": "https://app.tapnow.ai/event/87",
+          "quote": "Use HappyWan for at least 75% of AI-generated footage in the short track and 55% in the longer track. The rest of the workflow may include other AI and traditional techniques.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "The organizer’s official English submission partner calls for films from creators worldwide. Solo entrants and teams can submit, and India is not listed as excluded.",
+        "evidence": {
+          "url": "https://app.tapnow.ai/event/87",
+          "quote": "The organizer’s official English submission partner calls for films from creators worldwide. Solo entrants and teams can submit, and India is not listed as excluded.",
+          "kind": "summary"
+        }
+      },
+      "verificationStatus": "verified",
+      "cashPrize": {
+        "amount": 1200000,
+        "currency": "CNY",
+        "usdAmount": 179664.86,
+        "display": "¥1,200,000 CNY cash",
+        "note": "¥1 million in gold, silver and bronze film awards, plus ¥200,000 across five 4K theme awards. Hardware, Berlin travel awards and separate platform contests are outside this pool.",
+        "confirmedFiat": true,
+        "conversionDate": "2026-12-30T00:00:00Z",
+        "conversionRate": 0.1497207173155264,
+        "conversionSource": "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2026-12-30"
+      },
+      "prizeEvidence": {
+        "url": "https://www.acompetitions.com/competition/summit-aliyun",
+        "quote": "¥1 million in gold, silver and bronze film awards, plus ¥200,000 across five 4K theme awards. Hardware, Berlin travel awards and separate platform contests are outside this pool.",
+        "kind": "summary"
+      },
+      "extraSources": [
+        {
+          "url": "https://www.acompetitions.com/competition/summit-aliyun",
+          "label": "Cross-check for the original yuan awards, worldwide invitation and judging timetable."
+        },
+        {
+          "url": "https://aicontest.info/contest/contest-d84fde1e/",
+          "label": "Cross-check for the contest deadline and cash schedule."
+        }
+      ],
+      "research": {
+        "origin": "1 January review of global entry routes for China-based contests",
+        "status": "qualified",
+        "cashText": "¥1 million in gold, silver and bronze film awards, plus ¥200,000 across five 4K theme awards. Hardware, Berlin travel awards and separate platform contests are outside this pool.",
+        "deadlineText": "14 January 2027, 11:59 PM Beijing time (9:29 PM IST)",
+        "lastReviewedAt": "2026-12-31T23:13:42.677009+00:00",
+        "checkedAt": "2026-12-31T23:13:42.677009+00:00",
+        "snapshotAt": "2026-12-31T23:13:42.677009+00:00",
+        "lastAttemptAt": "2026-12-31T23:13:42.677009+00:00",
+        "refreshStatus": "complete",
+        "reviewScope": "Organizer announcement and published evidence",
+        "reviewNotes": "¥1,200,000 CNY cash cash. 14 January 2027, 11:59 PM Beijing time (9:29 PM IST). Use HappyWan for at least 75% of AI-generated footage in the short track and 55% in the longer track. The rest of the workflow may include other AI and traditional techniques. Included under the revised organizer-location criteria.",
+        "sourceNotes": [
+          {
+            "url": "https://app.tapnow.ai/event/87",
+            "summary": "¥1,200,000 CNY cash cash. 14 January 2027, 11:59 PM Beijing time (9:29 PM IST). Use HappyWan for at least 75% of AI-generated footage in the short track and 55% in the longer track. The rest of the workflow may include other AI and traditional techniques."
+          }
+        ]
+      },
+      "organizerCountry": "CN",
+      "verifiedAt": "2026-12-31T23:13:42.677009+00:00"
+    },
+    {
       "id": "studio-jadu-quest-5-2027",
       "title": "Studio Jadu — JaduQuest 5: Sentinels",
       "organizer": "Studio Jadu",
@@ -3586,6 +3687,105 @@
       "deadlineIsConservativeCutoff": true,
       "organizerCountry": "US",
       "verifiedAt": "2026-12-31T20:18:01.627599+00:00"
+    },
+    {
+      "id": "kling-tapnow-original-anime-2027",
+      "title": "Kling × TapNow Original Anime Contest",
+      "organizer": "Kling AI (Kuaishou) / TapNow",
+      "category": "video-generation",
+      "url": "https://app.tapnow.ai/event/88",
+      "rulesUrl": "https://app.tapnow.ai/event/88",
+      "summary": "Make an original 2–10 minute anime episode for the 10,000 Parallel Universes competition using Kling 4.5 Preview in TapNow.",
+      "startsAt": null,
+      "deadline": "2027-01-15T15:59:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "15 January 2027, 11:59 PM Beijing time (9:29 PM IST)",
+      "deadlineEvidence": {
+        "url": "https://app.tapnow.ai/event/88",
+        "quote": "15 January 2027, 11:59 PM Beijing time (9:29 PM IST)",
+        "kind": "summary"
+      },
+      "mode": "online",
+      "format": "Online",
+      "location": "Online",
+      "teamSize": "Solo or team of up to 5",
+      "entryFee": "No separate entry fee stated; check generation-credit requirements.",
+      "tags": [
+        "AI animation",
+        "Kling",
+        "TapNow"
+      ],
+      "conditions": [
+        "The English rules admit individuals or teams of up to five and accept international posting platforms. Indian prize-payment terms remain unconfirmed.",
+        "Provide an original 1080p episode, a public TapNow project canvas and the supporting generation logs.",
+        "Publish the complete episode on three different social platforms, use the required tags and complete Kling’s feedback form. Keep the posts public through the rules’ stated date.",
+        "Review the event’s promotional licence before submitting. A potential production deal uses separate terms."
+      ],
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "Kling 4.5 Preview required in TapNow",
+        "detail": "Generate the competition video in TapNow with Kling 4.5 Preview and keep generation logs. Other assistive tools are allowed under the official terms.",
+        "evidence": {
+          "url": "https://app.tapnow.ai/event/88",
+          "quote": "Generate the competition video in TapNow with Kling 4.5 Preview and keep generation logs. Other assistive tools are allowed under the official terms.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": null,
+        "detail": "The official English portal serves an international audience and allows international social platforms. Indian payout terms are unconfirmed.",
+        "evidence": {
+          "url": "https://app.tapnow.ai/event/88",
+          "quote": "The English terms allow individuals and teams and explicitly accept international posting platforms without stating a mainland residency requirement.",
+          "kind": "summary"
+        }
+      },
+      "verificationStatus": "pending",
+      "cashPrize": {
+        "amount": 60000,
+        "currency": "USD",
+        "usdAmount": 60000,
+        "display": "$60,000",
+        "note": "$50,000 across the itemized professional cash awards and $10,000 across up to 100 shortlist awards of $100 each. Platform points and the separate cross-platform signing opportunity are outside the cash total.",
+        "confirmedFiat": true
+      },
+      "prizeEvidence": {
+        "url": "https://app.tapnow.ai/event/88",
+        "quote": "$50,000 across the itemized professional cash awards and $10,000 across up to 100 shortlist awards of $100 each. Platform points and the separate cross-platform signing opportunity are outside the cash total.",
+        "kind": "summary"
+      },
+      "extraSources": [
+        {
+          "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-kling-ai-integrates-deepseek-lowering-entry-barrier-ai/",
+          "label": "Kuaishou identifies Kling AI as its platform."
+        },
+        {
+          "url": "https://entr.win/c/10-000-parallel-universes-new-series-launch-klin-8c5d9e/",
+          "label": "Independent cross-check of deadline and prize totals."
+        }
+      ],
+      "research": {
+        "origin": "1 January review of global entry routes for China-based contests",
+        "status": "eligibility-unconfirmed",
+        "cashText": "$50,000 across the itemized professional cash awards and $10,000 across up to 100 shortlist awards of $100 each. Platform points and the separate cross-platform signing opportunity are outside the cash total.",
+        "deadlineText": "15 January 2027, 11:59 PM Beijing time (9:29 PM IST)",
+        "lastReviewedAt": "2026-12-31T23:13:42.677009+00:00",
+        "checkedAt": "2026-12-31T23:13:42.677009+00:00",
+        "snapshotAt": "2026-12-31T23:13:42.677009+00:00",
+        "lastAttemptAt": "2026-12-31T23:13:42.677009+00:00",
+        "refreshStatus": "complete",
+        "reviewScope": "Organizer announcement and published evidence",
+        "reviewNotes": "$60,000 cash. 15 January 2027, 11:59 PM Beijing time (9:29 PM IST). Generate the competition video in TapNow with Kling 4.5 Preview and keep generation logs. Other assistive tools are allowed under the official terms. Included under the revised organizer-location criteria.",
+        "sourceNotes": [
+          {
+            "url": "https://app.tapnow.ai/event/88",
+            "summary": "$60,000 cash. 15 January 2027, 11:59 PM Beijing time (9:29 PM IST). Generate the competition video in TapNow with Kling 4.5 Preview and keep generation logs. Other assistive tools are allowed under the official terms."
+          }
+        ]
+      },
+      "organizerCountry": "CN",
+      "listingStatus": "eligibility-unconfirmed",
+      "verifiedAt": "2026-12-31T23:13:42.677009+00:00"
     },
     {
       "id": "future-agi-hacks-2027",
@@ -4906,6 +5106,106 @@
       }
     },
     {
+      "id": "rokid-spatial-joy-2026-ar-game",
+      "title": "Rokid Spatial Joy 2026 — AR Gaming Track",
+      "organizer": "Rokid",
+      "category": "game-development",
+      "url": "https://spatialjoy.rokid.com/2026",
+      "rulesUrl": "https://spatialjoy.rokid.com/2026/rules",
+      "summary": "Build an original mixed-reality game for Rokid’s AR Kit. The game track encourages AI-driven interactions with the physical environment.",
+      "startsAt": null,
+      "deadline": "2027-01-28T10:00:00Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "28 January 2027, 6 PM Beijing time (3:30 PM IST)",
+      "deadlineEvidence": {
+        "url": "https://aicontest.info/contest/rokid-spatial-joy-2026/",
+        "quote": "28 January 2027, 6 PM Beijing time (3:30 PM IST)",
+        "kind": "summary"
+      },
+      "mode": "hybrid",
+      "format": "Hybrid",
+      "location": "Online entry; mandatory in-person finals in China",
+      "teamSize": "Solo or team of up to 5",
+      "entryFee": "No entry fee stated. A loan device may require a return agreement.",
+      "tags": [
+        "AR gaming",
+        "Smart glasses",
+        "Finals travel required"
+      ],
+      "conditions": [
+        "Register a team and submit a proposal before delivering the finished game. Use the Rokid AR Kit and submit a runnable APK and a real-device demo.",
+        "Overseas entries need a multilingual build that includes Chinese. Publish the APK in the Rokid AR App Store.",
+        "Finalists must attend in person in China. Check team travel and hardware requirements before entering."
+      ],
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "In-game AI encouraged",
+        "detail": "The English game-track page explicitly encourages combining AI with spatial tracking, gestures or physics. The rules do not specify AI coding-assistant use.",
+        "evidence": {
+          "url": "https://spatialjoy.rokid.com/2026",
+          "quote": "The English game-track page explicitly encourages combining AI with spatial tracking, gestures or physics. The rules do not specify AI coding-assistant use.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": true,
+        "detail": "Rokid’s official English main page invites developers and creators worldwide. The rules include overseas submissions, and individual entrants must be 18 or older.",
+        "evidence": {
+          "url": "https://spatialjoy.rokid.com/2026/rules",
+          "quote": "Rokid’s official English main page invites developers and creators worldwide. The rules include overseas submissions, and individual entrants must be 18 or older.",
+          "kind": "summary"
+        }
+      },
+      "verificationStatus": "verified",
+      "cashPrize": {
+        "amount": 800000,
+        "currency": "CNY",
+        "usdAmount": 119776.57,
+        "display": "¥800,000 CNY cash",
+        "note": "AR Gaming Track only: one ¥200,000 gold, two ¥150,000 silver and three ¥100,000 bronze cash awards. AI track awards, tokens, device awards and sponsor bonuses are separate.",
+        "confirmedFiat": true,
+        "conversionDate": "2026-12-30T00:00:00Z",
+        "conversionRate": 0.1497207173155264,
+        "conversionSource": "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2026-12-30"
+      },
+      "prizeEvidence": {
+        "url": "https://spatialjoy.rokid.com/2026",
+        "quote": "AR Gaming Track only: one ¥200,000 gold, two ¥150,000 silver and three ¥100,000 bronze cash awards. AI track awards, tokens, device awards and sponsor bonuses are separate.",
+        "kind": "summary"
+      },
+      "extraSources": [
+        {
+          "url": "https://aicontest.info/contest/rokid-spatial-joy-2026/",
+          "label": "Current rules review gives the 6 PM Beijing cutoff and itemizes the AR Gaming awards separately."
+        },
+        {
+          "url": "https://spatialjoy.rokid.com/2026/rules",
+          "label": "Official English participation and APK submission rules."
+        }
+      ],
+      "research": {
+        "origin": "1 January review of global entry routes for China-based contests",
+        "status": "qualified",
+        "cashText": "AR Gaming Track only: one ¥200,000 gold, two ¥150,000 silver and three ¥100,000 bronze cash awards. AI track awards, tokens, device awards and sponsor bonuses are separate.",
+        "deadlineText": "28 January 2027, 6 PM Beijing time (3:30 PM IST)",
+        "lastReviewedAt": "2026-12-31T23:13:42.677009+00:00",
+        "checkedAt": "2026-12-31T23:13:42.677009+00:00",
+        "snapshotAt": "2026-12-31T23:13:42.677009+00:00",
+        "lastAttemptAt": "2026-12-31T23:13:42.677009+00:00",
+        "refreshStatus": "complete",
+        "reviewScope": "Organizer announcement and published evidence",
+        "reviewNotes": "¥800,000 CNY cash cash. 28 January 2027, 6 PM Beijing time (3:30 PM IST). The English game-track page explicitly encourages combining AI with spatial tracking, gestures or physics. The rules do not specify AI coding-assistant use. Included under the revised organizer-location criteria.",
+        "sourceNotes": [
+          {
+            "url": "https://spatialjoy.rokid.com/2026/rules",
+            "summary": "¥800,000 CNY cash cash. 28 January 2027, 6 PM Beijing time (3:30 PM IST). The English game-track page explicitly encourages combining AI with spatial tracking, gestures or physics. The rules do not specify AI coding-assistant use."
+          }
+        ]
+      },
+      "organizerCountry": "CN",
+      "verifiedAt": "2026-12-31T23:13:42.677009+00:00"
+    },
+    {
       "id": "asmongold-ai-game-jam-2027",
       "title": "Asmongold Initiative Game Jam",
       "organizer": "Asmongold",
@@ -5118,6 +5418,108 @@
         "quote": "31 January 2027, midnight KST at the end of the day (8:30 PM IST)",
         "kind": "summary"
       }
+    },
+    {
+      "id": "tripo-chapter-zero-2027",
+      "title": "Tripothon S1.5 Game Jam: Chapter Zero",
+      "organizer": "Tripo AI / VAST",
+      "category": "game-development",
+      "url": "https://studio.tripo3d.ai/event/gamejam-2027",
+      "rulesUrl": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+      "summary": "Build a playable opening or standalone level around the Chapter Zero theme using Tripo 3D assets, and show how you could develop it further.",
+      "startsAt": "2026-12-31T16:00:01Z",
+      "deadline": "2027-01-31T15:59:59Z",
+      "registrationDeadline": null,
+      "deadlineLabel": "31 January 2027, 7:59 AM PST (9:29 PM IST)",
+      "deadlineEvidence": {
+        "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+        "quote": "31 January 2027, 7:59 AM PST (9:29 PM IST)",
+        "kind": "summary"
+      },
+      "mode": "online",
+      "format": "Online",
+      "location": "Online",
+      "teamSize": "Solo or team of 2–5",
+      "entryFee": "No entry fee stated. A Tripo account is required.",
+      "tags": [
+        "Game jam",
+        "Tripo",
+        "3D assets"
+      ],
+      "conditions": [
+        "Explicitly included under the user’s Tripothon exception. The organizer offers an English global jam page. Indian prize-payment terms have not been published.",
+        "Enter solo or in a team of up to five. Submit via the official Tripo page. Select one of the four tracks and include a playable build, a devlog and proof of Tripo use.",
+        "An existing game is allowed only with a new standalone level, mode or chapter built for the jam. Include the required future-development trailer and disclose prior work."
+      ],
+      "aiPolicy": {
+        "status": "conditional",
+        "label": "Tripo Studio or API required",
+        "detail": "Use Tripo Studio or the Tripo API in your build and document the use. Other AI tools and engines are permitted if rights and disclosures are in order.",
+        "evidence": {
+          "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+          "quote": "Use Tripo Studio or the Tripo API in your build and document the use. Other AI tools and engines are permitted if rights and disclosures are in order.",
+          "kind": "summary"
+        }
+      },
+      "eligibility": {
+        "indiaEligible": null,
+        "detail": "The jam is open to creators around the world. India-specific entry and payment terms are unconfirmed.",
+        "evidence": {
+          "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+          "quote": "The global English organizer page invites creators and lists no country restriction. Indian payout procedure is unconfirmed.",
+          "kind": "summary"
+        }
+      },
+      "verificationStatus": "pending",
+      "cashPrize": {
+        "amount": 74200,
+        "currency": "USD",
+        "usdAmount": 74200,
+        "display": "$54,200 fixed · up to $74,200 contest cash",
+        "note": "$54,200 in itemized global, track and special cash awards. Up to 20 additional $1,000 Outstanding Game Awards bring the judged cash maximum to $74,200. Per-post creator rewards and GDC opportunities are separate.",
+        "confirmedFiat": true
+      },
+      "prizeEvidence": {
+        "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+        "quote": "$54,200 in itemized global, track and special cash awards. Up to 20 additional $1,000 Outstanding Game Awards bring the judged cash maximum to $74,200. Per-post creator rewards and GDC opportunities are separate.",
+        "kind": "summary"
+      },
+      "extraSources": [
+        {
+          "url": "https://www.vastworld.ai/trust",
+          "label": "Parent company and organizer location."
+        },
+        {
+          "url": "https://aicontest.info/contest/tripothon-chapter-zero/",
+          "label": "Independent audit separates the fixed awards, discretionary awards and per-post rewards."
+        },
+        {
+          "url": "https://devgrantsdaily.com/items/2026-12-30-tripothon-s1-5-game-jam-chapter-zero/",
+          "label": "Current international entry coverage and submission details."
+        }
+      ],
+      "research": {
+        "origin": "1 January review of global entry routes for China-based contests",
+        "status": "eligibility-unconfirmed",
+        "cashText": "$54,200 in itemized global, track and special cash awards. Up to 20 additional $1,000 Outstanding Game Awards bring the judged cash maximum to $74,200. Per-post creator rewards and GDC opportunities are separate.",
+        "deadlineText": "31 January 2027, 7:59 AM PST (9:29 PM IST)",
+        "lastReviewedAt": "2026-12-31T23:13:42.677009+00:00",
+        "checkedAt": "2026-12-31T23:13:42.677009+00:00",
+        "snapshotAt": "2026-12-31T23:13:42.677009+00:00",
+        "lastAttemptAt": "2026-12-31T23:13:42.677009+00:00",
+        "refreshStatus": "complete",
+        "reviewScope": "Organizer announcement and published evidence",
+        "reviewNotes": "$54,200 fixed · up to $74,200 contest cash cash. 31 January 2027, 7:59 AM PST (9:29 PM IST). Use Tripo Studio or the Tripo API in your build and document the use. Other AI tools and engines are permitted if rights and disclosures are in order. Included under the revised organizer-location criteria.",
+        "sourceNotes": [
+          {
+            "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+            "summary": "$54,200 fixed · up to $74,200 contest cash cash. 31 January 2027, 7:59 AM PST (9:29 PM IST). Use Tripo Studio or the Tripo API in your build and document the use. Other AI tools and engines are permitted if rights and disclosures are in order."
+          }
+        ]
+      },
+      "organizerCountry": "CN",
+      "listingStatus": "eligibility-unconfirmed",
+      "verifiedAt": "2026-12-31T23:13:42.677009+00:00"
     },
     {
       "id": "bloom-ai-video-contest-2027",
@@ -10510,28 +10912,63 @@
       "url": "https://generalistgaming.org/faq/",
       "access": "Direct official event/rule review",
       "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "app.tapnow.ai",
+      "name": "app.tapnow.ai",
+      "url": "https://app.tapnow.ai/event/87",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "hack123.henryht.sh",
+      "name": "hack123.henryht.sh",
+      "url": "https://hack123.henryht.sh/en/h/modelscope-ai-open-2027",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "waipc.com",
+      "name": "waipc.com",
+      "url": "https://waipc.com/",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "hd3.jstv.com",
+      "name": "hd3.jstv.com",
+      "url": "https://hd3.jstv.com/zijinaigc/index.html",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
+    },
+    {
+      "id": "bdaward.com",
+      "name": "bdaward.com",
+      "url": "https://bdaward.com/EN/Info/Inner/1384",
+      "access": "Direct official event/rule review",
+      "status": "Manual research; see dated review findings"
     }
   ],
   "refresh": {
     "mode": "manual",
-    "lastAttemptAt": "2026-12-31T20:18:01.727805+00:00",
-    "lastCompletedAt": "2026-12-31T20:18:01.727805+00:00",
-    "eventsChecked": 54,
+    "lastAttemptAt": "2026-12-31T23:13:42.771502+00:00",
+    "lastCompletedAt": "2026-12-31T23:13:42.771502+00:00",
+    "eventsChecked": 9,
     "sourceStatuses": [],
     "policy": "Targeted searches and direct official-source review. Automatic source rescanning is not enabled; individual evidence dates are preserved.",
     "discovery": {
       "status": "manual",
-      "lastAttemptAt": "2026-12-31T20:18:01.727805+00:00",
+      "lastAttemptAt": "2026-12-31T23:13:42.771502+00:00",
       "message": "Individual organizer sites and event directories are considered. Search leads require official-rule verification."
     },
     "publication": {
-      "builtAt": "2026-12-31T20:18:12Z",
-      "published": 74,
-      "excluded": 145,
+      "builtAt": "2026-12-31T23:13:56Z",
+      "published": 78,
+      "excluded": 144,
       "exclusionReasons": {
         "ai_not_confirmed": 17,
         "cash_prize_below_5000_usd": 90,
-        "excluded_by_user_preference": 5,
+        "excluded_by_user_preference": 4,
         "india_not_confirmed": 22,
         "invalid_prize_currency": 19,
         "missing_ai_evidence": 15,
@@ -10539,22 +10976,33 @@
         "missing_prize_evidence": 17,
         "not_verified": 27,
         "registration_closed_or_unknown": 118,
-        "verification_stale_or_unknown": 141
+        "verification_stale_or_unknown": 140
       },
       "maxVerificationAgeDays": 7
     }
   },
-  "researchUpdatedAt": "2026-12-31T20:18:01.727805+00:00",
+  "researchUpdatedAt": "2026-12-31T23:13:42.771502+00:00",
   "researchSnapshot": "research-coverage.json",
   "publicationPolicy": {
     "allowUnconfirmedIndianEligibility": true,
-    "policyUpdatedAt": "2026-12-31T20:18:01.727805+00:00",
+    "policyUpdatedAt": "2026-12-31T23:13:42.771502+00:00",
     "note": "User requested inclusion of AI-and-cash-reviewed events even when Indian eligibility is uncertain. Such listings carry an explicit eligibility-unconfirmed marker; known India exclusions still fail.",
     "excludedOrganizerCountries": [
       "CN"
     ],
-    "organizerCountryPolicy": "Exclude China-based tournaments at the user’s request on 23 November 2026; do not infer organizer geography from ethnicity or tools.",
-    "minimumCashPoolUsd": 5000
+    "organizerCountryPolicy": "Tripothon Season 1.5: Chapter Zero is explicitly approved. Other events run by China-based organizers qualify after a manual review confirms a mainstream organizer, a worldwide call with no known India exclusion, an official English global entry page, at least US$50,000 in actual cash prizes, and the usual open-entry and AI-use requirements. Tool origin alone does not determine organizer location.",
+    "minimumCashPoolUsd": 5000,
+    "organizerCountryExceptions": {
+      "CN": {
+        "minimumCashPoolUsd": 50000,
+        "requiresWorldwideEntry": true,
+        "requiresOfficialEnglishGlobalEntryPage": true,
+        "requiresMainstreamOrganizer": true,
+        "explicitEventIds": [
+          "tripo-chapter-zero-2027"
+        ]
+      }
+    }
   },
   "underReview": [
     {
@@ -11677,17 +12125,6 @@
       "reason": "The conservative cutoff passed because the organizer gives a date without a closing time. Check the official page; this does not prove entry has closed."
     },
     {
-      "id": "rokid-spatial-joy-2026-ar-game",
-      "title": "Rokid Spatial Joy 2026 — AR Game Track",
-      "category": "game-development",
-      "url": "https://spatialjoy.rokid.com/2026",
-      "deadline": "2027-01-27T10:00:00Z",
-      "deadlineIsConservativeCutoff": true,
-      "deadlineLabel": "28 January 2027, Beijing time; exact closing hour unannounced",
-      "outcome": "Excluded by preference",
-      "reason": "China-based tournament excluded at the user’s request on 23 November 2026."
-    },
-    {
       "id": "taleworlds-war-sails-modding-competition-2026",
       "title": "TaleWorlds War Sails Modding Competition",
       "category": "game-development",
@@ -12236,9 +12673,9 @@
         "underReview": 1
       },
       "game-development": {
-        "eligible": 8,
-        "eligibilityUnconfirmed": 8,
-        "listed": 16,
+        "eligible": 9,
+        "eligibilityUnconfirmed": 9,
+        "listed": 18,
         "underReview": 0
       },
       "other": {
@@ -12248,15 +12685,15 @@
         "underReview": 0
       },
       "video-generation": {
-        "eligible": 13,
-        "eligibilityUnconfirmed": 10,
-        "listed": 23,
+        "eligible": 14,
+        "eligibilityUnconfirmed": 11,
+        "listed": 25,
         "underReview": 8
       }
     },
-    "eligible": 44,
-    "eligibilityUnconfirmed": 30,
-    "listed": 74,
+    "eligible": 46,
+    "eligibilityUnconfirmed": 32,
+    "listed": 78,
     "underReview": 9
   }
 }
