@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T23:11:14.530489+00:00",
+  "checkedAt": "2026-12-31T20:18:01.627599+00:00",
   "policy": "Funding is separate from cash-prize competitions. Unknown AI policy and India eligibility are labelled. Known geographic or AI exclusions are shown only in restricted research. No China-based tournaments are recommended. Funding amounts are not cash prize pools. Display funding only when a published monetary programme/fund size or award maximum is at least US$5,000. Negotiated or unquantified amounts are retained in the research data.",
   "opportunities": [
     {
@@ -32,15 +32,15 @@
       ],
       "id": "funding-sheet-228",
       "bucket": "active",
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
       "amountSummary": "Selected annual grants: $15k–$50k",
       "windowLabel": "Series ongoing; Game Jam #5 launched 1 December",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "Organizer rechecked: up to $50,000 annual development grants, separately from each monthly contest. Jam #5 remains open.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "The official program continues to list annual grants of $50,000, $35,000 and $15,000 and additional selected $10,000 grants. The current monthly jam deadline is January 4.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "fundingMaximumUsd": 50000
     },
     {
@@ -184,15 +184,15 @@
       ],
       "id": "funding-sheet-232",
       "bucket": "active",
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
       "amountSummary": "$100 million aggregate fund; project amount unpublished",
       "windowLabel": "Rolling pitch; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "Fund page rechecked: $100 million fund and direct pitch instructions remain published. Individual deal amount is unpublished.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "The fund page reconfirms a $100 million aggregate investment fund for promising indie games. Individual deal size is negotiated.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "fundingMaximumUsd": 100000000
     },
     {
@@ -266,15 +266,15 @@
       ],
       "id": "funding-sheet-234",
       "bucket": "active",
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
       "amountSummary": "Usually $10,000–$50,000",
       "windowLabel": "Rolling pitch; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "Active Indie Fund form reconfirms the playable prototype requirement and typical $10,000–$50,000 range.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "The pitch form still accepts projects and gives a typical investment range of $10,000 to $50,000.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "fundingMaximumUsd": 50000
     },
     {
@@ -353,15 +353,15 @@
       ],
       "id": "funding-sheet-236",
       "bucket": "active",
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
       "amountSummary": "Typically $50,000–$150,000",
       "windowLabel": "Application link available; cutoff unpublished",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "KRAFTON India programme still lists milestone support of $50,000–$150,000 and the application link.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "Organizer reconfirms $50,000 to $150,000 in milestone-based funding for qualifying India-based studios.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "fundingMaximumUsd": 150000
     },
     {
@@ -426,15 +426,15 @@
       ],
       "id": "funding-sheet-238",
       "bucket": "active",
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
       "amountSummary": "Minimum request $100,000; recoupable",
       "windowLabel": "Rolling applications; no fixed cutoff published",
       "closesAt": null,
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "PlayStation India Hero Project FAQ reconfirms the $100,000 minimum request, recoupment and Indian entity and development requirements.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "The India Hero Project page confirms a $100,000 minimum request and a current application route.",
       "verificationLevel": "primary-page",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "fundingMaximumUsd": 100000
     },
     {
@@ -779,7 +779,7 @@
       "aiStatus": "Unknown: no AI creation-tool policy in the checked pitching rules. Festival film AI rules do not establish permission here.",
       "windowLabel": "Apply by 31 January 2027; cutoff time unstated",
       "closeDate": "2027-01-31",
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
       "terms": [
         "Selected teams must attend in person in Liberec, Czech Republic at their own expense; pitching takes place during Anifilm, 4–9 May 2027.",
         "English materials and pitch required. Two tracks: experimental/artistic/student projects and established/wide-audience genres; up to 8 projects per track.",
@@ -801,10 +801,10 @@
           "note": "Official dated application announcement."
         }
       ],
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
       "verificationLevel": "primary-page",
-      "refreshNote": "Anifilm organizer page reconfirms €10,000 cash-backed grant fund and January 31 application date; vouchers excluded.",
+      "refreshNote": "Anifilm reconfirms €10,000 in grant funding and January 31 applications. A separate €6,500 is vouchers.",
       "fundingMaximumUsd": 10704.0
     },
     {
@@ -831,12 +831,12 @@
           "note": "Official Unnati grant cap, criteria and application deadline."
         }
       ],
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "verificationLevel": "primary-page",
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-22T14:41:54.596632+00:00",
-      "refreshNote": "Startup Karnataka portal still gives January 4, 5 PM IST for the Unnati call.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "Startup Karnataka confirms the January 4, 5 PM IST deadline and up to ₹50 lakh in milestone funding for qualifying startups.",
       "fundingMaximumUsd": 54162.91
     },
     {
@@ -881,12 +881,12 @@
           "note": "Required materials and faculty recommendation."
         }
       ],
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "verificationLevel": "primary-page",
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "Organizer reconfirms that applications are open until January 10, for a $100,000 grant under the stated student and university eligibility requirements.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "The foundation confirms a $100,000 grant per selected Fellow and January 10 applications. Eligibility remains tied to partner university programmes.",
       "fundingMaximumUsd": 100000
     },
     {
@@ -917,12 +917,12 @@
           "note": "Live pitch invitation and required materials."
         }
       ],
-      "reviewedAt": "2026-12-25T23:11:14.530489+00:00",
-      "refreshAttemptAt": "2026-12-25T23:11:14.530489+00:00",
+      "reviewedAt": "2026-12-31T20:18:01.627599+00:00",
+      "refreshAttemptAt": "2026-12-31T20:18:01.627599+00:00",
       "verificationLevel": "primary-page",
       "excludedByPreference": false,
-      "previousReviewAt": "2026-12-19T23:01:53.698055+00:00",
-      "refreshNote": "Current official pitch form reconfirms a $10,000 prototype maximum and accepts project funding requests.",
+      "previousReviewAt": "2026-12-25T23:11:14.530489+00:00",
+      "refreshNote": "The open pitch form states that prototype funding is capped at $10,000 and also permits project funding requests.",
       "fundingMaximumUsd": 10000
     },
     {
